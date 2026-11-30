@@ -42,6 +42,11 @@ public class BattleManager : MonoBehaviour
     public DefeatUI defeatUI;
     public EscapeUI escapeUI;
 
+    [Header("Player Animation")]
+    public RuntimeAnimatorController playerAnimatorController;
+    public Avatar playerAvatar;
+    Animator playerAnimator;
+
     Combatant player, enemy;
     EnemyData enemyData;
     CardFlow flow = new CardFlow();
@@ -188,10 +193,44 @@ public class BattleManager : MonoBehaviour
         Cursor.visible = true;
 
         battlePanel.SetActive(true);
+        SetupPlayerAnimation();
         state = State.PlayerTurn;
         SetEnemyIntentLogic(); 
         Refresh();
         return true;
+    }
+
+    void SetupPlayerAnimation()
+    {
+        // Find the player by its components so any player prefab works, not just one model name.
+        PlayerController playerController = FindFirstObjectByType<PlayerController>();
+        PlayerMovement playerMovement = FindFirstObjectByType<PlayerMovement>();
+
+        GameObject playerObject = playerController != null ? playerController.gameObject
+            : playerMovement != null ? playerMovement.gameObject
+            : GameObject.Find("Hansel_Final-1 1");
+        if (playerObject == null) playerObject = GameObject.Find("Hansel_Model_final");
+        if (playerObject == null)
+        {
+            Debug.LogWarning("[BattleManager] No player object found for battle animation.");
+            return;
+        }
+
+        // Battle is turn-based: the model stands still, so no walk input or controller.
+        foreach (var movement in playerObject.GetComponentsInChildren<PlayerMovement>()) movement.enabled = false;
+        foreach (var controller in playerObject.GetComponentsInChildren<PlayerController>()) controller.enabled = false;
+
+        playerAnimator = playerObject.GetComponentInChildren<Animator>();
+        if (playerAnimator == null) playerAnimator = playerObject.AddComponent<Animator>();
+        playerAnimator.enabled = true;
+        if (playerAnimator.avatar == null) playerAnimator.avatar = playerAvatar;
+        if (playerAnimatorController != null) playerAnimator.runtimeAnimatorController = playerAnimatorController;
+
+        if (playerAnimator.runtimeAnimatorController != null)
+        {
+            playerAnimator.SetFloat("Speed", 0f);
+            playerAnimator.Play("mixamo_com", 0, 0f);
+        }
     }
 
     void OnCardClicked(CardInstance card)
@@ -383,7 +422,10 @@ public class BattleManager : MonoBehaviour
         }
 
         if (damageDealt > 0)
+        {
             SpawnDamagePopup(damageDealt, playerPopupPos);
+            if (playerAnimator != null) playerAnimator.SetTrigger("Pain");
+        }
     }
 
     void EndBattle(bool victory)

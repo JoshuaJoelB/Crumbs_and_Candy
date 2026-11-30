@@ -21,6 +21,14 @@ public static class PlayerProfile
         return leveledUp;
     }
 
+    public static void ResetData()
+    {
+        level = 1;
+        xp = 0;
+        coins = 0;
+        Save();
+    }
+
     public static void Save()
     {
         PlayerPrefs.SetInt("level", level);

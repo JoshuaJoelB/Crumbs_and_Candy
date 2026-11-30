@@ -623,11 +623,18 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerMovement
   moveSpeed: 2
+  acceleration: 12
+  deceleration: 14
   gravity: -9.81
-  mouseSensitivity: 2
+  groundedStickVelocity: -2
+  terminalVelocity: -30
+  rotateTowardsMovement: 1
   smoothRotation: 1
   rotationSmoothTime: 0.05
+  useCameraRelative: 1
+  cameraTransform: {fileID: 0}
   autoLockCursor: 1
+  blockInputWhenCursorUnlocked: 0
 --- !u!143 &1167580644
 CharacterController:
   m_ObjectHideFlags: 0
@@ -2304,6 +2311,14 @@ PrefabInstance:
     - target: {fileID: 3267788339886384052, guid: 2de30cf66232c8b4ebca4cd41c674811, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8462719338560823668, guid: 2de30cf66232c8b4ebca4cd41c674811, type: 3}
+      propertyPath: cameraTransform
+      value: 
+      objectReference: {fileID: 195851326}
+    - target: {fileID: 8462719338560823668, guid: 2de30cf66232c8b4ebca4cd41c674811, type: 3}
+      propertyPath: blockInputWhenCursorUnlocked
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

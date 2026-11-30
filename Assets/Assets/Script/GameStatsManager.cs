@@ -134,6 +134,11 @@ public class GameStatsManager : MonoBehaviour
     public void ResetPlayerData()
     {
         PlayerPrefs.DeleteAll();
+        playerStats = new StatBlock(PlayerId, "PLAYER");
+        activeEnemy = null;
+        handCards = 0;
+        drawCards = 0;
+        discardCards = 0;
         RefreshUI();
     }
 

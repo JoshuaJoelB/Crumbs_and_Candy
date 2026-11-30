@@ -1498,6 +1498,8 @@ MonoBehaviour:
   victoryUI: {fileID: 0}
   defeatUI: {fileID: 728046875}
   escapeUI: {fileID: 1889564200}
+  playerAnimatorController: {fileID: 9100000, guid: d959cfa9cd03f4140b52f5ca630a5600, type: 2}
+  playerAvatar: {fileID: 9000000, guid: 22c9e12a9b3ac9b48bf36ca085dd558f, type: 3}
 --- !u!224 &435448382
 RectTransform:
   m_ObjectHideFlags: 0
@@ -2633,6 +2635,95 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &842366626
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 574970123593663445, guid: 2de30cf66232c8b4ebca4cd41c674811, type: 3}
+      propertyPath: m_Name
+      value: Hansel_Final-1 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3267788339886384052, guid: 2de30cf66232c8b4ebca4cd41c674811, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3267788339886384052, guid: 2de30cf66232c8b4ebca4cd41c674811, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3267788339886384052, guid: 2de30cf66232c8b4ebca4cd41c674811, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3267788339886384052, guid: 2de30cf66232c8b4ebca4cd41c674811, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 324.83
+      objectReference: {fileID: 0}
+    - target: {fileID: 3267788339886384052, guid: 2de30cf66232c8b4ebca4cd41c674811, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -30.36
+      objectReference: {fileID: 0}
+    - target: {fileID: 3267788339886384052, guid: 2de30cf66232c8b4ebca4cd41c674811, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -4.97
+      objectReference: {fileID: 0}
+    - target: {fileID: 3267788339886384052, guid: 2de30cf66232c8b4ebca4cd41c674811, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.79752547
+      objectReference: {fileID: 0}
+    - target: {fileID: 3267788339886384052, guid: 2de30cf66232c8b4ebca4cd41c674811, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3267788339886384052, guid: 2de30cf66232c8b4ebca4cd41c674811, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.6032854
+      objectReference: {fileID: 0}
+    - target: {fileID: 3267788339886384052, guid: 2de30cf66232c8b4ebca4cd41c674811, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3267788339886384052, guid: 2de30cf66232c8b4ebca4cd41c674811, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3267788339886384052, guid: 2de30cf66232c8b4ebca4cd41c674811, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 74.211
+      objectReference: {fileID: 0}
+    - target: {fileID: 3267788339886384052, guid: 2de30cf66232c8b4ebca4cd41c674811, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7322966256682284561, guid: 2de30cf66232c8b4ebca4cd41c674811, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0.94
+      objectReference: {fileID: 0}
+    - target: {fileID: 7322966256682284561, guid: 2de30cf66232c8b4ebca4cd41c674811, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 7322966256682284561, guid: 2de30cf66232c8b4ebca4cd41c674811, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0.25
+      objectReference: {fileID: 0}
+    - target: {fileID: 8462719338560823668, guid: 2de30cf66232c8b4ebca4cd41c674811, type: 3}
+      propertyPath: cameraTransform
+      value: 
+      objectReference: {fileID: 433627427}
+    - target: {fileID: 8462719338560823668, guid: 2de30cf66232c8b4ebca4cd41c674811, type: 3}
+      propertyPath: blockInputWhenCursorUnlocked
+      value: 1
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 2de30cf66232c8b4ebca4cd41c674811, type: 3}
 --- !u!1 &847377906
 GameObject:
   m_ObjectHideFlags: 0
@@ -3503,155 +3594,75 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerDataViewer
   playerProfile:
-    level: 8
-    xp: 140
-    xpToNext: 400
-    coins: 560
-    maxHp: 170
-  totalOwnedCards: 8
-  totalUpgradedCards: 5
-  maxLevelCards: 4
+    level: 1
+    xp: 0
+    xpToNext: 50
+    coins: 0
+    maxHp: 100
+  totalOwnedCards: 3
+  totalUpgradedCards: 0
+  maxLevelCards: 0
   ownedCards:
-  - cardDisplayName: '[Level 3] Basic Attack (BASIC-001) [MAX LEVEL]'
+  - cardDisplayName: '[Level 1] Basic Attack (BASIC-001)'
     cardId: BASIC-001
     cardName: Basic Attack
-    level: 3
+    level: 1
     maxLevel: 3
-    isUpgraded: 1
-    isMaxLevel: 1
+    isUpgraded: 0
+    isMaxLevel: 0
     cardClass: 0
-    quantity: 4
+    quantity: 1
     cost: 0
     acquiredFrom: 0
     description: Deal {value} physical damage.
-  - cardDisplayName: '[Level 3] Basic Guard (BASIC-002) [MAX LEVEL]'
+  - cardDisplayName: '[Level 1] Basic Guard (BASIC-002)'
     cardId: BASIC-002
     cardName: Basic Guard
-    level: 3
+    level: 1
     maxLevel: 3
-    isUpgraded: 1
-    isMaxLevel: 1
+    isUpgraded: 0
+    isMaxLevel: 0
     cardClass: 0
     quantity: 1
     cost: 0
     acquiredFrom: 0
     description: Gain {value} armor.
-  - cardDisplayName: '[Level 2] Basic Mana (BASIC-003) [UPGRADED +1]'
+  - cardDisplayName: '[Level 1] Basic Mana (BASIC-003)'
     cardId: BASIC-003
     cardName: Basic Mana
-    level: 2
+    level: 1
     maxLevel: 3
-    isUpgraded: 1
+    isUpgraded: 0
     isMaxLevel: 0
     cardClass: 0
     quantity: 1
     cost: 0
     acquiredFrom: 0
     description: Restore {value} mana.
-  - cardDisplayName: '[Level 2] Heavy Attack (NOR-001) [MAX LEVEL]'
-    cardId: NOR-001
-    cardName: Heavy Attack
-    level: 2
-    maxLevel: 2
-    isUpgraded: 1
-    isMaxLevel: 1
-    cardClass: 1
-    quantity: 2
-    cost: 2
-    acquiredFrom: 0
-    description: Deal {value} physical damage.
-  - cardDisplayName: '[Level 1] Basic Guard (NOR-002)'
-    cardId: NOR-002
-    cardName: Basic Guard
-    level: 1
-    maxLevel: 2
-    isUpgraded: 0
-    isMaxLevel: 0
-    cardClass: 1
-    quantity: 1
-    cost: 1
-    acquiredFrom: 2
-    description: Gain {value} armor.
-  - cardDisplayName: '[Level 2] Fireball (MAG-001) [MAX LEVEL]'
-    cardId: MAG-001
-    cardName: Fireball
-    level: 2
-    maxLevel: 2
-    isUpgraded: 1
-    isMaxLevel: 1
-    cardClass: 3
-    quantity: 1
-    cost: 2
-    acquiredFrom: 2
-    description: Deal {value} magic damage.
-  - cardDisplayName: '[Level 1] Prankster (TRI-002)'
-    cardId: TRI-002
-    cardName: Prankster
-    level: 1
-    maxLevel: 2
-    isUpgraded: 0
-    isMaxLevel: 0
-    cardClass: 4
-    quantity: 1
-    cost: 1
-    acquiredFrom: 1
-    description: Add {value} Junk Card(s) to opponent's deck.
-  - cardDisplayName: '[Level 1] Counter (TRI-001)'
-    cardId: TRI-001
-    cardName: Counter
-    level: 1
-    maxLevel: 2
-    isUpgraded: 0
-    isMaxLevel: 0
-    cardClass: 4
-    quantity: 1
-    cost: 2
-    acquiredFrom: 1
-    description: Counter next attack. Draw {value} card(s).
   activeDeck:
-  - '[Level 3] Basic Attack (BASIC-001) [MAX]'
-  - '[Level 3] Basic Guard (BASIC-002) [MAX]'
-  - '[Level 2] Basic Mana (BASIC-003) [UPGRADED +1]'
-  - '[Level 2] Heavy Attack (NOR-001) [MAX]'
-  - '[Level 1] Basic Guard (NOR-002)'
-  - '[Level 2] Fireball (MAG-001) [MAX]'
-  - '[Level 1] Prankster (TRI-002)'
-  - '[Level 1] Counter (TRI-001)'
+  - '[Level 1] Basic Attack (BASIC-001)'
+  - '[Level 1] Basic Guard (BASIC-002)'
+  - '[Level 1] Basic Mana (BASIC-003)'
   acquisitionHistory:
-  - cardId: NOR-001
-    source: 1
-    timestamp: 2026-11-23 13:54:48
-  - cardId: NOR-002
-    source: 2
-    timestamp: 2026-11-23 14:07:34
-  - cardId: BASIC-001
-    source: 1
-    timestamp: 2026-11-24 05:16:33
-  - cardId: MAG-001
-    source: 2
-    timestamp: 2026-11-24 12:30:26
   - cardId: BASIC-001
     source: 0
-    timestamp: 2026-11-24 18:16:59
-  - cardId: BASIC-001
-    source: 1
-    timestamp: 2026-11-24 18:17:08
-  - cardId: TRI-002
-    source: 1
-    timestamp: 2026-11-24 18:33:08
-  - cardId: TRI-001
-    source: 1
-    timestamp: 2026-11-24 18:44:34
+    timestamp: 2026-11-30 03:26:43
+  - cardId: BASIC-002
+    source: 0
+    timestamp: 2026-11-30 03:26:43
+  - cardId: BASIC-003
+    source: 0
+    timestamp: 2026-11-30 03:26:43
   shopCurrentOfferings:
   - '[Shop is CLOSED]'
-  - "Heavy Attack (NOR-001) \u2014 20 coins [OWNED]"
-  - "Basic Guard (NOR-002) \u2014 10 coins [OWNED]"
+  - "Heavy Attack (NOR-001) \u2014 20 coins"
+  - "Basic Guard (NOR-002) \u2014 10 coins"
   - "Parry (WAR-001) \u2014 10 coins"
   - "Pierce (WAR-002) \u2014 20 coins"
-  - "Fireball (MAG-001) \u2014 20 coins [OWNED]"
+  - "Fireball (MAG-001) \u2014 20 coins"
   - "Frost Bind (MAG-002) \u2014 20 coins"
-  - "Counter (TRI-001) \u2014 20 coins [OWNED]"
-  - "Prankster (TRI-002) \u2014 10 coins [OWNED]"
+  - "Counter (TRI-001) \u2014 20 coins"
+  - "Prankster (TRI-002) \u2014 10 coins"
   - "Bloodthirst (BER-001) \u2014 20 coins"
   - "Rampage (BER-002) \u2014 30 coins"
   shopItemsAvailable: 10
@@ -4935,66 +4946,6 @@ RectTransform:
   m_AnchoredPosition: {x: -5, y: 0}
   m_SizeDelta: {x: -20, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
---- !u!1001 &1691914041
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: -8679921383154817045, guid: b6932e2ab92c7114aba68e5a877c6a20, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 324.75
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: b6932e2ab92c7114aba68e5a877c6a20, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: -29.59573
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: b6932e2ab92c7114aba68e5a877c6a20, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: -3.16
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: b6932e2ab92c7114aba68e5a877c6a20, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 0.9385224
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: b6932e2ab92c7114aba68e5a877c6a20, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: b6932e2ab92c7114aba68e5a877c6a20, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0.34521863
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: b6932e2ab92c7114aba68e5a877c6a20, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: b6932e2ab92c7114aba68e5a877c6a20, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: b6932e2ab92c7114aba68e5a877c6a20, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 40.39
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: b6932e2ab92c7114aba68e5a877c6a20, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 919132149155446097, guid: b6932e2ab92c7114aba68e5a877c6a20, type: 3}
-      propertyPath: m_Name
-      value: Hansel_Model_final
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects:
-    - {fileID: 5050422055867433376, guid: b6932e2ab92c7114aba68e5a877c6a20, type: 3}
-    - {fileID: 4974984522306558807, guid: b6932e2ab92c7114aba68e5a877c6a20, type: 3}
-    - {fileID: 7869873546869171050, guid: b6932e2ab92c7114aba68e5a877c6a20, type: 3}
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: b6932e2ab92c7114aba68e5a877c6a20, type: 3}
 --- !u!1 &1769111195
 GameObject:
   m_ObjectHideFlags: 0
@@ -35537,6 +35488,7 @@ GameObject:
   - component: {fileID: 8804145078189583519}
   - component: {fileID: 1257206096674117982}
   - component: {fileID: 3750908772564081900}
+  - component: {fileID: 8804145078189583520}
   m_Layer: 0
   m_Name: Plane.004
   m_TagString: Untagged
@@ -40295,6 +40247,28 @@ Transform:
   m_Children: []
   m_Father: {fileID: 3243306803388679911}
   m_LocalEulerAnglesHint: {x: 90, y: 0, z: -179.984}
+--- !u!64 &8804145078189583520
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7539314179226743487}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 6894428203817054813, guid: a43ec6f5a0aaed0468754118a2143cb2, type: 3}
 --- !u!4 &8811244688565320067
 Transform:
   m_ObjectHideFlags: 0
@@ -41927,5 +41901,5 @@ SceneRoots:
   - {fileID: 3243306803388679911}
   - {fileID: 1181065809}
   - {fileID: 1444755848}
-  - {fileID: 1691914041}
   - {fileID: 210473462}
+  - {fileID: 842366626}

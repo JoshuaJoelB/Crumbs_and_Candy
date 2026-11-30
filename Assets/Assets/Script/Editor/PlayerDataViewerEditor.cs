@@ -119,6 +119,20 @@ public class PlayerDataViewerEditor : Editor
         }
         GUI.backgroundColor = Color.white;
         EditorGUILayout.EndHorizontal();
+
+        EditorGUILayout.Space(4);
+        GUI.backgroundColor = new Color(1f, 0.3f, 0.3f);
+        if (GUILayout.Button("Reset All Player Data (Full Game Reset)", GUILayout.Height(32)))
+        {
+            if (EditorUtility.DisplayDialog(
+                "Reset All Player Data",
+                "This deletes ALL saved progress: level, stats, coins, cards, deck, defeated enemies, and shop stock.\n\nIn Play Mode the game will return to the Main Menu.\n\nContinue?",
+                "Reset Everything", "Cancel"))
+            {
+                viewer.ResetAllData();
+            }
+        }
+        GUI.backgroundColor = Color.white;
     }
 }
 #endif

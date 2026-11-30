@@ -42,7 +42,7 @@ public class ShopInteraction : MonoBehaviour
 
     private void OnTriggerEnter(Collider other)
     {
-        if (other.CompareTag("Player"))
+        if (other.GetComponent<CharacterController>() != null || other.GetComponentInParent<CharacterController>() != null)
         {
             playerInRange = true;
         }
@@ -50,7 +50,7 @@ public class ShopInteraction : MonoBehaviour
 
     private void OnTriggerExit(Collider other)
     {
-        if (other.CompareTag("Player"))
+        if (other.GetComponent<CharacterController>() != null || other.GetComponentInParent<CharacterController>() != null)
         {
             playerInRange = false;
         }

@@ -692,155 +692,75 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerDataViewer
   playerProfile:
-    level: 8
-    xp: 140
-    xpToNext: 400
-    coins: 560
-    maxHp: 170
-  totalOwnedCards: 8
-  totalUpgradedCards: 5
-  maxLevelCards: 4
+    level: 1
+    xp: 0
+    xpToNext: 50
+    coins: 0
+    maxHp: 100
+  totalOwnedCards: 3
+  totalUpgradedCards: 0
+  maxLevelCards: 0
   ownedCards:
-  - cardDisplayName: '[Level 3] Basic Attack (BASIC-001) [MAX LEVEL]'
+  - cardDisplayName: '[Level 1] Basic Attack (BASIC-001)'
     cardId: BASIC-001
     cardName: Basic Attack
-    level: 3
+    level: 1
     maxLevel: 3
-    isUpgraded: 1
-    isMaxLevel: 1
+    isUpgraded: 0
+    isMaxLevel: 0
     cardClass: 0
-    quantity: 4
+    quantity: 1
     cost: 0
     acquiredFrom: 0
     description: Deal {value} physical damage.
-  - cardDisplayName: '[Level 3] Basic Guard (BASIC-002) [MAX LEVEL]'
+  - cardDisplayName: '[Level 1] Basic Guard (BASIC-002)'
     cardId: BASIC-002
     cardName: Basic Guard
-    level: 3
+    level: 1
     maxLevel: 3
-    isUpgraded: 1
-    isMaxLevel: 1
+    isUpgraded: 0
+    isMaxLevel: 0
     cardClass: 0
     quantity: 1
     cost: 0
     acquiredFrom: 0
     description: Gain {value} armor.
-  - cardDisplayName: '[Level 2] Basic Mana (BASIC-003) [UPGRADED +1]'
+  - cardDisplayName: '[Level 1] Basic Mana (BASIC-003)'
     cardId: BASIC-003
     cardName: Basic Mana
-    level: 2
+    level: 1
     maxLevel: 3
-    isUpgraded: 1
+    isUpgraded: 0
     isMaxLevel: 0
     cardClass: 0
     quantity: 1
     cost: 0
     acquiredFrom: 0
     description: Restore {value} mana.
-  - cardDisplayName: '[Level 2] Heavy Attack (NOR-001) [MAX LEVEL]'
-    cardId: NOR-001
-    cardName: Heavy Attack
-    level: 2
-    maxLevel: 2
-    isUpgraded: 1
-    isMaxLevel: 1
-    cardClass: 1
-    quantity: 2
-    cost: 2
-    acquiredFrom: 0
-    description: Deal {value} physical damage.
-  - cardDisplayName: '[Level 1] Basic Guard (NOR-002)'
-    cardId: NOR-002
-    cardName: Basic Guard
-    level: 1
-    maxLevel: 2
-    isUpgraded: 0
-    isMaxLevel: 0
-    cardClass: 1
-    quantity: 1
-    cost: 1
-    acquiredFrom: 2
-    description: Gain {value} armor.
-  - cardDisplayName: '[Level 2] Fireball (MAG-001) [MAX LEVEL]'
-    cardId: MAG-001
-    cardName: Fireball
-    level: 2
-    maxLevel: 2
-    isUpgraded: 1
-    isMaxLevel: 1
-    cardClass: 3
-    quantity: 1
-    cost: 2
-    acquiredFrom: 2
-    description: Deal {value} magic damage.
-  - cardDisplayName: '[Level 1] Prankster (TRI-002)'
-    cardId: TRI-002
-    cardName: Prankster
-    level: 1
-    maxLevel: 2
-    isUpgraded: 0
-    isMaxLevel: 0
-    cardClass: 4
-    quantity: 1
-    cost: 1
-    acquiredFrom: 1
-    description: Add {value} Junk Card(s) to opponent's deck.
-  - cardDisplayName: '[Level 1] Counter (TRI-001)'
-    cardId: TRI-001
-    cardName: Counter
-    level: 1
-    maxLevel: 2
-    isUpgraded: 0
-    isMaxLevel: 0
-    cardClass: 4
-    quantity: 1
-    cost: 2
-    acquiredFrom: 1
-    description: Counter next attack. Draw {value} card(s).
   activeDeck:
-  - '[Level 3] Basic Attack (BASIC-001) [MAX]'
-  - '[Level 3] Basic Guard (BASIC-002) [MAX]'
-  - '[Level 2] Basic Mana (BASIC-003) [UPGRADED +1]'
-  - '[Level 2] Heavy Attack (NOR-001) [MAX]'
-  - '[Level 1] Basic Guard (NOR-002)'
-  - '[Level 2] Fireball (MAG-001) [MAX]'
-  - '[Level 1] Prankster (TRI-002)'
-  - '[Level 1] Counter (TRI-001)'
+  - '[Level 1] Basic Attack (BASIC-001)'
+  - '[Level 1] Basic Guard (BASIC-002)'
+  - '[Level 1] Basic Mana (BASIC-003)'
   acquisitionHistory:
-  - cardId: NOR-001
-    source: 1
-    timestamp: 2026-11-23 13:54:48
-  - cardId: NOR-002
-    source: 2
-    timestamp: 2026-11-23 14:07:34
-  - cardId: BASIC-001
-    source: 1
-    timestamp: 2026-11-24 05:16:33
-  - cardId: MAG-001
-    source: 2
-    timestamp: 2026-11-24 12:30:26
   - cardId: BASIC-001
     source: 0
-    timestamp: 2026-11-24 18:16:59
-  - cardId: BASIC-001
-    source: 1
-    timestamp: 2026-11-24 18:17:08
-  - cardId: TRI-002
-    source: 1
-    timestamp: 2026-11-24 18:33:08
-  - cardId: TRI-001
-    source: 1
-    timestamp: 2026-11-24 18:44:34
+    timestamp: 2026-11-30 03:26:43
+  - cardId: BASIC-002
+    source: 0
+    timestamp: 2026-11-30 03:26:43
+  - cardId: BASIC-003
+    source: 0
+    timestamp: 2026-11-30 03:26:43
   shopCurrentOfferings:
   - '[Shop is CLOSED]'
-  - "Heavy Attack (NOR-001) \u2014 20 coins [OWNED]"
-  - "Basic Guard (NOR-002) \u2014 10 coins [OWNED]"
+  - "Heavy Attack (NOR-001) \u2014 20 coins"
+  - "Basic Guard (NOR-002) \u2014 10 coins"
   - "Parry (WAR-001) \u2014 10 coins"
   - "Pierce (WAR-002) \u2014 20 coins"
-  - "Fireball (MAG-001) \u2014 20 coins [OWNED]"
+  - "Fireball (MAG-001) \u2014 20 coins"
   - "Frost Bind (MAG-002) \u2014 20 coins"
-  - "Counter (TRI-001) \u2014 20 coins [OWNED]"
-  - "Prankster (TRI-002) \u2014 10 coins [OWNED]"
+  - "Counter (TRI-001) \u2014 20 coins"
+  - "Prankster (TRI-002) \u2014 10 coins"
   - "Bloodthirst (BER-001) \u2014 20 coins"
   - "Rampage (BER-002) \u2014 30 coins"
   shopItemsAvailable: 10
@@ -941,82 +861,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1001 &418651772
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: 4485851924795866356, guid: d12f99a0e5737d14f9b63d10aeae7912, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 2.94
-      objectReference: {fileID: 0}
-    - target: {fileID: 4485851924795866356, guid: d12f99a0e5737d14f9b63d10aeae7912, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: -0.38
-      objectReference: {fileID: 0}
-    - target: {fileID: 4485851924795866356, guid: d12f99a0e5737d14f9b63d10aeae7912, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: -15.72
-      objectReference: {fileID: 0}
-    - target: {fileID: 4485851924795866356, guid: d12f99a0e5737d14f9b63d10aeae7912, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 1
-      objectReference: {fileID: 0}
-    - target: {fileID: 4485851924795866356, guid: d12f99a0e5737d14f9b63d10aeae7912, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4485851924795866356, guid: d12f99a0e5737d14f9b63d10aeae7912, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4485851924795866356, guid: d12f99a0e5737d14f9b63d10aeae7912, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4485851924795866356, guid: d12f99a0e5737d14f9b63d10aeae7912, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4485851924795866356, guid: d12f99a0e5737d14f9b63d10aeae7912, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 4485851924795866356, guid: d12f99a0e5737d14f9b63d10aeae7912, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 7089108015343504852, guid: d12f99a0e5737d14f9b63d10aeae7912, type: 3}
-      propertyPath: m_Name
-      value: Player
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects: []
-    m_AddedGameObjects: []
-    m_AddedComponents:
-    - targetCorrespondingSourceObject: {fileID: 8483007976936001844, guid: d12f99a0e5737d14f9b63d10aeae7912, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 853104605}
-  m_SourcePrefab: {fileID: 100100000, guid: d12f99a0e5737d14f9b63d10aeae7912, type: 3}
---- !u!4 &418651773 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 9147481974756281230, guid: d12f99a0e5737d14f9b63d10aeae7912, type: 3}
-  m_PrefabInstance: {fileID: 418651772}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &418651774 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 1441629243786958085, guid: d12f99a0e5737d14f9b63d10aeae7912, type: 3}
-  m_PrefabInstance: {fileID: 418651772}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 853104599}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 24ee9bb560425634e8ed87d0eee22f5d, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PlayerMovement
 --- !u!1 &436204972
 GameObject:
   m_ObjectHideFlags: 0
@@ -1104,7 +948,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 436204972}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.21214107, y: -0.08617096, z: 0.018782815, w: 0.9732512}
+  m_LocalRotation: {x: 0.32603225, y: -0.065601856, z: 0.022685792, w: 0.94280684}
   m_LocalPosition: {x: 0.72, y: 1.76, z: -15.1}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -1995,25 +1839,6 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!1 &853104599 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: 8483007976936001844, guid: d12f99a0e5737d14f9b63d10aeae7912, type: 3}
-  m_PrefabInstance: {fileID: 418651772}
-  m_PrefabAsset: {fileID: 0}
---- !u!114 &853104605
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 853104599}
-  m_Enabled: 0
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0c7ec904982c72645919a0b12c9f77e4, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ShopInteraction
-  shopManager: {fileID: 1319176474}
-  shopUI: {fileID: 1397251632}
 --- !u!1 &996331379
 GameObject:
   m_ObjectHideFlags: 0
@@ -2397,7 +2222,7 @@ MonoBehaviour:
   m_StreamingVersion: 20241001
   m_LegacyPriority: 0
   Target:
-    TrackingTarget: {fileID: 418651773}
+    TrackingTarget: {fileID: 1540511687}
     LookAtTarget: {fileID: 0}
     CustomLookAtTarget: 0
   Lens:
@@ -2428,7 +2253,7 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1089657406}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.21214107, y: -0.08617095, z: 0.018782819, w: 0.9732513}
+  m_LocalRotation: {x: 0.32603222, y: -0.06560185, z: 0.022685785, w: 0.9428069}
   m_LocalPosition: {x: 0.72, y: 1.76, z: -15.1}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -2730,7 +2555,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ShopManager
   shopPanel: {fileID: 107922990}
-  playerMovement: {fileID: 418651774}
+  playerMovement: {fileID: 1540511688}
   cardDisplayContainer: {fileID: 818790411}
   coinBalanceText: {fileID: 2029006295}
   statusMessageText: {fileID: 996331382}
@@ -2912,7 +2737,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ShopUI
   shopPanel: {fileID: 107922990}
-  playerMovement: {fileID: 2003346513}
+  playerMovement: {fileID: 1540511688}
 --- !u!114 &1397251633
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3176,6 +3001,81 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1471521742}
   m_CullTransparentMesh: 1
+--- !u!1001 &1540511686
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 574970123593663445, guid: 2de30cf66232c8b4ebca4cd41c674811, type: 3}
+      propertyPath: m_Name
+      value: Hansel_Final-1 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3267788339886384052, guid: 2de30cf66232c8b4ebca4cd41c674811, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0.3332285
+      objectReference: {fileID: 0}
+    - target: {fileID: 3267788339886384052, guid: 2de30cf66232c8b4ebca4cd41c674811, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -0.43386006
+      objectReference: {fileID: 0}
+    - target: {fileID: 3267788339886384052, guid: 2de30cf66232c8b4ebca4cd41c674811, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -12.334184
+      objectReference: {fileID: 0}
+    - target: {fileID: 3267788339886384052, guid: 2de30cf66232c8b4ebca4cd41c674811, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3267788339886384052, guid: 2de30cf66232c8b4ebca4cd41c674811, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3267788339886384052, guid: 2de30cf66232c8b4ebca4cd41c674811, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3267788339886384052, guid: 2de30cf66232c8b4ebca4cd41c674811, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3267788339886384052, guid: 2de30cf66232c8b4ebca4cd41c674811, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3267788339886384052, guid: 2de30cf66232c8b4ebca4cd41c674811, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3267788339886384052, guid: 2de30cf66232c8b4ebca4cd41c674811, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8462719338560823668, guid: 2de30cf66232c8b4ebca4cd41c674811, type: 3}
+      propertyPath: cameraTransform
+      value: 
+      objectReference: {fileID: 1089657409}
+    - target: {fileID: 8462719338560823668, guid: 2de30cf66232c8b4ebca4cd41c674811, type: 3}
+      propertyPath: blockInputWhenCursorUnlocked
+      value: 1
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 2de30cf66232c8b4ebca4cd41c674811, type: 3}
+--- !u!4 &1540511687 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 3267788339886384052, guid: 2de30cf66232c8b4ebca4cd41c674811, type: 3}
+  m_PrefabInstance: {fileID: 1540511686}
+  m_PrefabAsset: {fileID: 0}
+--- !u!95 &1540511688 stripped
+Animator:
+  m_CorrespondingSourceObject: {fileID: 5917069641782332160, guid: 2de30cf66232c8b4ebca4cd41c674811, type: 3}
+  m_PrefabInstance: {fileID: 1540511686}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1722234430
 GameObject:
   m_ObjectHideFlags: 0
@@ -3744,17 +3644,6 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 0c009f543c007e24db07b108d6a52f48, type: 3}
---- !u!114 &2003346513 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 743275523846584607, guid: d12f99a0e5737d14f9b63d10aeae7912, type: 3}
-  m_PrefabInstance: {fileID: 418651772}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 24ee9bb560425634e8ed87d0eee22f5d, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PlayerMovement
 --- !u!43 &2017134034
 Mesh:
   m_ObjectHideFlags: 0
@@ -4567,7 +4456,6 @@ SceneRoots:
   m_Roots:
   - {fileID: 436204975}
   - {fileID: 1324340109}
-  - {fileID: 418651772}
   - {fileID: 1089657409}
   - {fileID: 2125564959}
   - {fileID: 390916891}
@@ -4584,3 +4472,4 @@ SceneRoots:
   - {fileID: 1295613928}
   - {fileID: 15467898}
   - {fileID: 515558576}
+  - {fileID: 1540511686}

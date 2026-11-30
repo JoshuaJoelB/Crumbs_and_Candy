@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 /// <summary>
 /// Serializable item to display card ownership and upgrade levels clearly in the Unity Inspector.
@@ -302,5 +303,40 @@ public class PlayerDataViewer : MonoBehaviour
         PlayerCardData.ResetData();
         RefreshViewer();
         Debug.Log("[PlayerDataViewer] Player cards reset to starter cards.");
+    }
+
+    /// <summary>
+    /// Wipes every saved and in-memory gameplay value: profile, stats, cards, enemy state,
+    /// defeated enemies, and shop stock. In play mode it returns to the Main Menu.
+    /// </summary>
+    [ContextMenu("Reset All Player Data")]
+    public void ResetAllData()
+    {
+        if (GameStatsManager.Instance != null)
+            GameStatsManager.Instance.ResetPlayerData(); // also deletes all PlayerPrefs
+        else
+            PlayerPrefs.DeleteAll();
+
+        PlayerProfile.ResetData();
+        PlayerCardData.ResetData();
+
+        BattleTransfer.defeated.Clear();
+        BattleTransfer.enemyId = "ScarecrowEnemy001";
+        BattleTransfer.enemyKey = "";
+        BattleTransfer.explorationScene = "ExplorationScene";
+        BattleTransfer.playerReturnPosition = Vector3.zero;
+        BattleTransfer.hasReturnPosition = false;
+
+        NPCBattleTrigger.ResetBattleLoading();
+        ShopDatabase.ResetStock();
+
+        // Unpause in case the reset was clicked while the pause menu had time stopped.
+        Time.timeScale = 1f;
+        if (PauseMenu.Instance != null) PauseMenu.Instance.Resume();
+
+        RefreshViewer();
+        Debug.Log("[PlayerDataViewer] ALL player data reset.");
+
+        if (Application.isPlaying) SceneManager.LoadScene(0); // Main Menu
     }
 }

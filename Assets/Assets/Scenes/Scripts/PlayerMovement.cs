@@ -1,66 +1,61 @@
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.SceneManagement;
 
 [RequireComponent(typeof(CharacterController))]
+[DisallowMultipleComponent]
 public class PlayerMovement : MonoBehaviour
 {
     [Header("Movement Settings")]
     [Tooltip("Maximum movement speed in units per second.")]
     [SerializeField] private float moveSpeed = 3.5f;
 
-    [Tooltip("Acceleration rate when speeding up.")]
+    [Tooltip("Acceleration rate (units/sec^2) when speeding up.")]
     [SerializeField] private float acceleration = 12f;
 
-    [Tooltip("Deceleration rate when stopping.")]
+    [Tooltip("Deceleration rate (units/sec^2) when stopping.")]
     [SerializeField] private float deceleration = 14f;
 
-    [Tooltip("Gravity acceleration.")]
+    [Header("Gravity")]
     [SerializeField] private float gravity = -9.81f;
 
-    [Header("A/D Pressure & Hold Duration")]
-    [Tooltip("Scale movement distance and speed based on how long A or D is pressed.")]
-    [SerializeField] private bool usePressureMovement = true;
+    [Tooltip("Small downward velocity applied while grounded so the controller stays snapped to the ground.")]
+    [SerializeField] private float groundedStickVelocity = -2f;
 
-    [Tooltip("Starting minimum pressure on initial tap (e.g., 0.25 = 25% speed for small quick nudges).")]
-    [Range(0.05f, 1f)]
-    [SerializeField] private float initialTapPressure = 0.25f;
-
-    [Tooltip("Duration in seconds of holding A or D to ramp up to 100% full speed and stride.")]
-    [SerializeField] private float timeToFullPressure = 0.5f;
-
-    [Tooltip("How fast pressure resets when A or D is released.")]
-    [SerializeField] private float pressureReleaseRate = 5f;
-
-    [Tooltip("Also apply hold duration pressure ramping to W and S keys.")]
-    [SerializeField] private bool applyToForwardBack = false;
+    [Tooltip("Maximum falling speed.")]
+    [SerializeField] private float terminalVelocity = -30f;
 
     [Header("Rotation Settings")]
-    [Tooltip("Smoothly rotate towards movement direction.")]
-    [SerializeField] private bool smoothRotation = true;
+    [Tooltip("Rotate the player to face the movement direction. Disable if your camera is parented to the player.")]
+    [SerializeField] private bool rotateTowardsMovement = true;
 
-    [Tooltip("Time in seconds to smoothly turn towards the target direction.")]
+    [SerializeField] private bool smoothRotation = true;
     [SerializeField] private float rotationSmoothTime = 0.12f;
 
     [Header("Camera Alignment")]
-    [Tooltip("If true, W/A/S/D moves relative to the camera view. If false, moves relative to world axes.")]
+    [Tooltip("True = WASD is relative to the camera view. False = relative to world axes.")]
     [SerializeField] private bool useCameraRelative = true;
+
+    [Tooltip("Leave empty to use Camera.main.")]
+    [SerializeField] private Transform cameraTransform;
 
     [Header("Cursor Settings")]
     [SerializeField] private bool autoLockCursor = false;
 
+    [Tooltip("Ignore WASD while the cursor is unlocked (prevents moving while clicking UI).")]
+    [SerializeField] private bool blockInputWhenCursorUnlocked = false;
+
     private CharacterController controller;
+
+    private Vector3 currentHorizontalVelocity;
     private float verticalVelocity;
     private float currentYawVelocity;
     private float targetYaw;
-    private Vector3 currentHorizontalVelocity;
-    private float currentHorizontalPressure;
-    private float currentVerticalPressure;
 
     public CharacterController Controller => controller;
     public Vector3 CurrentInput { get; private set; }
     public float MoveSpeed => moveSpeed;
     public bool IsMoving => currentHorizontalVelocity.sqrMagnitude > 0.01f;
-    public float HorizontalPressure => currentHorizontalPressure;
 
     private void Awake()
     {
@@ -70,9 +65,18 @@ public class PlayerMovement : MonoBehaviour
 
     private void Start()
     {
-        if (autoLockCursor)
+        RestoreReturnPosition();
+
+        if (autoLockCursor) LockCursor();
+
+        // Common cause of spinning / sliding: camera parented under a rotating player.
+        Transform cam = ResolveCamera();
+        if (rotateTowardsMovement && useCameraRelative && cam != null && cam.IsChildOf(transform))
         {
-            LockCursor();
+            Debug.LogWarning(
+                "[PlayerMovement] The camera is parented under the player while the player rotates " +
+                "toward its movement direction. This creates a feedback loop (spinning / sliding). " +
+                "Either unparent the camera, or disable 'Rotate Towards Movement'.", this);
         }
     }
 
@@ -80,8 +84,8 @@ public class PlayerMovement : MonoBehaviour
     {
         CurrentInput = Vector3.zero;
         currentHorizontalVelocity = Vector3.zero;
-        currentHorizontalPressure = 0f;
-        currentVerticalPressure = 0f;
+        verticalVelocity = 0f;
+        currentYawVelocity = 0f;
     }
 
     public void LockCursor()
@@ -98,159 +102,162 @@ public class PlayerMovement : MonoBehaviour
 
     private void Update()
     {
-        HandleMovement();
+        float dt = Time.deltaTime;
+
+        Vector2 input = ReadWASD();
+        Vector3 moveDirection = BuildMoveDirection(input);
+
+        UpdateHorizontalVelocity(moveDirection, dt);
+        UpdateRotation(moveDirection, dt);
+        ApplyMotion(dt);
     }
 
-    private void HandleMovement()
+    // ---------------------------------------------------------------- input
+
+    private Vector2 ReadWASD()
     {
-        // 1. Read input from Keyboard or Gamepad
-        float rawX = 0f;
-        float rawZ = 0f;
+        if (Keyboard.current == null) return Vector2.zero;
+        if (blockInputWhenCursorUnlocked && Cursor.lockState != CursorLockMode.Locked) return Vector2.zero;
 
-        if (Keyboard.current != null)
-        {
-            if (Keyboard.current.aKey.isPressed || Keyboard.current.leftArrowKey.isPressed) rawX -= 1f;
-            if (Keyboard.current.dKey.isPressed || Keyboard.current.rightArrowKey.isPressed) rawX += 1f;
-            if (Keyboard.current.sKey.isPressed || Keyboard.current.downArrowKey.isPressed) rawZ -= 1f;
-            if (Keyboard.current.wKey.isPressed || Keyboard.current.upArrowKey.isPressed) rawZ += 1f;
-        }
-        else
-        {
-            rawX = Input.GetAxisRaw("Horizontal");
-            rawZ = Input.GetAxisRaw("Vertical");
-        }
+        float x = 0f;
+        float z = 0f;
 
-        // Optional Gamepad analog stick support
-        if (Gamepad.current != null)
+        if (Keyboard.current.aKey.isPressed) x -= 1f;
+        if (Keyboard.current.dKey.isPressed) x += 1f;
+        if (Keyboard.current.sKey.isPressed) z -= 1f;
+        if (Keyboard.current.wKey.isPressed) z += 1f;
+
+        return new Vector2(x, z);
+    }
+
+    private Vector3 BuildMoveDirection(Vector2 input)
+    {
+        if (input.sqrMagnitude < 0.0001f) return Vector3.zero;
+
+        Vector3 forward = Vector3.forward;
+        Vector3 right = Vector3.right;
+
+        if (useCameraRelative)
         {
-            Vector2 stick = Gamepad.current.leftStick.ReadValue();
-            if (stick.sqrMagnitude > 0.01f)
+            Transform cam = ResolveCamera();
+            if (cam != null)
             {
-                rawX = stick.x;
-                rawZ = stick.y;
+                forward = cam.forward;
+                forward.y = 0f;
+
+                // Top-down camera: its forward is (nearly) straight down, so fall back to its up axis.
+                if (forward.sqrMagnitude < 0.0001f)
+                {
+                    forward = cam.up;
+                    forward.y = 0f;
+                }
+
+                if (forward.sqrMagnitude < 0.0001f) forward = Vector3.forward;
+
+                forward.Normalize();
+                right = Vector3.Cross(Vector3.up, forward).normalized;
             }
         }
 
-        // 2. Apply pressure / hold-duration scaling
-        float effectiveX = rawX;
-        float effectiveZ = rawZ;
+        Vector3 dir = (right * input.x) + (forward * input.y);
 
-        if (usePressureMovement)
-        {
-            // A and D hold duration pressure
-            effectiveX = CalculatePressure(rawX, ref currentHorizontalPressure);
+        // Normalized so diagonal movement is never faster than straight movement.
+        return Vector3.ClampMagnitude(dir, 1f);
+    }
 
-            if (applyToForwardBack)
-            {
-                effectiveZ = CalculatePressure(rawZ, ref currentVerticalPressure);
-            }
-        }
+    private Transform ResolveCamera()
+    {
+        if (cameraTransform != null) return cameraTransform;
 
-        Vector3 processedInput = Vector3.ClampMagnitude(new Vector3(effectiveX, 0f, effectiveZ), 1f);
+        Camera main = Camera.main;
+        if (main != null) cameraTransform = main.transform;
 
-        // 3. Determine movement direction
-        Vector3 moveDirection = Vector3.zero;
-        Camera mainCam = Camera.main;
+        return cameraTransform;
+    }
 
-        if (useCameraRelative && mainCam != null)
-        {
-            Vector3 camForward = mainCam.transform.forward;
-            Vector3 camRight = mainCam.transform.right;
-            camForward.y = 0f;
-            camRight.y = 0f;
+    // ------------------------------------------------------------- movement
 
-            if (camForward.sqrMagnitude > 0.001f && camRight.sqrMagnitude > 0.001f)
-            {
-                camForward.Normalize();
-                camRight.Normalize();
-                moveDirection = (camRight * processedInput.x) + (camForward * processedInput.z);
-            }
-            else
-            {
-                moveDirection = new Vector3(processedInput.x, 0f, processedInput.z);
-            }
-        }
-        else
-        {
-            moveDirection = new Vector3(processedInput.x, 0f, processedInput.z);
-        }
-
-        moveDirection = Vector3.ClampMagnitude(moveDirection, 1f);
-
-        // 4. Smooth Acceleration and Deceleration
+    private void UpdateHorizontalVelocity(Vector3 moveDirection, float dt)
+    {
         Vector3 targetVelocity = moveDirection * moveSpeed;
-        float rate = (moveDirection.sqrMagnitude > 0.001f) ? acceleration : deceleration;
-        currentHorizontalVelocity = Vector3.MoveTowards(currentHorizontalVelocity, targetVelocity, rate * Time.deltaTime);
+        float rate = moveDirection.sqrMagnitude > 0.0001f ? acceleration : deceleration;
 
-        // CurrentInput is exposed for the Animator (smooth transition 0 to 1)
-        CurrentInput = (moveSpeed > 0.01f)
-            ? currentHorizontalVelocity / moveSpeed
-            : processedInput;
+        currentHorizontalVelocity = Vector3.MoveTowards(currentHorizontalVelocity, targetVelocity, rate * dt);
 
-        // 5. Smooth Rotation (Face movement direction, remember last facing direction when stopped)
-        if (moveDirection.sqrMagnitude > 0.001f)
+        // Exposed for the Animator (0..1 blend).
+        CurrentInput = moveSpeed > 0.01f ? currentHorizontalVelocity / moveSpeed : Vector3.zero;
+    }
+
+    private void UpdateRotation(Vector3 moveDirection, float dt)
+    {
+        if (!rotateTowardsMovement) return;
+
+        // Only update the target yaw while there is input, so the player keeps facing
+        // its last direction when it stops.
+        if (moveDirection.sqrMagnitude > 0.0001f)
         {
             targetYaw = Mathf.Atan2(moveDirection.x, moveDirection.z) * Mathf.Rad2Deg;
         }
 
         if (smoothRotation)
         {
-            float smoothYaw = Mathf.SmoothDampAngle(
+            float yaw = Mathf.SmoothDampAngle(
                 transform.eulerAngles.y,
                 targetYaw,
                 ref currentYawVelocity,
-                rotationSmoothTime > 0f ? rotationSmoothTime : 0.05f
-            );
-            transform.rotation = Quaternion.Euler(0f, smoothYaw, 0f);
+                Mathf.Max(0.01f, rotationSmoothTime),
+                Mathf.Infinity,
+                dt);
+
+            transform.rotation = Quaternion.Euler(0f, yaw, 0f);
         }
         else
         {
             transform.rotation = Quaternion.Euler(0f, targetYaw, 0f);
         }
-
-        // 6. Apply Movement & Gravity via CharacterController
-        if (controller != null && controller.enabled)
-        {
-            if (controller.isGrounded && verticalVelocity < 0f)
-            {
-                verticalVelocity = -2f;
-            }
-
-            verticalVelocity += gravity * Time.deltaTime;
-
-            Vector3 finalVelocity = currentHorizontalVelocity + (Vector3.up * verticalVelocity);
-            controller.Move(finalVelocity * Time.deltaTime);
-        }
     }
 
-    private float CalculatePressure(float targetInput, ref float currentPressure)
+    private void ApplyMotion(float dt)
     {
-        if (Mathf.Abs(targetInput) > 0.01f)
+        if (controller == null || !controller.enabled || !controller.gameObject.activeInHierarchy) return;
+
+        if (controller.isGrounded && verticalVelocity < 0f)
         {
-            float targetDir = Mathf.Sign(targetInput);
-
-            // If switching directions (e.g. from A to D immediately), reset cleanly
-            if (currentPressure != 0f && Mathf.Sign(currentPressure) != targetDir)
-            {
-                currentPressure = 0f;
-            }
-
-            // On initial press/tap, start with initial tap pressure so it responds immediately
-            if (Mathf.Abs(currentPressure) < initialTapPressure)
-            {
-                currentPressure = targetDir * initialTapPressure;
-            }
-
-            // Smoothly ramp up pressure to 1.0 based on hold duration
-            float rampRate = (timeToFullPressure > 0.01f) ? (1f / timeToFullPressure) : 100f;
-            currentPressure = Mathf.MoveTowards(currentPressure, targetDir, rampRate * Time.deltaTime);
-        }
-        else
-        {
-            // Released: smoothly decay back to 0
-            currentPressure = Mathf.MoveTowards(currentPressure, 0f, pressureReleaseRate * Time.deltaTime);
+            verticalVelocity = groundedStickVelocity;
         }
 
-        return currentPressure;
+        verticalVelocity += gravity * dt;
+        if (verticalVelocity < terminalVelocity) verticalVelocity = terminalVelocity;
+
+        Vector3 motion = currentHorizontalVelocity + (Vector3.up * verticalVelocity);
+        controller.Move(motion * dt);
+    }
+
+    // ------------------------------------------------------------- position
+
+    private void RestoreReturnPosition()
+    {
+        if (!BattleTransfer.hasReturnPosition) return;
+        if (BattleTransfer.explorationScene != SceneManager.GetActiveScene().name) return;
+
+        // Save the real state instead of forcing the controller on/off.
+        bool wasEnabled = controller.enabled;
+        controller.enabled = false;
+
+        transform.position = BattleTransfer.playerReturnPosition;
+
+        // Critical: otherwise the CharacterController still uses its old internal position
+        // for one frame and depenetrates the player somewhere else.
+        Physics.SyncTransforms();
+
+        controller.enabled = wasEnabled;
+
+        // Clear all motion state so the teleport doesn't inherit velocity from the battle.
+        verticalVelocity = 0f;
+        currentHorizontalVelocity = Vector3.zero;
+        currentYawVelocity = 0f;
+        targetYaw = transform.eulerAngles.y;
+
+        BattleTransfer.hasReturnPosition = false;
     }
 }

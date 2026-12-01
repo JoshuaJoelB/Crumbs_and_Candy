@@ -252,10 +252,10 @@
     "semantic_hash": "6adf712d5c3e1f2c4e904740e3c84379"
   },
   "Assets/Assets/Script/VolumeSettings.cs": {
-    "mtime": 1796036847.4300091,
-    "seen": 1796117176.2140634,
-    "ast_hash": "697994d7aa787cc87ba9d9312515f986",
-    "semantic_hash": "697994d7aa787cc87ba9d9312515f986"
+    "mtime": 1796129222.953633,
+    "seen": 1796129282.3150518,
+    "ast_hash": "021c16af6670205aa7d64191f508c0b5",
+    "semantic_hash": ""
   },
   "Assets/Assets/TextMesh Pro/Sprites/EmojiOne.json": {
     "mtime": 1795364764.2155893,

@@ -46,6 +46,7 @@ public class BattleManager : MonoBehaviour
     public RuntimeAnimatorController playerAnimatorController;
     public Avatar playerAvatar;
     Animator playerAnimator;
+    PorcelainDollAnimator enemyAnimator;
 
     Combatant player, enemy;
     EnemyData enemyData;
@@ -194,6 +195,8 @@ public class BattleManager : MonoBehaviour
 
         battlePanel.SetActive(true);
         SetupPlayerAnimation();
+        enemyAnimator = FindFirstObjectByType<PorcelainDollAnimator>();
+        if (enemyAnimator == null) enemyAnimator = AttachPorcelainDollAnimator();
         state = State.PlayerTurn;
         SetEnemyIntentLogic(); 
         Refresh();
@@ -231,6 +234,16 @@ public class BattleManager : MonoBehaviour
             playerAnimator.SetFloat("Speed", 0f);
             playerAnimator.Play("mixamo_com", 0, 0f);
         }
+    }
+
+    // Fallback for scenes saved before the component was attached: find the doll by its controller.
+    PorcelainDollAnimator AttachPorcelainDollAnimator()
+    {
+        foreach (var anim in FindObjectsByType<Animator>(FindObjectsSortMode.None))
+            if (anim.runtimeAnimatorController != null &&
+                anim.runtimeAnimatorController.name == "Porcelain Doll Animation Controler")
+                return anim.gameObject.AddComponent<PorcelainDollAnimator>();
+        return null;
     }
 
     void OnCardClicked(CardInstance card)
@@ -283,7 +296,10 @@ public class BattleManager : MonoBehaviour
         }
 
         if (damageDealt > 0)
+        {
             SpawnDamagePopup(damageDealt, enemyPopupPos);
+            if (enemyAnimator != null) enemyAnimator.Damage();
+        }
     }
 
     void OnEndTurnClicked()
@@ -371,6 +387,8 @@ public class BattleManager : MonoBehaviour
 
     void ExecuteEnemyCard(CardInstance card)
     {
+        if (enemyAnimator != null) enemyAnimator.Attack();
+
         int v = card.Value;
         int s = card.Secondary;
         int damageDealt = 0;

@@ -948,8 +948,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 436204972}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.32603225, y: -0.065601856, z: 0.022685792, w: 0.94280684}
-  m_LocalPosition: {x: 0.72, y: 1.76, z: -15.1}
+  m_LocalRotation: {x: 0.43982226, y: -0.06226999, z: 0.030587101, w: 0.8954012}
+  m_LocalPosition: {x: 0.762, y: 3.577, z: -15.402}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -2253,8 +2253,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1089657406}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.32603222, y: -0.06560185, z: 0.022685785, w: 0.9428069}
-  m_LocalPosition: {x: 0.72, y: 1.76, z: -15.1}
+  m_LocalRotation: {x: 0.43982223, y: -0.06226998, z: 0.030587096, w: 0.89540124}
+  m_LocalPosition: {x: 0.762, y: 3.577, z: -15.402}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -3012,6 +3012,18 @@ PrefabInstance:
     - target: {fileID: 574970123593663445, guid: 2de30cf66232c8b4ebca4cd41c674811, type: 3}
       propertyPath: m_Name
       value: Hansel_Final-1 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3267788339886384052, guid: 2de30cf66232c8b4ebca4cd41c674811, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3267788339886384052, guid: 2de30cf66232c8b4ebca4cd41c674811, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3267788339886384052, guid: 2de30cf66232c8b4ebca4cd41c674811, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 3267788339886384052, guid: 2de30cf66232c8b4ebca4cd41c674811, type: 3}
       propertyPath: m_LocalPosition.x

@@ -2,18 +2,18 @@
   "1": "BlacksmithUI",
   "6": "com.unity.render-pipelines.core",
   "8": "com.unity.modules.ui@1.0.0",
+  "9": "com.unity.ext.nunit",
+  "10": "com.unity.modules.imageconversion",
   "14": "com.unity.modules.accessibility",
   "18": "CardInstance",
-  "19": "com.unity.modules.vectorgraphics",
   "26": "com.unity.settings-manager@1.0.3",
   "30": "com.unity.modules.imgui@1.0.0",
   "33": "MonoBehaviour",
+  "38": "com.unity.modules.unitywebrequest@1.0.0",
+  "48": "dependencies",
   "91": "BlacksmithInteraction",
   "92": "com.unity.searcher",
-  "93": "com.unity.profiling.core",
   "94": "StartBt",
   "95": "DefeatUI",
-  "96": "com.unity.modules.tetgen",
-  "97": "com.unity.modules.umbra",
-  "98": "com.unity.modules.video"
+  "98": "com.unity.modules.ui@1.0.0"
 }

@@ -78,10 +78,10 @@
     "semantic_hash": "10fd8b163c98a5c33cf3c8239be92733"
   },
   "Assets/Assets/Script/BattleManager.cs": {
-    "mtime": 1796115691.5634754,
-    "seen": 1796117176.2140234,
-    "ast_hash": "c62e5a7513ea7b29c21b8f63701fcda8",
-    "semantic_hash": "c62e5a7513ea7b29c21b8f63701fcda8"
+    "mtime": 1796121422.149833,
+    "seen": 1796122397.0887666,
+    "ast_hash": "ef686415d5215718c1abc970f9888ea5",
+    "semantic_hash": ""
   },
   "Assets/Assets/Script/BattleTransfer.cs": {
     "mtime": 1795364763.8952918,
@@ -196,12 +196,6 @@
     "seen": 1796117176.2140481,
     "ast_hash": "636dc384f14e13ec031988b9f03747b3",
     "semantic_hash": "636dc384f14e13ec031988b9f03747b3"
-  },
-  "Assets/Assets/Script/EnemyScript/PorcelainDollAnimator.cs": {
-    "mtime": 1796044517.5426028,
-    "seen": 1796117176.2140496,
-    "ast_hash": "9db6c3d53d9017aff1c7a66553c27a9a",
-    "semantic_hash": "9db6c3d53d9017aff1c7a66553c27a9a"
   },
   "Assets/Assets/Script/EscapeUI.cs": {
     "mtime": 1795699441.6616545,
@@ -484,5 +478,53 @@
     "seen": 1796117176.214112,
     "ast_hash": "8df38c64c0eda7ac34dda5181c8c6d7b",
     "semantic_hash": "8df38c64c0eda7ac34dda5181c8c6d7b"
+  },
+  "Assets/Assets/Script/EnemyScript/EnemyAnimator.cs": {
+    "mtime": 1796121370.7228556,
+    "seen": 1796122397.0888147,
+    "ast_hash": "1d89f7ad4731961bb01f34c63adde8b3",
+    "semantic_hash": ""
+  },
+  "Assets/Assets/Prefabs/2.png": {
+    "mtime": 1796117575.3245447,
+    "seen": 1796122397.088897,
+    "ast_hash": "4e5279c3f213032dbbc068fbd5701961",
+    "semantic_hash": ""
+  },
+  "Assets/Assets/Prefabs/3.png": {
+    "mtime": 1796117575.3455682,
+    "seen": 1796122397.0888999,
+    "ast_hash": "98c0a77898fafb35b5181f1396df8394",
+    "semantic_hash": ""
+  },
+  "Assets/Assets/Prefabs/4.png": {
+    "mtime": 1796117575.3655658,
+    "seen": 1796122397.088903,
+    "ast_hash": "2041002111c4b7cda3008a0a1427d299",
+    "semantic_hash": ""
+  },
+  "Assets/Assets/Prefabs/5.png": {
+    "mtime": 1796117575.3937442,
+    "seen": 1796122397.0889053,
+    "ast_hash": "a848b84fe05dc4272a429a037c9ca2e5",
+    "semantic_hash": ""
+  },
+  "Assets/Assets/Prefabs/6.png": {
+    "mtime": 1796117575.4181042,
+    "seen": 1796122397.0889077,
+    "ast_hash": "8db8a319955d4b3eca71a73db8c2302d",
+    "semantic_hash": ""
+  },
+  "Assets/Assets/Prefabs/7.png": {
+    "mtime": 1796117575.4545994,
+    "seen": 1796122397.0889125,
+    "ast_hash": "5e67bd34a901f9383a68173f5345694b",
+    "semantic_hash": ""
+  },
+  "Assets/Assets/Prefabs/Add a heading.png": {
+    "mtime": 1796117575.4949136,
+    "seen": 1796122397.0889146,
+    "ast_hash": "1dce35bcab3775d41cdb7fb0ba8a29ee",
+    "semantic_hash": ""
   }
 }

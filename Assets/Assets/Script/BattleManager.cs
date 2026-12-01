@@ -46,7 +46,7 @@ public class BattleManager : MonoBehaviour
     public RuntimeAnimatorController playerAnimatorController;
     public Avatar playerAvatar;
     Animator playerAnimator;
-    PorcelainDollAnimator enemyAnimator;
+    EnemyAnimator enemyAnimator;
 
     Combatant player, enemy;
     EnemyData enemyData;
@@ -195,8 +195,8 @@ public class BattleManager : MonoBehaviour
 
         battlePanel.SetActive(true);
         SetupPlayerAnimation();
-        enemyAnimator = FindFirstObjectByType<PorcelainDollAnimator>();
-        if (enemyAnimator == null) enemyAnimator = AttachPorcelainDollAnimator();
+        enemyAnimator = FindFirstObjectByType<EnemyAnimator>();
+        if (enemyAnimator == null) enemyAnimator = AttachEnemyAnimator();
         state = State.PlayerTurn;
         SetEnemyIntentLogic(); 
         Refresh();
@@ -236,13 +236,18 @@ public class BattleManager : MonoBehaviour
         }
     }
 
-    // Fallback for scenes saved before the component was attached: find the doll by its controller.
-    PorcelainDollAnimator AttachPorcelainDollAnimator()
+    // Fallback for scenes saved before the component was attached: find the enemy by its controller.
+    static readonly string[] EnemyControllerNames =
+    {
+        "Porcelain Doll Animation Controler", "WilloWispAnimationControll", "witchanimatorcontroller"
+    };
+
+    EnemyAnimator AttachEnemyAnimator()
     {
         foreach (var anim in FindObjectsByType<Animator>(FindObjectsSortMode.None))
             if (anim.runtimeAnimatorController != null &&
-                anim.runtimeAnimatorController.name == "Porcelain Doll Animation Controler")
-                return anim.gameObject.AddComponent<PorcelainDollAnimator>();
+                System.Array.IndexOf(EnemyControllerNames, anim.runtimeAnimatorController.name) >= 0)
+                return anim.gameObject.AddComponent<EnemyAnimator>();
         return null;
     }
 

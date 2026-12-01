@@ -1,0 +1,246 @@
+fileFormatVersion: 2
+guid: bc662e4413ec3a4479db34b02bc748ad
+ModelImporter:
+  serializedVersion: 24600
+  internalIDToNameTable: []
+  externalObjects: {}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+    searchTexturesGlobally: 0
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 3
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    preBakeConvexCollisionMesh: 0
+    preBakeTriangleCollisionMesh: 0
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    generateMeshLods: 0
+    meshLodGenerationFlags: 0
+    maximumMeshLod: -1
+    importUVs: -1
+    importVertexColors: 1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+    calculateBlendshapeNormalsDeltaFromImportedNormals: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton:
+    - name: willowisp(new)ver3@Breathing Idle(Clone)
+      parentName: 
+      position: {x: 0, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Armature
+      parentName: willowisp(new)ver3@Breathing Idle(Clone)
+      position: {x: -0.005470141, y: 2.1654403, z: 0.012277715}
+      rotation: {x: -0.7163659, y: 0.007055801, z: 0.024629418, w: 0.6972543}
+      scale: {x: 186.03616, y: 186.03616, z: 186.03616}
+    - name: Bone
+      parentName: Armature
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.7163658, y: -0.0070558004, z: -0.024629418, w: 0.69725436}
+      scale: {x: 0.99999994, y: 1.0000002, z: 1}
+    - name: Bone.001
+      parentName: Bone
+      position: {x: -0, y: 0.01, z: 0}
+      rotation: {x: 0.000000029802319, y: -0.00000001164153, z: 0.0061724903, w: 0.9999809}
+      scale: {x: 0.99999994, y: 0.99999946, z: 1}
+    - name: Bone.002
+      parentName: Bone.001
+      position: {x: 4.656623e-12, y: 0.0035146978, z: 3.6776136e-18}
+      rotation: {x: 0.00000011920267, y: 0.000000004753866, z: -0.0032989976, w: 0.9999946}
+      scale: {x: 0.9999999, y: 1, z: 0.99999994}
+    - name: Bone.002_end
+      parentName: Bone.002
+      position: {x: -0, y: 0.0075496417, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Bone.007
+      parentName: Bone
+      position: {x: -0, y: 0.01, z: 0}
+      rotation: {x: -0.000000029802322, y: 0.00000008312054, z: -0.8455571, w: 0.53388506}
+      scale: {x: 1.0000001, y: 1.0000004, z: 0.99999994}
+    - name: Bone.008
+      parentName: Bone.007
+      position: {x: -5.5511148e-18, y: 0.00807344, z: 1.7763568e-17}
+      rotation: {x: -0.000000069962844, y: 0.00000011004997, z: 0.04656968, w: 0.9989151}
+      scale: {x: 1.000002, y: 1.0000014, z: 0.9999999}
+    - name: Bone.008_end
+      parentName: Bone.008
+      position: {x: -0, y: 0.0058625233, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Bone.009
+      parentName: Bone
+      position: {x: -0, y: 0.01, z: 0}
+      rotation: {x: 0.0000001192093, y: -0.00000010081568, z: 0.80475974, w: 0.5936007}
+      scale: {x: 1.0000006, y: 1.0000013, z: 1}
+    - name: Bone.010
+      parentName: Bone.009
+      position: {x: 2.980231e-10, y: 0.008149562, z: -3.5527136e-17}
+      rotation: {x: 0.000000039633854, y: 0.000000117960866, z: -0.12653837, w: 0.9919617}
+      scale: {x: 1.0000019, y: 1.0000013, z: 1}
+    - name: Bone.010_end
+      parentName: Bone.010
+      position: {x: -0, y: 0.0058018407, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Bone.003
+      parentName: Armature
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.21918646, y: -0.24738863, z: 0.67923653, w: -0.6552816}
+      scale: {x: 1.0000002, y: 0.99999994, z: 1.0000005}
+    - name: Bone.004
+      parentName: Bone.003
+      position: {x: 8.881784e-18, y: 0.006039669, z: -5.8286706e-17}
+      rotation: {x: -0.43133268, y: 0.0000000074505797, z: 0.000000059604638, w: 0.90219295}
+      scale: {x: 1.0000007, y: 1.0000023, z: 1.0000012}
+    - name: Bone.004_end
+      parentName: Bone.004
+      position: {x: -0, y: 0.00698884, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Bone.005
+      parentName: Armature
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.41523236, y: 0.41174015, z: -0.55489343, w: -0.59173095}
+      scale: {x: 0.99999964, y: 1.0000007, z: 0.99999994}
+    - name: Bone.006
+      parentName: Bone.005
+      position: {x: -1.3322676e-17, y: 0.006200239, z: 2.980232e-10}
+      rotation: {x: -0.26286742, y: -0.017854257, z: -0.038081, w: 0.9639149}
+      scale: {x: 0.9999997, y: 1, z: 1.0000001}
+    - name: Bone.006_end
+      parentName: Bone.006
+      position: {x: -0, y: 0.006855857, z: 0}
+      rotation: {x: 0.12399362, y: 0.012293019, z: 0.04022205, w: 0.99139136}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Camera
+      parentName: willowisp(new)ver3@Breathing Idle(Clone)
+      position: {x: -7.3588915, y: 4.958309, z: 6.925791}
+      rotation: {x: 0.09062847, y: 0.89379627, z: -0.20997298, w: 0.3857799}
+      scale: {x: 100, y: 100.00001, z: 99.99999}
+    - name: Camera.001
+      parentName: willowisp(new)ver3@Breathing Idle(Clone)
+      position: {x: -6.1088758, y: 3.263243, z: 7.249403}
+      rotation: {x: 0.085646994, y: -0.90265316, z: 0.21205372, w: 0.3645752}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Sphere.001
+      parentName: willowisp(new)ver3@Breathing Idle(Clone)
+      position: {x: -0.020497216, y: 7.111187, z: 0.47492826}
+      rotation: {x: -0.4982458, y: 0.5017481, z: 0.5017388, w: 0.49825516}
+      scale: {x: 4.0055494, y: 5.372273, z: 34.954063}
+    - name: Sphere.003
+      parentName: willowisp(new)ver3@Breathing Idle(Clone)
+      position: {x: -0, y: 4.9902153, z: -0.44844905}
+      rotation: {x: -0.7062787, y: -0.03421208, z: -0.03421208, w: 0.7062786}
+      scale: {x: 72.051865, y: 96.777084, z: 96.777084}
+    - name: Sphere.004
+      parentName: willowisp(new)ver3@Breathing Idle(Clone)
+      position: {x: 1.8912426, y: 4.7479553, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 56.540417, y: 56.540417, z: 56.540417}
+    - name: Sphere.005
+      parentName: willowisp(new)ver3@Breathing Idle(Clone)
+      position: {x: -1.9143833, y: 4.7479553, z: 0}
+      rotation: {x: 0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: -56.540417, y: -56.540417, z: -56.540417}
+    - name: Sphere.006
+      parentName: willowisp(new)ver3@Breathing Idle(Clone)
+      position: {x: -0.9110242, y: 2.6113243, z: 0}
+      rotation: {x: 0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: -56.540417, y: -56.540417, z: -56.540417}
+    - name: Sphere.007
+      parentName: willowisp(new)ver3@Breathing Idle(Clone)
+      position: {x: 0.9153594, y: 2.6113243, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 56.540417, y: 56.540417, z: 56.540417}
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 1
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 1
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

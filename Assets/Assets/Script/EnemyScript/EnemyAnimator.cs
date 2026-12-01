@@ -1,7 +1,7 @@
 using UnityEngine;
 
-// Battle-only animation for the Porcelain Doll enemy. Only present in the Porcelain battle scene.
-public class PorcelainDollAnimator : MonoBehaviour
+// Battle-only animation for the enemy model: idle, attack, damage. One per battle scene.
+public class EnemyAnimator : MonoBehaviour
 {
     [SerializeField] RuntimeAnimatorController controller;
 

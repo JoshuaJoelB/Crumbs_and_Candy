@@ -582,7 +582,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 168e74f517b85d34c86f36f13a80d566, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -31.01
+      value: -31.128
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 168e74f517b85d34c86f36f13a80d566, type: 3}
       propertyPath: m_LocalPosition.z
@@ -2197,19 +2197,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 585474400}
   m_CullTransparentMesh: 1
---- !u!114 &1395000002
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 627933853}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 7f3c1a2b4d5e6f708192a3b4c5d6e7f8, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PorcelainDollAnimator
-  controller: {fileID: 9100000, guid: a3e178764a33bdd47875938107ecd9ac, type: 2}
 --- !u!1 &627933853 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 168e74f517b85d34c86f36f13a80d566, type: 3}
@@ -2228,7 +2215,7 @@ Animator:
   m_Controller: {fileID: 9100000, guid: a3e178764a33bdd47875938107ecd9ac, type: 2}
   m_CullingMode: 0
   m_UpdateMode: 0
-  m_ApplyRootMotion: 1
+  m_ApplyRootMotion: 0
   m_LinearVelocityBlending: 0
   m_StabilizeFeet: 0
   m_AnimatePhysics: 1
@@ -4205,6 +4192,19 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1329686505}
   m_CullTransparentMesh: 1
+--- !u!114 &1395000002
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 627933853}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7f3c1a2b4d5e6f708192a3b4c5d6e7f8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyAnimator
+  controller: {fileID: 9100000, guid: a3e178764a33bdd47875938107ecd9ac, type: 2}
 --- !u!1 &1401487391
 GameObject:
   m_ObjectHideFlags: 0

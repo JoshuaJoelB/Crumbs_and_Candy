@@ -5741,8 +5741,54 @@ PrefabInstance:
     - {fileID: -8700617353114198275, guid: c7a4a536df9e59a40b6ea9bf9546c90b, type: 3}
     - {fileID: 65702495048144492, guid: c7a4a536df9e59a40b6ea9bf9546c90b, type: 3}
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: c7a4a536df9e59a40b6ea9bf9546c90b, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1395000022}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: c7a4a536df9e59a40b6ea9bf9546c90b, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1395000023}
   m_SourcePrefab: {fileID: 100100000, guid: c7a4a536df9e59a40b6ea9bf9546c90b, type: 3}
+--- !u!1 &1395000021 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: c7a4a536df9e59a40b6ea9bf9546c90b, type: 3}
+  m_PrefabInstance: {fileID: 2054246570}
+  m_PrefabAsset: {fileID: 0}
+--- !u!95 &1395000022
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1395000021}
+  m_Enabled: 1
+  m_Avatar: {fileID: 9000000, guid: c7a4a536df9e59a40b6ea9bf9546c90b, type: 3}
+  m_Controller: {fileID: 9100000, guid: 1d0a2010955f18d4ca1734d540546cab, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 1
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &1395000023
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1395000021}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7f3c1a2b4d5e6f708192a3b4c5d6e7f8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyAnimator
+  controller: {fileID: 9100000, guid: 1d0a2010955f18d4ca1734d540546cab, type: 2}
 --- !u!1 &2091202951
 GameObject:
   m_ObjectHideFlags: 0

@@ -556,6 +556,83 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls: []
+--- !u!1001 &246251203
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 168e74f517b85d34c86f36f13a80d566, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 0.8
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 168e74f517b85d34c86f36f13a80d566, type: 3}
+      propertyPath: m_LocalScale.y
+      value: 0.8
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 168e74f517b85d34c86f36f13a80d566, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 0.8
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 168e74f517b85d34c86f36f13a80d566, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 332.82
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 168e74f517b85d34c86f36f13a80d566, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -31.01
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 168e74f517b85d34c86f36f13a80d566, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -0.34
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 168e74f517b85d34c86f36f13a80d566, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.61091125
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 168e74f517b85d34c86f36f13a80d566, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 168e74f517b85d34c86f36f13a80d566, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.7916991
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 168e74f517b85d34c86f36f13a80d566, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 168e74f517b85d34c86f36f13a80d566, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 168e74f517b85d34c86f36f13a80d566, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: -104.689
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 168e74f517b85d34c86f36f13a80d566, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 168e74f517b85d34c86f36f13a80d566, type: 3}
+      propertyPath: m_Name
+      value: Porcelain doll@Catwalk Idle To Twist R
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects:
+    - {fileID: 8934777400606672865, guid: 168e74f517b85d34c86f36f13a80d566, type: 3}
+    - {fileID: 65702495048144492, guid: 168e74f517b85d34c86f36f13a80d566, type: 3}
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 168e74f517b85d34c86f36f13a80d566, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 627933855}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 168e74f517b85d34c86f36f13a80d566, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1395000002}
+  m_SourcePrefab: {fileID: 100100000, guid: 168e74f517b85d34c86f36f13a80d566, type: 3}
 --- !u!1 &259876924
 GameObject:
   m_ObjectHideFlags: 0
@@ -2120,6 +2197,46 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 585474400}
   m_CullTransparentMesh: 1
+--- !u!114 &1395000002
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 627933853}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7f3c1a2b4d5e6f708192a3b4c5d6e7f8, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PorcelainDollAnimator
+  controller: {fileID: 9100000, guid: a3e178764a33bdd47875938107ecd9ac, type: 2}
+--- !u!1 &627933853 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 168e74f517b85d34c86f36f13a80d566, type: 3}
+  m_PrefabInstance: {fileID: 246251203}
+  m_PrefabAsset: {fileID: 0}
+--- !u!95 &627933855
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 627933853}
+  m_Enabled: 1
+  m_Avatar: {fileID: 9000000, guid: 9ff9061badc6f9c41997edbd4773e560, type: 3}
+  m_Controller: {fileID: 9100000, guid: a3e178764a33bdd47875938107ecd9ac, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 1
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 1
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1 &642652595
 GameObject:
   m_ObjectHideFlags: 0
@@ -4088,77 +4205,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1329686505}
   m_CullTransparentMesh: 1
---- !u!1001 &1373627855
-PrefabInstance:
-  m_ObjectHideFlags: 0
-  serializedVersion: 2
-  m_Modification:
-    serializedVersion: 3
-    m_TransformParent: {fileID: 0}
-    m_Modifications:
-    - target: {fileID: -8679921383154817045, guid: 12535b9c23f3a8041b3740167bd5f484, type: 3}
-      propertyPath: m_LocalScale.x
-      value: 0.5
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 12535b9c23f3a8041b3740167bd5f484, type: 3}
-      propertyPath: m_LocalScale.y
-      value: 0.5
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 12535b9c23f3a8041b3740167bd5f484, type: 3}
-      propertyPath: m_LocalScale.z
-      value: 0.5
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 12535b9c23f3a8041b3740167bd5f484, type: 3}
-      propertyPath: m_LocalPosition.x
-      value: 333.26
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 12535b9c23f3a8041b3740167bd5f484, type: 3}
-      propertyPath: m_LocalPosition.y
-      value: -30.97
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 12535b9c23f3a8041b3740167bd5f484, type: 3}
-      propertyPath: m_LocalPosition.z
-      value: -1.35
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 12535b9c23f3a8041b3740167bd5f484, type: 3}
-      propertyPath: m_LocalRotation.w
-      value: 0.66223544
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 12535b9c23f3a8041b3740167bd5f484, type: 3}
-      propertyPath: m_LocalRotation.x
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 12535b9c23f3a8041b3740167bd5f484, type: 3}
-      propertyPath: m_LocalRotation.y
-      value: -0.74929583
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 12535b9c23f3a8041b3740167bd5f484, type: 3}
-      propertyPath: m_LocalRotation.z
-      value: -0
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 12535b9c23f3a8041b3740167bd5f484, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.x
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 12535b9c23f3a8041b3740167bd5f484, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.y
-      value: -97.059
-      objectReference: {fileID: 0}
-    - target: {fileID: -8679921383154817045, guid: 12535b9c23f3a8041b3740167bd5f484, type: 3}
-      propertyPath: m_LocalEulerAnglesHint.z
-      value: 0
-      objectReference: {fileID: 0}
-    - target: {fileID: 919132149155446097, guid: 12535b9c23f3a8041b3740167bd5f484, type: 3}
-      propertyPath: m_Name
-      value: Porcelain doll
-      objectReference: {fileID: 0}
-    m_RemovedComponents: []
-    m_RemovedGameObjects:
-    - {fileID: 8934777400606672865, guid: 12535b9c23f3a8041b3740167bd5f484, type: 3}
-    - {fileID: 65702495048144492, guid: 12535b9c23f3a8041b3740167bd5f484, type: 3}
-    m_AddedGameObjects: []
-    m_AddedComponents: []
-  m_SourcePrefab: {fileID: 100100000, guid: 12535b9c23f3a8041b3740167bd5f484, type: 3}
 --- !u!1 &1401487391
 GameObject:
   m_ObjectHideFlags: 0
@@ -41992,6 +42038,6 @@ SceneRoots:
   - {fileID: 3243306803388679911}
   - {fileID: 1181065809}
   - {fileID: 1444755848}
-  - {fileID: 1373627855}
   - {fileID: 1582593073}
   - {fileID: 892401354}
+  - {fileID: 246251203}

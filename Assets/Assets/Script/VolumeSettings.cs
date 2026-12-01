@@ -1,22 +1,18 @@
 using UnityEngine;
 using UnityEngine.UI;
 using TMPro;
-using UnityEngine.Audio;
 
 public class VolumeSettings : MonoBehaviour
 {
-    [Header("Audio Mixer")]
-    public AudioMixer audioMixer;
-
     [Header("UI")]
     public Slider volumeSlider;
     public TMP_Text volumeValueText;
 
-    private const string VolumeParameter = "MasterVolume";
+    private const string VolumeKey = "MasterVolume";
 
     private void Start()
     {
-        float savedVolume = PlayerPrefs.GetFloat("MasterVolume", 0.75f);
+        float savedVolume = PlayerPrefs.GetFloat(VolumeKey, 0.75f);
 
         volumeSlider.value = savedVolume;
 
@@ -27,10 +23,8 @@ public class VolumeSettings : MonoBehaviour
 
     public void SetVolume(float value)
     {
-        // Convert linear slider value to decibels
-        float volumeDB = value > 0.0001f ? Mathf.Log10(value) * 20f : -80f;
-
-        audioMixer.SetFloat(VolumeParameter, volumeDB);
+        // Global listener volume covers the music in every scene, routed to the mixer or not.
+        AudioListener.volume = value;
 
         // Display percentage
         if (volumeValueText != null)
@@ -39,7 +33,7 @@ public class VolumeSettings : MonoBehaviour
         }
 
         //Saved 
-        PlayerPrefs.SetFloat("MasterVolume", value);
+        PlayerPrefs.SetFloat(VolumeKey, value);
         PlayerPrefs.Save();
     }
 }

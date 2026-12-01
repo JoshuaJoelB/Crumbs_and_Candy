@@ -239,7 +239,8 @@ public class BattleManager : MonoBehaviour
     // Fallback for scenes saved before the component was attached: find the enemy by its controller.
     static readonly string[] EnemyControllerNames =
     {
-        "Porcelain Doll Animation Controler", "WilloWispAnimationControll", "witchanimatorcontroller"
+        "Porcelain Doll Animation Controler", "WilloWispAnimationControll", "witchanimatorcontroller",
+        "wolfanimationcontroll"
     };
 
     EnemyAnimator AttachEnemyAnimator()

@@ -344,8 +344,8 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 10905, guid: 0000000000000000f000000000000000, type: 0}
-  m_Type: 1
+  m_Sprite: {fileID: 4130640169021434097, guid: 60252a85905011a418e20aa6049c461e, type: 3}
+  m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
   m_FillMethod: 4
@@ -413,6 +413,7 @@ MonoBehaviour:
   nameText: {fileID: 4514209227158741482}
   descText: {fileID: 3558772001423051055}
   costText: {fileID: 8579809588694645401}
+  levelText: {fileID: 0}
   button: {fileID: 1663406172492823108}
 --- !u!1 &5494927211632576185
 GameObject:

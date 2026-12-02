@@ -324,8 +324,8 @@ Light:
   serializedVersion: 13
   m_Type: 2
   m_Color: {r: 1, g: 0.1585163, b: 0, a: 1}
-  m_Intensity: 100
-  m_Range: 100
+  m_Intensity: 10
+  m_Range: 10
   m_SpotAngle: 30
   m_InnerSpotAngle: 21.80208
   m_CookieSize2D: {x: 0.5, y: 0.5}
@@ -1968,7 +1968,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: -8274133419916619345, guid: b2bb9e8770bb90b4f90bb1232803e731, type: 3}
+  - {fileID: -3522955778539423533, guid: b2bb9e8770bb90b4f90bb1232803e731, type: 3}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -2073,8 +2073,8 @@ Transform:
   m_GameObject: {fileID: 5148817235856686821}
   serializedVersion: 2
   m_LocalRotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
-  m_LocalPosition: {x: 27, y: 3.8893533, z: -4}
-  m_LocalScale: {x: 2597.2659, y: 2597.2659, z: 2597.2659}
+  m_LocalPosition: {x: 27, y: 3.9, z: -43.1}
+  m_LocalScale: {x: 2597.2659, y: 7670.5054, z: 2597.2659}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 543450653148527129}

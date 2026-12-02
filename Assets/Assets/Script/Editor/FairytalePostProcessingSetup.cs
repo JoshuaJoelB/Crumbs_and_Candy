@@ -16,6 +16,8 @@ public static class FairytalePostProcessingSetup
     private const string SettingsDir = "Assets/Assets/Settings";
     private const string VolumesDir = SettingsDir + "/Volumes";
     private const string BaseProfilePath = SettingsDir + "/DefaultVolumeProfile.asset";
+    private const string MainMenuPath = "Assets/Assets/Scenes/MainMenu.unity";
+    private const string MainMenuProfilePath = VolumesDir + "/Fairytale_MainMenu.asset";
 
     private enum Mood { TealNight, TwilightViolet, CrimsonPlum }
 
@@ -91,6 +93,10 @@ public static class FairytalePostProcessingSetup
         var crimson = CreateOrUpdateProfile(VolumesDir + "/Fairytale_CrimsonPlum.asset", Mood.CrimsonPlum);
         var baseProfile = CreateOrUpdateProfile(BaseProfilePath, Mood.TealNight, true);
 
+        // The menu keeps ACES/bloom/vignette but drops the biome colour grade.
+        var mainMenu = CreateOrUpdateProfile(MainMenuProfilePath, Mood.TealNight);
+        NeutraliseProfile(mainMenu);
+
         // Both the global default and quality default share one clean baseline profile.
         foreach (var rpPath in new[] { SettingsDir + "/PC_RPAsset.asset", SettingsDir + "/Mobile_RPAsset.asset" })
         {
@@ -111,7 +117,7 @@ public static class FairytalePostProcessingSetup
 
         foreach (var entry in Scenes)
         {
-            ApplyToScene(entry, profiles[entry.mood]);
+            ApplyToScene(entry, entry.path == MainMenuPath ? mainMenu : profiles[entry.mood]);
             Debug.Log($"[Fairytale] {entry.path} -> {entry.mood}, fog {entry.fogDensity:F3}");
         }
 
@@ -181,6 +187,8 @@ public static class FairytalePostProcessingSetup
                 globals[i].enabled = false;
         }
 
+        // A disabled GameObject means the profile never reaches the volume stack.
+        global.gameObject.SetActive(true);
         global.isGlobal = true;
         global.priority = 0f;
         global.weight = 1f;
@@ -217,9 +225,10 @@ public static class FairytalePostProcessingSetup
         }
 
         if (globalCount != 1) return $"{globalCount} enabled global volumes";
+        if (!global.gameObject.activeInHierarchy) return "global volume GameObject is disabled";
         if (global.sharedProfile == null) return "global volume profile is missing";
 
-        string expected = ProfilePath(mood);
+        string expected = scene.path == MainMenuPath ? MainMenuProfilePath : ProfilePath(mood);
         if (AssetDatabase.GetAssetPath(global.sharedProfile) != expected)
             return $"global volume uses {AssetDatabase.GetAssetPath(global.sharedProfile)}, expected {expected}";
 
@@ -341,6 +350,28 @@ public static class FairytalePostProcessingSetup
             AssetDatabase.RemoveObjectFromAsset(component);
             Object.DestroyImmediate(component, true);
         }
+
+        EditorUtility.SetDirty(profile);
+    }
+
+    // Menu look: keep tone mapping, bloom and vignette, but drop the biome colour grade.
+    private static void NeutraliseProfile(VolumeProfile profile)
+    {
+        var color = GetOrAdd<ColorAdjustments>(profile);
+        Set(color.colorFilter, Color.white);
+        Set(color.contrast, 0f);
+        Set(color.saturation, 0f);
+
+        var whiteBalance = GetOrAdd<WhiteBalance>(profile);
+        Set(whiteBalance.temperature, 0f);
+        Set(whiteBalance.tint, 0f);
+
+        GetOrAdd<SplitToning>(profile).active = false;
+
+        var smh = GetOrAdd<ShadowsMidtonesHighlights>(profile);
+        Set(smh.shadows, Vector4.one);
+        Set(smh.midtones, Vector4.one);
+        Set(smh.highlights, Vector4.one);
 
         EditorUtility.SetDirty(profile);
     }

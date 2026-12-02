@@ -526,5 +526,11 @@
     "seen": 1796122397.0889146,
     "ast_hash": "1dce35bcab3775d41cdb7fb0ba8a29ee",
     "semantic_hash": ""
+  },
+  "Assets/Assets/Script/Editor/FairytalePostProcessingSetup.cs": {
+    "mtime": 1796206675.118834,
+    "seen": 1796206869.0709195,
+    "ast_hash": "e786b6fc37f302aa8bfae06da12f914c",
+    "semantic_hash": ""
   }
 }

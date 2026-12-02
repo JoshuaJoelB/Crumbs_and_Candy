@@ -1,32 +1,32 @@
-# Graph Report - Crumbs_and_Candy  (2026-12-01)
+# Graph Report - Crumbs_and_Candy  (2026-12-02)
 
 ## Corpus Check
-- 56 files · ~19,331 words
+- 57 files · ~20,676 words
 - Verdict: corpus is large enough that graph structure adds value.
-- Unclassified: 517 file(s) not represented in the graph (top: .meta 316, .asset 56, .fbx 32)
-- WARNING: 517 of 605 files seen (85%) have no supported extractor and are missing from this graph entirely. It may look complete while representing only part of the codebase.
+- Unclassified: 542 file(s) not represented in the graph (top: .meta 330, .asset 60, .fbx 32)
+- WARNING: 542 of 631 files seen (86%) have no supported extractor and are missing from this graph entirely. It may look complete while representing only part of the codebase.
 
 ## Summary
-- 1049 nodes · 1902 edges · 95 communities (46 shown, 49 thin omitted)
+- 1090 nodes · 1972 edges · 106 communities (52 shown, 54 thin omitted)
 - Extraction: 95% EXTRACTED · 5% INFERRED · 0% AMBIGUOUS · INFERRED: 94 edges (avg confidence: 0.83)
 - Token cost: 1,400 input · 1,300 output
 
 ## Graph Freshness
-- Built from commit: `7f4b6191`
+- Built from commit: `82031a5d`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
 ## Community Hubs (Navigation)
-- Battle Manager and Combat Flow
+- BattleManager
 - BlacksmithUI
 - Card Collection and Upgrades
 - Shop Manager and Purchase UI
 - Player Stats and Pause Menu
-- Player Movement and Door Triggers
-- com.unity.render-pipelines.core
+- PlayerMovement
+- FairytalePostProcessingSetup
 - Game Stats Manager
 - com.unity.test-framework@1.4.6
-- com.unity.ext.nunit
+- BattleManager.ApplyEffect
 - com.unity.modules.imageconversion
 - Enemy Database and Battle Triggers
 - Tutorial Readme Editor
@@ -35,7 +35,7 @@
 - Pause Menu and Location Title
 - Unity Package Lock (Audio Modules)
 - Card Effect Types
-- CardInstance
+- Animator
 - com.unity.modules.uielements@1.0.0
 - Unity Package Lock (XR Modules)
 - Unity Package Lock (Analytics)
@@ -48,23 +48,21 @@
 - Unity Package Lock (Visual Scripting)
 - Shop Database and Catalog
 - com.unity.splines@2.8.4
-- CardInventoryUI
-- Card Classes
 - MonoBehaviour
+- Card Classes
+- CardFlow
 - UI Sprites and Screen Backdrops
 - Shop Items and Stock
 - Unity Package Lock (Rider IDE)
-- dependencies
-- com.unity.modules.unitywebrequest@1.0.0
-- com.unity.mathematics
-- com.unity.nuget.mono-cecil@1.11.6
-- com.unity.inputsystem
-- com.unity.modules.imgui@1.0.0
+- com.unity.ide.rider
+- com.unity.modules.assetbundle
+- com.unity.ugui
+- com.unity.modules.terrain
+- CardInstance
 - Solution and Assembly Definitions
-- com.unity.modules.particlesystem@1.0.0
-- com.unity.probuilder
-- com.unity.modules.vectorgraphics
-- com.unity.modules.wind
+- StartBt
+- State
+- com.unity.searcher
 - com.unity.modules.umbra
 - Tree Texture Strips
 - Graphify Usage Rules
@@ -109,9 +107,20 @@
 - Night Sky HDR Photo
 - Plane Base Color Texture
 - BlacksmithInteraction
-- com.unity.searcher
-- DefeatUI
-- com.unity.modules.audio@1.0.0
+- com.unity.render-pipelines.core
+- com.unity.modules.tetgen
+- com.unity.modules.imgui@1.0.0
+- com.unity.shadergraph@17.0.3
+- CardInventoryUI
+- com.unity.ide.visualstudio
+- com.unity.modules.ui@1.0.0
+- com.unity.modules.unitywebrequest@1.0.0
+- com.unity.modules.unitywebrequestassetbundle
+- com.unity.modules.unitywebrequestaudio
+- com.unity.modules.screencapture
+- com.unity.modules.unityanalytics
+- com.unity.modules.unitywebrequesttexture
+- dependencies
 
 ## God Nodes (most connected - your core abstractions)
 1. `BattleManager` - 48 edges
@@ -144,87 +153,83 @@
 - **Tree 1 Texture Set (diffuse, normal/specular, shadow, translucency/gloss)** — assets_assets_tree_1_textures_diffuse_tree_diffuse_color_texture, assets_assets_tree_1_textures_normal_specular_tree_normal_specular_texture, assets_assets_tree_1_textures_shadow_tree_shadow_texture, assets_assets_tree_1_textures_translucency_gloss_tree_translucency_gloss_texture [INFERRED 0.85]
 - **TextMesh Pro Third-Party Asset Bundle (font, line-breaking tables, emoji sprites)** — assets_assets_textmesh_pro_fonts_liberationsans_ofl_liberation_font, assets_assets_textmesh_pro_resources_linebreaking_following_characters_character_set, assets_assets_textmesh_pro_resources_linebreaking_leading_characters_character_set, assets_assets_textmesh_pro_sprites_emojione_attribution_emojione [INFERRED 0.85]
 
-## Communities (95 total, 49 thin omitted)
-
-### Community 0 - "Battle Manager and Combat Flow"
-Cohesion: 0.05
-Nodes (11): PlayerController, BattleManager, IsBusy, State, Ended, EnemyTurn, Inactive, PlayerTurn (+3 more)
+## Communities (106 total, 54 thin omitted)
 
 ### Community 2 - "Card Collection and Upgrades"
-Cohesion: 0.08
-Nodes (17): CardCollection, CardAcquisitionLog, CardAcquisitionSource, EnemyReward, InitialDeck, RandomChest, Shop, PlayerCardCollectionSaveData (+9 more)
+Cohesion: 0.06
+Nodes (20): CardCollection, CardAcquisitionLog, CardAcquisitionSource, EnemyReward, InitialDeck, RandomChest, Shop, PlayerCardCollectionSaveData (+12 more)
 
 ### Community 3 - "Shop Manager and Purchase UI"
-Cohesion: 0.05
-Nodes (11): ShopCardItem, ShopUI, DamagePopup, CardInspectorItem, PlayerDataViewer, PlayerProfileSnapshot, PlayerProfile, MaxHp (+3 more)
-
-### Community 5 - "Player Movement and Door Triggers"
 Cohesion: 0.07
-Nodes (11): DoorExit, GameReset, PlayerMovement, Controller, CurrentInput, IsMoving, MoveSpeed, ShopInteraction (+3 more)
+Nodes (8): ShopCardItem, ShopUI, DamagePopup, PlayerProfile, MaxHp, XpToNext, ShopManager, IsOpen
 
-### Community 6 - "com.unity.render-pipelines.core"
-Cohesion: 0.13
-Nodes (16): depth, source, version, dependencies, depth, source, version, dependencies (+8 more)
+### Community 4 - "Player Stats and Pause Menu"
+Cohesion: 0.07
+Nodes (7): PlayerStats, atkValue, defValue, hpValue, spdValue, Readme, Section
+
+### Community 5 - "PlayerMovement"
+Cohesion: 0.07
+Nodes (10): DoorExit, PlayerMovement, Controller, CurrentInput, IsMoving, MoveSpeed, ShopInteraction, BattleTransfer (+2 more)
+
+### Community 6 - "FairytalePostProcessingSetup"
+Cohesion: 0.09
+Nodes (7): FairytalePostProcessingSetup, Mood, CrimsonPlum, TealNight, TwilightViolet, MoodValues, SceneEntry
 
 ### Community 7 - "Game Stats Manager"
-Cohesion: 0.12
+Cohesion: 0.11
 Nodes (5): GameStatsManager, Instance, StatBlock, StatBar, VolumeSettings
 
 ### Community 8 - "com.unity.test-framework@1.4.6"
-Cohesion: 0.12
-Nodes (17): dependencies, depth, source, url, version, depth, dependencies, depth (+9 more)
-
-### Community 9 - "com.unity.ext.nunit"
-Cohesion: 0.29
-Nodes (7): dependencies, depth, source, version, dependencies, com.unity.ext.nunit, com.unity.ext.nunit
+Cohesion: 0.11
+Nodes (19): dependencies, dependencies, depth, source, url, version, depth, dependencies (+11 more)
 
 ### Community 10 - "com.unity.modules.imageconversion"
-Cohesion: 0.12
-Nodes (16): dependencies, depth, source, version, dependencies, depth, source, version (+8 more)
+Cohesion: 0.33
+Nodes (6): dependencies, depth, source, version, com.unity.modules.imageconversion, com.unity.modules.imageconversion
 
 ### Community 11 - "Enemy Database and Battle Triggers"
 Cohesion: 0.29
 Nodes (3): EnemyCardEntry, EnemyData, EnemyDatabase
 
 ### Community 12 - "Tutorial Readme Editor"
-Cohesion: 0.08
-Nodes (14): PlayerStats, atkValue, defValue, hpValue, spdValue, PlayerDataViewerEditor, ReadmeEditor, BodyStyle (+6 more)
+Cohesion: 0.14
+Nodes (7): PlayerDataViewerEditor, ReadmeEditor, BodyStyle, ButtonStyle, HeadingStyle, LinkStyle, TitleStyle
 
 ### Community 13 - "com.unity.burst"
 Cohesion: 0.11
-Nodes (20): dependencies, depth, source, version, dependencies, depth, source, version (+12 more)
+Nodes (19): dependencies, depth, source, version, depth, source, version, dependencies (+11 more)
 
 ### Community 14 - "com.unity.modules.accessibility"
 Cohesion: 0.40
 Nodes (5): dependencies, depth, source, version, com.unity.modules.accessibility
 
 ### Community 15 - "Pause Menu and Location Title"
-Cohesion: 0.17
-Nodes (4): PauseMenu, Instance, IsPaused, LocationTitle
+Cohesion: 0.11
+Nodes (5): PauseMenu, Instance, IsPaused, GameReset, LocationTitle
 
 ### Community 16 - "Unity Package Lock (Audio Modules)"
 Cohesion: 0.09
-Nodes (24): dependencies, depth, source, version, dependencies, depth, source, version (+16 more)
+Nodes (23): dependencies, depth, source, version, dependencies, depth, source, version (+15 more)
 
 ### Community 17 - "Card Effect Types"
 Cohesion: 0.12
 Nodes (16): CardEffectType, AddJunkCards, Armor, ArmorAndDraw, CounterNextAttack, Damage, DamageAndReduce, DirectHpDamage (+8 more)
 
 ### Community 19 - "com.unity.modules.uielements@1.0.0"
-Cohesion: 0.20
-Nodes (10): depth, source, version, dependencies, depth, source, version, com.unity.modules.uielements@1.0.0 (+2 more)
+Cohesion: 0.10
+Nodes (21): dependencies, depth, source, url, version, depth, source, version (+13 more)
 
 ### Community 20 - "Unity Package Lock (XR Modules)"
 Cohesion: 0.12
 Nodes (17): dependencies, depth, source, version, dependencies, depth, source, version (+9 more)
 
 ### Community 21 - "Unity Package Lock (Analytics)"
-Cohesion: 0.05
-Nodes (38): dependencies, depth, source, version, dependencies, depth, source, version (+30 more)
+Cohesion: 0.08
+Nodes (27): dependencies, depth, source, version, dependencies, depth, source, version (+19 more)
 
 ### Community 22 - "Unity Package Lock (Text Modules)"
-Cohesion: 0.07
-Nodes (27): dependencies, depth, source, version, dependencies, depth, source, version (+19 more)
+Cohesion: 0.10
+Nodes (22): dependencies, depth, source, version, dependencies, depth, source, version (+14 more)
 
 ### Community 23 - "Card Data and Database"
 Cohesion: 0.22
@@ -239,28 +244,28 @@ Cohesion: 0.14
 Nodes (14): dependencies, com.unity.ai.navigation@2.0.16, com.unity.modules.cloth@1.0.0, com.unity.modules.imgui@1.0.0, com.unity.modules.terrain@1.0.0, com.unity.modules.umbra@1.0.0, com.unity.modules.unityanalytics@1.0.0, com.unity.modules.unitywebrequest@1.0.0 (+6 more)
 
 ### Community 26 - "com.unity.settings-manager@1.0.3"
-Cohesion: 0.29
-Nodes (7): dependencies, depth, source, url, version, com.unity.settings-manager@1.0.3, com.unity.settings-manager
+Cohesion: 0.14
+Nodes (14): dependencies, depth, source, version, dependencies, depth, source, url (+6 more)
 
 ### Community 27 - "Project Docs and Font Licenses"
 Cohesion: 0.17
 Nodes (13): Liberation Sans Font (Arimo/Tinos/Cousine lineage), SIL Open Font License 1.1, Line-Breaking Following (Closing) Character Set, Line-Breaking Leading (Opening) Character Set, TextMesh Pro Line-Breaking Character Pairing, EmojiOne Emoji Set, Unity Editor Version 6000.6.8f1, Card-Based Combat, Exploration and Resource Management (+5 more)
 
 ### Community 28 - "Unity Package Lock (Visual Scripting)"
-Cohesion: 0.17
-Nodes (12): dependencies, depth, source, url, version, dependencies, depth, source (+4 more)
+Cohesion: 0.11
+Nodes (18): dependencies, depth, source, url, version, dependencies, depth, source (+10 more)
 
 ### Community 30 - "com.unity.splines@2.8.4"
 Cohesion: 0.18
 Nodes (11): dependencies, depth, source, version, depth, source, url, version (+3 more)
 
+### Community 31 - "MonoBehaviour"
+Cohesion: 0.15
+Nodes (5): CardPrefabManager, CardUI, DefeatUI, EscapeUI, VictoryRewardUI
+
 ### Community 32 - "Card Classes"
 Cohesion: 0.22
 Nodes (8): CardClass, Basic, Berserker, Enemy, Mage, Normal, Trickster, Warrior
-
-### Community 33 - "MonoBehaviour"
-Cohesion: 0.21
-Nodes (3): CardPrefabManager, CardUI, VictoryRewardUI
 
 ### Community 34 - "UI Sprites and Screen Backdrops"
 Cohesion: 0.33
@@ -274,45 +279,29 @@ Nodes (5): ShopItem, CanPurchase, CardClass, CardInfo, CardName
 Cohesion: 0.33
 Nodes (6): dependencies, depth, source, url, version, com.unity.collab-proxy
 
-### Community 37 - "dependencies"
+### Community 37 - "com.unity.ide.rider"
+Cohesion: 0.33
+Nodes (6): dependencies, depth, source, url, version, com.unity.ide.rider
+
+### Community 38 - "com.unity.modules.assetbundle"
+Cohesion: 0.33
+Nodes (6): dependencies, depth, source, version, com.unity.modules.assetbundle, com.unity.modules.assetbundle
+
+### Community 39 - "com.unity.ugui"
 Cohesion: 0.17
-Nodes (12): dependencies, depth, source, url, version, dependencies, depth, source (+4 more)
+Nodes (12): dependencies, depth, source, version, dependencies, depth, source, url (+4 more)
 
-### Community 38 - "com.unity.modules.unitywebrequest@1.0.0"
-Cohesion: 0.08
-Nodes (29): dependencies, depth, source, version, dependencies, depth, source, version (+21 more)
+### Community 40 - "com.unity.modules.terrain"
+Cohesion: 0.18
+Nodes (11): dependencies, depth, source, version, dependencies, depth, source, version (+3 more)
 
-### Community 39 - "com.unity.mathematics"
-Cohesion: 0.29
-Nodes (7): dependencies, depth, source, version, dependencies, com.unity.mathematics, com.unity.mathematics
-
-### Community 40 - "com.unity.nuget.mono-cecil@1.11.6"
-Cohesion: 0.29
-Nodes (7): dependencies, depth, source, url, version, com.unity.nuget.mono-cecil@1.11.6, com.unity.nuget.mono-cecil
-
-### Community 41 - "com.unity.inputsystem"
-Cohesion: 0.33
-Nodes (6): dependencies, depth, source, url, version, com.unity.inputsystem
-
-### Community 42 - "com.unity.modules.imgui@1.0.0"
-Cohesion: 0.33
-Nodes (6): dependencies, depth, source, version, com.unity.modules.imgui@1.0.0, com.unity.modules.imgui
-
-### Community 44 - "com.unity.modules.particlesystem@1.0.0"
-Cohesion: 0.33
-Nodes (6): dependencies, depth, source, version, com.unity.modules.particlesystem@1.0.0, com.unity.modules.particlesystem
-
-### Community 45 - "com.unity.probuilder"
-Cohesion: 0.33
-Nodes (6): dependencies, depth, source, url, version, com.unity.probuilder
-
-### Community 46 - "com.unity.modules.vectorgraphics"
+### Community 46 - "State"
 Cohesion: 0.40
-Nodes (5): dependencies, depth, source, version, com.unity.modules.vectorgraphics
+Nodes (5): State, Ended, EnemyTurn, Inactive, PlayerTurn
 
-### Community 47 - "com.unity.modules.wind"
-Cohesion: 0.40
-Nodes (5): dependencies, depth, source, version, com.unity.modules.wind
+### Community 47 - "com.unity.searcher"
+Cohesion: 0.14
+Nodes (14): dependencies, depth, source, version, dependencies, depth, source, url (+6 more)
 
 ### Community 48 - "com.unity.modules.umbra"
 Cohesion: 0.40
@@ -322,33 +311,77 @@ Nodes (5): dependencies, depth, source, version, com.unity.modules.umbra
 Cohesion: 0.67
 Nodes (4): Tree Diffuse Color Texture Strip (near-uniform 64x1024), Tree Normal/Specular Texture Strip (near-uniform green-tinted 64x1024), Tree Shadow Texture Strip (near-uniform 64x1024), Tree Translucency/Gloss Texture Strip (near-uniform blue 64x1024)
 
-### Community 92 - "com.unity.searcher"
-Cohesion: 0.11
-Nodes (19): dependencies, depth, source, version, dependencies, depth, source, url (+11 more)
+### Community 92 - "com.unity.render-pipelines.core"
+Cohesion: 0.13
+Nodes (16): depth, source, version, dependencies, depth, source, version, dependencies (+8 more)
 
-### Community 98 - "com.unity.modules.audio@1.0.0"
-Cohesion: 0.09
-Nodes (23): dependencies, depth, source, version, dependencies, depth, source, version (+15 more)
+### Community 93 - "com.unity.modules.tetgen"
+Cohesion: 0.40
+Nodes (5): dependencies, depth, source, version, com.unity.modules.tetgen
+
+### Community 94 - "com.unity.modules.imgui@1.0.0"
+Cohesion: 0.15
+Nodes (13): dependencies, depth, source, version, dependencies, depth, source, version (+5 more)
+
+### Community 95 - "com.unity.shadergraph@17.0.3"
+Cohesion: 0.18
+Nodes (11): dependencies, depth, source, url, version, depth, source, version (+3 more)
+
+### Community 97 - "com.unity.ide.visualstudio"
+Cohesion: 0.33
+Nodes (6): dependencies, depth, source, url, version, com.unity.ide.visualstudio
+
+### Community 98 - "com.unity.modules.ui@1.0.0"
+Cohesion: 0.11
+Nodes (18): dependencies, depth, source, version, dependencies, depth, source, version (+10 more)
+
+### Community 99 - "com.unity.modules.unitywebrequest@1.0.0"
+Cohesion: 0.33
+Nodes (6): dependencies, depth, source, version, com.unity.modules.unitywebrequest@1.0.0, com.unity.modules.unitywebrequest
+
+### Community 100 - "com.unity.modules.unitywebrequestassetbundle"
+Cohesion: 0.33
+Nodes (6): dependencies, depth, source, version, com.unity.modules.unitywebrequestassetbundle, com.unity.modules.unitywebrequestassetbundle
+
+### Community 101 - "com.unity.modules.unitywebrequestaudio"
+Cohesion: 0.33
+Nodes (6): dependencies, depth, source, version, com.unity.modules.unitywebrequestaudio, com.unity.modules.unitywebrequestaudio
+
+### Community 102 - "com.unity.modules.screencapture"
+Cohesion: 0.40
+Nodes (5): dependencies, depth, source, version, com.unity.modules.screencapture
+
+### Community 103 - "com.unity.modules.unityanalytics"
+Cohesion: 0.40
+Nodes (5): dependencies, depth, source, version, com.unity.modules.unityanalytics
+
+### Community 104 - "com.unity.modules.unitywebrequesttexture"
+Cohesion: 0.40
+Nodes (5): dependencies, depth, source, version, com.unity.modules.unitywebrequesttexture
+
+### Community 105 - "dependencies"
+Cohesion: 0.40
+Nodes (5): dependencies, depth, source, version, com.unity.modules.unitywebrequestwww
 
 ## Knowledge Gaps
-- **79 isolated node(s):** `IsBusy`, `Ended`, `EnemyTurn`, `Inactive`, `PlayerTurn` (+74 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 384 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **49 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **82 isolated node(s):** `TealNight`, `TwilightViolet`, `CrimsonPlum`, `IsBusy`, `IsOpen` (+77 more)
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 402 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **54 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
-- **Why does `dependencies` connect `dependencies` to `com.unity.render-pipelines.core`, `com.unity.test-framework@1.4.6`, `com.unity.ext.nunit`, `com.unity.modules.imageconversion`, `com.unity.burst`, `com.unity.modules.accessibility`, `Unity Package Lock (Audio Modules)`, `com.unity.modules.uielements@1.0.0`, `Unity Package Lock (XR Modules)`, `Unity Package Lock (Analytics)`, `Unity Package Lock (Text Modules)`, `com.unity.settings-manager@1.0.3`, `Unity Package Lock (Visual Scripting)`, `com.unity.splines@2.8.4`, `Unity Package Lock (Rider IDE)`, `com.unity.modules.unitywebrequest@1.0.0`, `com.unity.mathematics`, `com.unity.nuget.mono-cecil@1.11.6`, `com.unity.inputsystem`, `com.unity.modules.imgui@1.0.0`, `com.unity.modules.particlesystem@1.0.0`, `com.unity.probuilder`, `com.unity.modules.vectorgraphics`, `com.unity.modules.wind`, `com.unity.modules.umbra`, `com.unity.searcher`, `com.unity.modules.audio@1.0.0`?**
-  _High betweenness centrality (0.117) - this node is a cross-community bridge._
-- **What connects `IsBusy`, `Ended`, `EnemyTurn` to the rest of the system?**
-  _79 weakly-connected nodes found - possible documentation gaps or missing edges._
-- **Should `Battle Manager and Combat Flow` be split into smaller, more focused modules?**
-  _Cohesion score 0.05009009009009009 - nodes in this community are weakly interconnected._
-- **Why does `BlacksmithUI` connect `BlacksmithUI` to `MonoBehaviour`, `Card Collection and Upgrades`, `Shop Manager and Purchase UI`, `Player Stats and Pause Menu`, `Player Movement and Door Triggers`, `Game Stats Manager`, `CardInstance`, `BlacksmithInteraction`, `DefeatUI`?**
-  _High betweenness centrality (0.039) - this node is a cross-community bridge._
+- **Why does `dependencies` connect `Unity Package Lock (Text Modules)` to `com.unity.test-framework@1.4.6`, `com.unity.modules.imageconversion`, `com.unity.burst`, `com.unity.modules.accessibility`, `Unity Package Lock (Audio Modules)`, `com.unity.modules.uielements@1.0.0`, `Unity Package Lock (XR Modules)`, `Unity Package Lock (Analytics)`, `com.unity.settings-manager@1.0.3`, `Unity Package Lock (Visual Scripting)`, `com.unity.splines@2.8.4`, `Unity Package Lock (Rider IDE)`, `com.unity.ide.rider`, `com.unity.modules.assetbundle`, `com.unity.ugui`, `com.unity.modules.terrain`, `com.unity.searcher`, `com.unity.modules.umbra`, `com.unity.render-pipelines.core`, `com.unity.modules.tetgen`, `com.unity.modules.imgui@1.0.0`, `com.unity.shadergraph@17.0.3`, `com.unity.ide.visualstudio`, `com.unity.modules.ui@1.0.0`, `com.unity.modules.unitywebrequest@1.0.0`, `com.unity.modules.unitywebrequestassetbundle`, `com.unity.modules.unitywebrequestaudio`, `com.unity.modules.screencapture`, `com.unity.modules.unityanalytics`, `com.unity.modules.unitywebrequesttexture`, `dependencies`?**
+  _High betweenness centrality (0.111) - this node is a cross-community bridge._
+- **What connects `TealNight`, `TwilightViolet`, `CrimsonPlum` to the rest of the system?**
+  _82 weakly-connected nodes found - possible documentation gaps or missing edges._
+- **Should `BattleManager` be split into smaller, more focused modules?**
+  _Cohesion score 0.13333333333333333 - nodes in this community are weakly interconnected._
+- **Why does `BattleManager` connect `BattleManager` to `CardFlow`, `Card Collection and Upgrades`, `Player Stats and Pause Menu`, `PlayerMovement`, `Game Stats Manager`, `BattleManager.ApplyEffect`, `BattleManager.EndBattle`, `CardDatabase.Get`, `State`, `Pause Menu and Location Title`, `Animator`, `BlacksmithInteraction`, `MonoBehaviour`?**
+  _High betweenness centrality (0.041) - this node is a cross-community bridge._
 - **Should `Card Collection and Upgrades` be split into smaller, more focused modules?**
-  _Cohesion score 0.07826546800634585 - nodes in this community are weakly interconnected._
-- **Why does `BattleManager` connect `Battle Manager and Combat Flow` to `MonoBehaviour`, `Card Collection and Upgrades`, `Player Stats and Pause Menu`, `Player Movement and Door Triggers`, `Game Stats Manager`, `BlacksmithInteraction`, `DefeatUI`?**
-  _High betweenness centrality (0.036) - this node is a cross-community bridge._
+  _Cohesion score 0.060191518467852256 - nodes in this community are weakly interconnected._
+- **Why does `BlacksmithUI` connect `BlacksmithUI` to `Card Collection and Upgrades`, `Shop Manager and Purchase UI`, `Player Stats and Pause Menu`, `PlayerMovement`, `Game Stats Manager`, `CardInstance`, `BlacksmithInteraction`, `MonoBehaviour`?**
+  _High betweenness centrality (0.034) - this node is a cross-community bridge._
 - **Should `Shop Manager and Purchase UI` be split into smaller, more focused modules?**
-  _Cohesion score 0.05341614906832298 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.06547619047619048 - nodes in this community are weakly interconnected._

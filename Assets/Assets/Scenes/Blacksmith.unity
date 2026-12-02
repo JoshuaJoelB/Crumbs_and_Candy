@@ -256,6 +256,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2234645168866947879, guid: 530330dff6532604c93713b599bea567, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4087175046145963740, guid: 530330dff6532604c93713b599bea567, type: 3}
       propertyPath: m_LocalPosition.x
       value: 0
@@ -267,6 +271,18 @@ PrefabInstance:
     - target: {fileID: 4358804918882308053, guid: 530330dff6532604c93713b599bea567, type: 3}
       propertyPath: m_Name
       value: Lantern-blue Variant
+      objectReference: {fileID: 0}
+    - target: {fileID: 6954320102047425376, guid: 530330dff6532604c93713b599bea567, type: 3}
+      propertyPath: m_Type
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 6954320102047425376, guid: 530330dff6532604c93713b599bea567, type: 3}
+      propertyPath: m_Range
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 6954320102047425376, guid: 530330dff6532604c93713b599bea567, type: 3}
+      propertyPath: m_Intensity
+      value: 10
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -965,9 +981,21 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2234645168866947879, guid: 530330dff6532604c93713b599bea567, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4358804918882308053, guid: 530330dff6532604c93713b599bea567, type: 3}
       propertyPath: m_Name
       value: Lantern-blue (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 6954320102047425376, guid: 530330dff6532604c93713b599bea567, type: 3}
+      propertyPath: m_Range
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 6954320102047425376, guid: 530330dff6532604c93713b599bea567, type: 3}
+      propertyPath: m_Intensity
+      value: 10
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -2202,6 +2230,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: PauseMenu
       objectReference: {fileID: 0}
+    - target: {fileID: 9153599910611863126, guid: 6d02ac3579f743740820813e1fec4886, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -2359,6 +2391,10 @@ PrefabInstance:
     - target: {fileID: 635658355769684619, guid: 0c009f543c007e24db07b108d6a52f48, type: 3}
       propertyPath: m_Name
       value: GoBackSr
+      objectReference: {fileID: 0}
+    - target: {fileID: 635658355769684619, guid: 0c009f543c007e24db07b108d6a52f48, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 3716041955239200660, guid: 0c009f543c007e24db07b108d6a52f48, type: 3}
       propertyPath: m_LocalPosition.x
@@ -6180,9 +6216,21 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2234645168866947879, guid: 530330dff6532604c93713b599bea567, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4358804918882308053, guid: 530330dff6532604c93713b599bea567, type: 3}
       propertyPath: m_Name
       value: Lantern-blue
+      objectReference: {fileID: 0}
+    - target: {fileID: 6954320102047425376, guid: 530330dff6532604c93713b599bea567, type: 3}
+      propertyPath: m_Range
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 6954320102047425376, guid: 530330dff6532604c93713b599bea567, type: 3}
+      propertyPath: m_Intensity
+      value: 10
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -11997,6 +12045,7 @@ SceneRoots:
   - {fileID: 1628611688}
   - {fileID: 1782934874}
   - {fileID: 2027637908}
+  - {fileID: 1393551260}
   - {fileID: 4452100669950917091}
   - {fileID: 1630474521}
   - {fileID: 1287316828}
@@ -12007,6 +12056,5 @@ SceneRoots:
   - {fileID: 1384953421}
   - {fileID: 418766424}
   - {fileID: 1392039394}
-  - {fileID: 1393551260}
   - {fileID: 1389903142}
   - {fileID: 2122376742}

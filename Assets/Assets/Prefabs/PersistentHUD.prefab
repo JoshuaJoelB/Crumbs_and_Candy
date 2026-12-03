@@ -226,6 +226,11 @@ MonoBehaviour:
   - WerewolfBattleScene
   - WitchBattleScene
   - WitchHouse
+  coinsText: {fileID: 3098628028932557643}
+  hpSlider: {fileID: 0}
+  hpText: {fileID: 0}
+  manaSlider: {fileID: 0}
+  manaText: {fileID: 0}
 --- !u!1001 &5874648091143545511
 PrefabInstance:
   m_ObjectHideFlags: 0

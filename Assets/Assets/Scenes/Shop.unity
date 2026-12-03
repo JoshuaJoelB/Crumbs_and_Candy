@@ -745,21 +745,21 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerDataViewer
   playerProfile:
-    level: 5
-    xp: 159
-    xpToNext: 250
-    coins: 192
-    maxHp: 140
-  totalOwnedCards: 13
-  totalUpgradedCards: 1
+    level: 1
+    xp: 0
+    xpToNext: 50
+    coins: 0
+    maxHp: 100
+  totalOwnedCards: 3
+  totalUpgradedCards: 0
   maxLevelCards: 0
   ownedCards:
-  - cardDisplayName: '[Level 2] Basic Attack (BASIC-001) [UPGRADED +1]'
+  - cardDisplayName: '[Level 1] Basic Attack (BASIC-001)'
     cardId: BASIC-001
     cardName: Basic Attack
-    level: 2
+    level: 1
     maxLevel: 3
-    isUpgraded: 1
+    isUpgraded: 0
     isMaxLevel: 0
     cardClass: 0
     quantity: 1
@@ -790,210 +790,32 @@ MonoBehaviour:
     cost: 0
     acquiredFrom: 0
     description: Restore {value} mana.
-  - cardDisplayName: '[Level 1] Heavy Attack (NOR-001)'
-    cardId: NOR-001
-    cardName: Heavy Attack
-    level: 1
-    maxLevel: 2
-    isUpgraded: 0
-    isMaxLevel: 0
-    cardClass: 1
-    quantity: 6
-    cost: 2
-    acquiredFrom: 0
-    description: Deal {value} physical damage.
-  - cardDisplayName: '[Level 1] Basic Guard (NOR-002)'
-    cardId: NOR-002
-    cardName: Basic Guard
-    level: 1
-    maxLevel: 2
-    isUpgraded: 0
-    isMaxLevel: 0
-    cardClass: 1
-    quantity: 7
-    cost: 1
-    acquiredFrom: 0
-    description: Gain {value} armor.
-  - cardDisplayName: '[Level 1] Fireball (MAG-001)'
-    cardId: MAG-001
-    cardName: Fireball
-    level: 1
-    maxLevel: 2
-    isUpgraded: 0
-    isMaxLevel: 0
-    cardClass: 3
-    quantity: 2
-    cost: 2
-    acquiredFrom: 0
-    description: Deal {value} magic damage.
-  - cardDisplayName: '[Level 1] Bloodthirst (BER-001)'
-    cardId: BER-001
-    cardName: Bloodthirst
-    level: 1
-    maxLevel: 2
-    isUpgraded: 0
-    isMaxLevel: 0
-    cardClass: 5
-    quantity: 1
-    cost: 2
-    acquiredFrom: 0
-    description: Deal {value} direct HP damage. Restore {secondary} HP.
-  - cardDisplayName: '[Level 1] Prankster (TRI-002)'
-    cardId: TRI-002
-    cardName: Prankster
-    level: 1
-    maxLevel: 2
-    isUpgraded: 0
-    isMaxLevel: 0
-    cardClass: 4
-    quantity: 1
-    cost: 1
-    acquiredFrom: 2
-    description: Add {value} Junk Card(s) to opponent's deck.
-  - cardDisplayName: '[Level 1] Frost Bind (MAG-002)'
-    cardId: MAG-002
-    cardName: Frost Bind
-    level: 1
-    maxLevel: 2
-    isUpgraded: 0
-    isMaxLevel: 0
-    cardClass: 3
-    quantity: 2
-    cost: 2
-    acquiredFrom: 2
-    description: Deal {value} magic damage. Reduce next attack by {secondary}.
-  - cardDisplayName: '[Level 1] Rampage (BER-002)'
-    cardId: BER-002
-    cardName: Rampage
-    level: 1
-    maxLevel: 2
-    isUpgraded: 0
-    isMaxLevel: 0
-    cardClass: 5
-    quantity: 1
-    cost: 3
-    acquiredFrom: 1
-    description: Attack {tertiary} times, {value} damage each.
-  - cardDisplayName: '[Level 1] Counter (TRI-001)'
-    cardId: TRI-001
-    cardName: Counter
-    level: 1
-    maxLevel: 2
-    isUpgraded: 0
-    isMaxLevel: 0
-    cardClass: 4
-    quantity: 1
-    cost: 2
-    acquiredFrom: 1
-    description: Counter next attack. Draw {value} card(s).
-  - cardDisplayName: '[Level 1] Pierce (WAR-002)'
-    cardId: WAR-002
-    cardName: Pierce
-    level: 1
-    maxLevel: 2
-    isUpgraded: 0
-    isMaxLevel: 0
-    cardClass: 2
-    quantity: 1
-    cost: 2
-    acquiredFrom: 1
-    description: Deal {value} direct HP damage.
-  - cardDisplayName: '[Level 1] Parry (WAR-001)'
-    cardId: WAR-001
-    cardName: Parry
-    level: 1
-    maxLevel: 2
-    isUpgraded: 0
-    isMaxLevel: 0
-    cardClass: 2
-    quantity: 1
-    cost: 1
-    acquiredFrom: 1
-    description: Nullify the opponent's next card. Draw {value} card(s).
   activeDeck:
-  - '[Level 2] Basic Attack (BASIC-001) [UPGRADED +1]'
+  - '[Level 1] Basic Attack (BASIC-001)'
   - '[Level 1] Basic Guard (BASIC-002)'
   - '[Level 1] Basic Mana (BASIC-003)'
-  - '[Level 1] Heavy Attack (NOR-001)'
-  - '[Level 1] Basic Guard (NOR-002)'
-  - '[Level 1] Fireball (MAG-001)'
-  - '[Level 1] Bloodthirst (BER-001)'
-  - '[Level 1] Prankster (TRI-002)'
-  - '[Level 1] Frost Bind (MAG-002)'
-  - '[Level 1] Rampage (BER-002)'
-  - '[Level 1] Counter (TRI-001)'
-  - '[Level 1] Pierce (WAR-002)'
-  - '[Level 1] Parry (WAR-001)'
   acquisitionHistory:
-  - cardId: NOR-001
-    source: 2
-    timestamp: 2026-11-23 21:46:02
-  - cardId: NOR-002
-    source: 2
-    timestamp: 2026-11-23 21:49:45
-  - cardId: NOR-002
-    source: 2
-    timestamp: 2026-11-23 21:54:41
-  - cardId: NOR-002
-    source: 2
-    timestamp: 2026-11-23 21:58:49
-  - cardId: MAG-001
-    source: 2
-    timestamp: 2026-11-23 22:01:46
-  - cardId: NOR-001
-    source: 2
-    timestamp: 2026-11-23 22:32:00
-  - cardId: NOR-002
-    source: 2
-    timestamp: 2026-11-23 22:39:56
-  - cardId: NOR-001
-    source: 2
-    timestamp: 2026-11-23 22:44:20
-  - cardId: NOR-001
-    source: 2
-    timestamp: 2026-11-23 23:23:31
-  - cardId: NOR-001
-    source: 2
-    timestamp: 2026-11-23 23:28:17
-  - cardId: NOR-002
-    source: 2
-    timestamp: 2026-11-23 23:32:30
-  - cardId: NOR-002
-    source: 2
-    timestamp: 2026-11-24 00:23:37
-  - cardId: TRI-002
-    source: 2
-    timestamp: 2026-11-24 00:26:41
-  - cardId: MAG-002
-    source: 2
-    timestamp: 2026-11-30 14:02:18
-  - cardId: MAG-002
-    source: 2
-    timestamp: 2026-11-30 14:09:31
-  - cardId: BER-002
-    source: 1
-    timestamp: 2026-11-30 14:11:36
-  - cardId: TRI-001
-    source: 1
-    timestamp: 2026-12-03 04:04:57
-  - cardId: WAR-002
-    source: 1
-    timestamp: 2026-12-03 04:12:46
-  - cardId: WAR-001
-    source: 1
-    timestamp: 2026-12-03 14:58:48
+  - cardId: BASIC-001
+    source: 0
+    timestamp: 2026-12-03 09:24:25
+  - cardId: BASIC-002
+    source: 0
+    timestamp: 2026-12-03 09:24:25
+  - cardId: BASIC-003
+    source: 0
+    timestamp: 2026-12-03 09:24:25
   shopCurrentOfferings:
   - '[Shop is CLOSED]'
-  - "Heavy Attack (NOR-001) \u2014 20 coins [OWNED]"
-  - "Basic Guard (NOR-002) \u2014 10 coins [OWNED]"
-  - "Parry (WAR-001) \u2014 10 coins [OWNED]"
-  - "Pierce (WAR-002) \u2014 20 coins [OWNED]"
-  - "Fireball (MAG-001) \u2014 20 coins [OWNED]"
-  - "Frost Bind (MAG-002) \u2014 20 coins [OWNED]"
-  - "Counter (TRI-001) \u2014 20 coins [OWNED]"
-  - "Prankster (TRI-002) \u2014 10 coins [OWNED]"
-  - "Bloodthirst (BER-001) \u2014 20 coins [OWNED]"
-  - "Rampage (BER-002) \u2014 30 coins [OWNED]"
+  - "Heavy Attack (NOR-001) \u2014 20 coins"
+  - "Basic Guard (NOR-002) \u2014 10 coins"
+  - "Parry (WAR-001) \u2014 10 coins"
+  - "Pierce (WAR-002) \u2014 20 coins"
+  - "Fireball (MAG-001) \u2014 20 coins"
+  - "Frost Bind (MAG-002) \u2014 20 coins"
+  - "Counter (TRI-001) \u2014 20 coins"
+  - "Prankster (TRI-002) \u2014 10 coins"
+  - "Bloodthirst (BER-001) \u2014 20 coins"
+  - "Rampage (BER-002) \u2014 30 coins"
   shopItemsAvailable: 10
   debugCardId: BASIC-001
   debugSource: 0
@@ -1704,6 +1526,26 @@ PrefabInstance:
       propertyPath: m_Name
       value: Stall
       objectReference: {fileID: 0}
+    - target: {fileID: -8089042110160284219, guid: 958959617e90b784f92c104683fe0093, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 1840035539215654679, guid: 958959617e90b784f92c104683fe0093, type: 3}
+    - target: {fileID: -8041596464523507351, guid: 958959617e90b784f92c104683fe0093, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2413751341462511734, guid: 958959617e90b784f92c104683fe0093, type: 3}
+    - target: {fileID: -8039216694009765281, guid: 958959617e90b784f92c104683fe0093, type: 3}
+      propertyPath: 'm_Materials.Array.data[1]'
+      value: 
+      objectReference: {fileID: 1493370413022115818, guid: 958959617e90b784f92c104683fe0093, type: 3}
+    - target: {fileID: -8039216694009765281, guid: 958959617e90b784f92c104683fe0093, type: 3}
+      propertyPath: 'm_Materials.Array.data[3]'
+      value: 
+      objectReference: {fileID: 1493370413022115818, guid: 958959617e90b784f92c104683fe0093, type: 3}
+    - target: {fileID: -8039216694009765281, guid: 958959617e90b784f92c104683fe0093, type: 3}
+      propertyPath: 'm_Materials.Array.data[4]'
+      value: 
+      objectReference: {fileID: 1493370413022115818, guid: 958959617e90b784f92c104683fe0093, type: 3}
     - target: {fileID: -6261894725114632512, guid: 958959617e90b784f92c104683fe0093, type: 3}
       propertyPath: m_LocalPosition.x
       value: 32.208508
@@ -1744,6 +1586,18 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: -13.606995
       objectReference: {fileID: 0}
+    - target: {fileID: -6093592463355912122, guid: 958959617e90b784f92c104683fe0093, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 5523053481396897384, guid: 958959617e90b784f92c104683fe0093, type: 3}
+    - target: {fileID: -4929788903857198384, guid: 958959617e90b784f92c104683fe0093, type: 3}
+      propertyPath: 'm_Materials.Array.data[1]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 2c031f9a2400d374eafa6264726db0f2, type: 2}
+    - target: {fileID: -4683669308469848369, guid: 958959617e90b784f92c104683fe0093, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 8975480819012031255, guid: 958959617e90b784f92c104683fe0093, type: 3}
     - target: {fileID: -4292154010595695564, guid: 958959617e90b784f92c104683fe0093, type: 3}
       propertyPath: m_LocalScale.x
       value: 6000
@@ -1768,6 +1622,14 @@ PrefabInstance:
       propertyPath: m_LocalPosition.z
       value: -157.5
       objectReference: {fileID: 0}
+    - target: {fileID: -2638602466122289914, guid: 958959617e90b784f92c104683fe0093, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 1129505859253339258, guid: 958959617e90b784f92c104683fe0093, type: 3}
+    - target: {fileID: -1461304994638716399, guid: 958959617e90b784f92c104683fe0093, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 8975480819012031255, guid: 958959617e90b784f92c104683fe0093, type: 3}
     - target: {fileID: -415136158766342463, guid: 958959617e90b784f92c104683fe0093, type: 3}
       propertyPath: m_RenderPostProcessing
       value: 1
@@ -1780,6 +1642,26 @@ PrefabInstance:
       propertyPath: m_Name
       value: 3paths_shoplvl2_evan
       objectReference: {fileID: 0}
+    - target: {fileID: 2639382852425779943, guid: 958959617e90b784f92c104683fe0093, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 752492319262309027, guid: 958959617e90b784f92c104683fe0093, type: 3}
+    - target: {fileID: 3532298813714540402, guid: 958959617e90b784f92c104683fe0093, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 8975480819012031255, guid: 958959617e90b784f92c104683fe0093, type: 3}
+    - target: {fileID: 5288443716063562830, guid: 958959617e90b784f92c104683fe0093, type: 3}
+      propertyPath: 'm_Materials.Array.data[7]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 23f8edac7a027514f9000f134ce1aea4, type: 2}
+    - target: {fileID: 5288443716063562830, guid: 958959617e90b784f92c104683fe0093, type: 3}
+      propertyPath: 'm_Materials.Array.data[15]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 7c0ff2e9e26e0ca4fa9c52dc85d70582, type: 2}
+    - target: {fileID: 5672680596854728633, guid: 958959617e90b784f92c104683fe0093, type: 3}
+      propertyPath: 'm_Materials.Array.data[3]'
+      value: 
+      objectReference: {fileID: 8975480819012031255, guid: 958959617e90b784f92c104683fe0093, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects:
     - {fileID: 9154161263216290988, guid: 958959617e90b784f92c104683fe0093, type: 3}
@@ -2648,6 +2530,133 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: -77.414, y: 45.422, z: -44.725}
+--- !u!1 &1262448566
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1262448569}
+  - component: {fileID: 1262448568}
+  - component: {fileID: 1262448567}
+  m_Layer: 0
+  m_Name: Spot Light
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1262448567
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1262448566}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 474bcb49853aa07438625e644c072ee6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Runtime::UnityEngine.Rendering.Universal.UniversalAdditionalLightData
+  m_UsePipelineSettings: 1
+  m_AdditionalLightsShadowResolutionTier: 2
+  m_CustomShadowLayers: 0
+  m_LightCookieSize: {x: 1, y: 1}
+  m_LightCookieOffset: {x: 0, y: 0}
+  m_SoftShadowQuality: 0
+  m_RenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_ShadowRenderingLayersMask:
+    serializedVersion: 0
+    m_Bits: 1
+  m_Version: 4
+  m_LightLayerMask: 1
+  m_ShadowLayerMask: 1
+  m_RenderingLayers: 1
+  m_ShadowRenderingLayers: 1
+--- !u!108 &1262448568
+Light:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1262448566}
+  m_Enabled: 1
+  serializedVersion: 13
+  m_Type: 2
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Intensity: 1
+  m_Range: 10
+  m_SpotAngle: 30
+  m_InnerSpotAngle: 21.80208
+  m_CookieSize2D: {x: 0.5, y: 0.5}
+  m_Shadows:
+    m_Type: 0
+    m_Resolution: -1
+    m_CustomResolution: -1
+    m_Strength: 1
+    m_Bias: 0.05
+    m_NormalBias: 0.4
+    m_NearPlane: 0.2
+    m_CullingMatrixOverride:
+      e00: 1
+      e01: 0
+      e02: 0
+      e03: 0
+      e10: 0
+      e11: 1
+      e12: 0
+      e13: 0
+      e20: 0
+      e21: 0
+      e22: 1
+      e23: 0
+      e30: 0
+      e31: 0
+      e32: 0
+      e33: 1
+    m_UseCullingMatrixOverride: 0
+  m_Cookie: {fileID: 0}
+  m_DrawHalo: 0
+  m_Flare: {fileID: 0}
+  m_RenderMode: 0
+  m_CullingMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_RenderingLayerMask: 1
+  m_Lightmapping: 4
+  m_LightShadowCasterMode: 0
+  m_AreaSize: {x: 1, y: 1}
+  m_BounceIntensity: 1
+  m_ColorTemperature: 6570
+  m_UseColorTemperature: 0
+  m_BoundingSphereOverride: {x: 0, y: 0, z: 0, w: 0}
+  m_UseBoundingSphereOverride: 0
+  m_UseViewFrustumForShadowCasterCull: 1
+  m_ForceVisible: 0
+  m_ShapeRadius: 0.025
+  m_ShadowAngle: 0
+  m_LightUnit: 1
+  m_LuxAtDistance: 1
+  m_EnableSpotReflector: 1
+--- !u!4 &1262448569
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1262448566}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0.7071068, y: 0, z: 0, w: 0.7071068}
+  m_LocalPosition: {x: -3.181, y: 1.346, z: -6.103}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 90, y: 0, z: 0}
 --- !u!1001 &1295613928
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -4591,3 +4600,4 @@ SceneRoots:
   - {fileID: 515558576}
   - {fileID: 1540511686}
   - {fileID: 23789863}
+  - {fileID: 1262448569}

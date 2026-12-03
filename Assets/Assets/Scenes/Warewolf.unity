@@ -119,6 +119,79 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
+--- !u!1001 &133121656
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 1455248668919796543, guid: b518c2bd68b2e124eb3701d0b6477fd2, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 1455248668919796543, guid: b518c2bd68b2e124eb3701d0b6477fd2, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3660499249683796159, guid: b518c2bd68b2e124eb3701d0b6477fd2, type: 3}
+      propertyPath: m_AnchorMax.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3660499249683796159, guid: b518c2bd68b2e124eb3701d0b6477fd2, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4376070367969305781, guid: b518c2bd68b2e124eb3701d0b6477fd2, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 1059.6217
+      objectReference: {fileID: 0}
+    - target: {fileID: 4376070367969305781, guid: b518c2bd68b2e124eb3701d0b6477fd2, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 350.68002
+      objectReference: {fileID: 0}
+    - target: {fileID: 4376070367969305781, guid: b518c2bd68b2e124eb3701d0b6477fd2, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4376070367969305781, guid: b518c2bd68b2e124eb3701d0b6477fd2, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4376070367969305781, guid: b518c2bd68b2e124eb3701d0b6477fd2, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4376070367969305781, guid: b518c2bd68b2e124eb3701d0b6477fd2, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4376070367969305781, guid: b518c2bd68b2e124eb3701d0b6477fd2, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4376070367969305781, guid: b518c2bd68b2e124eb3701d0b6477fd2, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4376070367969305781, guid: b518c2bd68b2e124eb3701d0b6477fd2, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4376070367969305781, guid: b518c2bd68b2e124eb3701d0b6477fd2, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6162146666556875766, guid: b518c2bd68b2e124eb3701d0b6477fd2, type: 3}
+      propertyPath: m_Name
+      value: PersistentHUD
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: b518c2bd68b2e124eb3701d0b6477fd2, type: 3}
 --- !u!43 &149046996
 Mesh:
   m_ObjectHideFlags: 0
@@ -558,7 +631,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1236537804829431712, guid: b8af80f7ecb168d498cb072120f3948b, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -374
+      value: -301
       objectReference: {fileID: 0}
     - target: {fileID: 5600277604270180431, guid: b8af80f7ecb168d498cb072120f3948b, type: 3}
       propertyPath: m_Name
@@ -763,7 +836,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1236537804829431712, guid: b8af80f7ecb168d498cb072120f3948b, type: 3}
       propertyPath: m_AnchoredPosition.y
-      value: -358
+      value: -299
       objectReference: {fileID: 0}
     - target: {fileID: 5600277604270180431, guid: b8af80f7ecb168d498cb072120f3948b, type: 3}
       propertyPath: m_Name
@@ -2427,3 +2500,4 @@ SceneRoots:
   - {fileID: 2043516838}
   - {fileID: 608202413}
   - {fileID: 526865791}
+  - {fileID: 133121656}

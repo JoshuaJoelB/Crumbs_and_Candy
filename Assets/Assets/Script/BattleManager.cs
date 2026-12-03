@@ -516,13 +516,40 @@ public class BattleManager : MonoBehaviour
 
     public IEnumerator ReturnToExploration()
     {
-        yield return new WaitForSeconds(1f);
+        if (PauseMenu.Instance != null && PauseMenu.Instance.IsPaused)
+            PauseMenu.Instance.Resume();
+        else
+            Time.timeScale = 1f;
+
+        yield return new WaitForSecondsRealtime(1f);
         if (lastVictory && !string.IsNullOrEmpty(BattleTransfer.enemyKey))
             BattleTransfer.defeated.Add(BattleTransfer.enemyKey);
 
         NPCBattleTrigger.ResetBattleLoading();
         state = State.Inactive;
-        SceneManager.LoadScene(BattleTransfer.explorationScene);
+        SceneManager.LoadScene(ResolveReturnScene());
+    }
+
+    public static string ResolveReturnScene()
+    {
+        if (!string.IsNullOrEmpty(BattleTransfer.explorationScene) &&
+            Application.CanStreamedLevelBeLoaded(BattleTransfer.explorationScene))
+        {
+            return BattleTransfer.explorationScene;
+        }
+
+        string activeScene = SceneManager.GetActiveScene().name;
+        string fallback = activeScene switch
+        {
+            "ScarecrowBattleScene" => "Scarecrow",
+            "PorcelainDollBattleScene" => "Doll",
+            "WerewolfBattleScene" => "Warewolf",
+            "WillOWispBattleScene" => "WillOWisp",
+            "WitchBattleScene" => "WITCH",
+            _ => "MainMenu"
+        };
+
+        return Application.CanStreamedLevelBeLoaded(fallback) ? fallback : "MainMenu";
     }
 
     void SpawnDamagePopup(int damage, RectTransform spawnPos)

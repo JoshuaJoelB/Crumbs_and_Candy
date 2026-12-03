@@ -1,13 +1,15 @@
 using System.Collections;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 using UnityEngine.UI;
+using TMPro;
 
 public class VictoryRewardUI : MonoBehaviour
 {
     [Header("Main UI")]
     public GameObject victoryPanel;
     public RectTransform panelToBounce; 
-    public TMPro.TMP_Text rewardText;
+    public TMP_Text rewardText;
 
     [Header("Card Reward")]
     public Transform cardContainer; 
@@ -20,43 +22,58 @@ public class VictoryRewardUI : MonoBehaviour
     private string currentRewardCardId;
     private CardUI spawnedCard;
 
-    void Start()
+    void Awake()
     {
         if (victoryPanel != null) victoryPanel.SetActive(false);
-        if (continueButton != null) continueButton.onClick.AddListener(OnContinueClicked);
-        
-        battleManager = FindObjectOfType<BattleManager>();
+        battleManager = BattleManager.Instance != null ? BattleManager.Instance : FindAnyObjectByType<BattleManager>();
+        BindContinueButton();
+    }
+
+    private void BindContinueButton()
+    {
+        if (continueButton != null)
+        {
+            continueButton.onClick.RemoveAllListeners();
+            continueButton.onClick.AddListener(OnContinueClicked);
+            continueButton.interactable = true;
+        }
+        else
+        {
+            Debug.LogError("Continue Button slot is EMPTY in the Inspector!");
+        }
     }
 
     public void ShowVictory(int xp, int coins, string rewardCardId)
     {
         currentRewardCardId = rewardCardId;
-        CardData data = CardDatabase.Get(rewardCardId);
+        CardData data = !string.IsNullOrEmpty(rewardCardId) ? CardDatabase.Get(rewardCardId) : null;
 
-        // I-update ang reward text (XP at Coins)
         if (rewardText != null)
             rewardText.text = $"+{xp} XP   +{coins} Coins";
         
-        // Linisin ang lumang card (kung meron man)
         if (spawnedCard != null) Destroy(spawnedCard.gameObject);
 
-        // I-instantiate ang bagong card prefab
-        if (cardPrefab != null && cardContainer != null)
+        if (data != null && cardPrefab != null && cardContainer != null)
         {
-        CardClass cClass = data.cardClass;
-        CardUI prefabToUse = CardPrefabManager.Instance.GetPrefab(data.cardClass, data.id);
-        spawnedCard = Instantiate(prefabToUse, cardContainer);
-        spawnedCard.Setup(new CardInstance(data), (c) => {});
-            
-            // I-setup ang card (walang onClick function dahil reward lang ito)
+            CardUI prefabToUse = cardPrefab;
+            if (CardPrefabManager.Instance != null)
+                prefabToUse = CardPrefabManager.Instance.GetPrefab(data.cardClass, data.id) ?? cardPrefab;
+                
+            spawnedCard = Instantiate(prefabToUse, cardContainer);
             spawnedCard.Setup(new CardInstance(data), (c) => {});
         }
+
+        Cursor.lockState = CursorLockMode.None;
+        Cursor.visible = true;
+
+        BindContinueButton();
 
         if (victoryPanel != null) 
         {
             victoryPanel.SetActive(true);
-            
-            // Bounce effect
+            victoryPanel.transform.SetAsLastSibling();
+            if (continueButton != null)
+                continueButton.transform.SetAsLastSibling();
             if (panelToBounce != null)
                 StartCoroutine(BounceEffect());
         }
@@ -72,7 +89,7 @@ public class VictoryRewardUI : MonoBehaviour
 
         while (timer < duration)
         {
-            timer += Time.deltaTime;
+            timer += Time.unscaledDeltaTime; // FIXED: Unscaled time so it works even if paused
             float progress = timer / duration;
             float scale = Mathf.Sin(progress * Mathf.PI * 1.5f) * 1.1f;
             panelToBounce.localScale = new Vector3(scale, scale, scale);
@@ -85,26 +102,40 @@ public class VictoryRewardUI : MonoBehaviour
 
         while (timer < duration)
         {
-            timer += Time.deltaTime;
+            timer += Time.unscaledDeltaTime;
             float progress = timer / duration;
             panelToBounce.localScale = Vector3.Lerp(overshootScale, originalScale, progress);
             yield return null;
         }
-        panelToBounce.localScale = originalScale;
+        
+        panelToBounce.localScale = originalScale; // Ensure it's exactly 1, 1, 1 at the end
     }
 
-    void OnContinueClicked()
+    public void OnContinueClicked()
     {
+        Debug.Log("Continue Button was clicked successfully!");
+
+        if (continueButton != null)
+            continueButton.interactable = false;
+
         if (!string.IsNullOrEmpty(currentRewardCardId))
-        {
             CardCollection.AddCard(currentRewardCardId);
-        }
 
         if (victoryPanel != null) victoryPanel.SetActive(false);
-        
+
+        if (battleManager == null)
+            battleManager = BattleManager.Instance != null ? BattleManager.Instance : FindAnyObjectByType<BattleManager>();
+
         if (battleManager != null)
         {
             battleManager.StartCoroutine(battleManager.ReturnToExploration());
+        }
+        else
+        {
+            Debug.LogWarning("BattleManager not found! Loading return scene directly.");
+            Time.timeScale = 1f;
+            NPCBattleTrigger.ResetBattleLoading();
+            SceneManager.LoadScene(BattleManager.ResolveReturnScene());
         }
     }
 }

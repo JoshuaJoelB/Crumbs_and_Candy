@@ -78,9 +78,9 @@
     "semantic_hash": "10fd8b163c98a5c33cf3c8239be92733"
   },
   "Assets/Assets/Script/BattleManager.cs": {
-    "mtime": 1796126954.1566472,
-    "seen": 1796127340.946222,
-    "ast_hash": "a5743e0d5563000168a958ad251bf374",
+    "mtime": 1796286878.0065403,
+    "seen": 1796286932.8719263,
+    "ast_hash": "173637b703d674351bb60d36e120bafd",
     "semantic_hash": ""
   },
   "Assets/Assets/Script/BattleTransfer.cs": {
@@ -180,10 +180,10 @@
     "semantic_hash": "9b8a59ea8d776e1f16f0a8d019016da4"
   },
   "Assets/Assets/Script/EnemyScript/EnemyData.cs": {
-    "mtime": 1795481112.7610533,
-    "seen": 1796117176.2140458,
-    "ast_hash": "e2a36a360b949f47353b9a8e666c4d6b",
-    "semantic_hash": "e2a36a360b949f47353b9a8e666c4d6b"
+    "mtime": 1796282157.8379579,
+    "seen": 1796283500.8753834,
+    "ast_hash": "e0ea71c870a53a3973e609649c832492",
+    "semantic_hash": ""
   },
   "Assets/Assets/Script/EnemyScript/EnemyDatabase.cs": {
     "mtime": 1795699441.6601038,
@@ -246,10 +246,10 @@
     "semantic_hash": "56bf09834a6489713eca4cdd375cd46a"
   },
   "Assets/Assets/Script/VictoryRewardUI.cs": {
-    "mtime": 1795437218.04569,
-    "seen": 1796117176.2140615,
-    "ast_hash": "6adf712d5c3e1f2c4e904740e3c84379",
-    "semantic_hash": "6adf712d5c3e1f2c4e904740e3c84379"
+    "mtime": 1796286783.008661,
+    "seen": 1796286932.8720324,
+    "ast_hash": "57faef744429bdb0646b9d3634a85910",
+    "semantic_hash": ""
   },
   "Assets/Assets/Script/VolumeSettings.cs": {
     "mtime": 1796129222.953633,
@@ -354,10 +354,10 @@
     "semantic_hash": "5ba2580fe228338a0c3f5fbf84517da0"
   },
   "README.md": {
-    "mtime": 1795699441.7039182,
-    "seen": 1796117176.2140853,
-    "ast_hash": "a0f4cafb946135033d7dbd4590e7c519",
-    "semantic_hash": "a0f4cafb946135033d7dbd4590e7c519"
+    "mtime": 1796260151.4008105,
+    "seen": 1796283500.8754811,
+    "ast_hash": "87696fa051544ddca5880c49cfed235e",
+    "semantic_hash": ""
   },
   "Assets/Assets/Scenes/Scripts/Close.png": {
     "mtime": 1795364763.6189132,
@@ -531,6 +531,48 @@
     "mtime": 1796215666.6604905,
     "seen": 1796215990.0889535,
     "ast_hash": "be0130b48d28ad89b575e87b17ded9ae",
+    "semantic_hash": ""
+  },
+  "Assets/Assets/Scenes/Scripts/GlobalHUD.cs": {
+    "mtime": 1796270872.087508,
+    "seen": 1796283500.8752568,
+    "ast_hash": "21672905f74f85c4603bf29de7f69d94",
+    "semantic_hash": ""
+  },
+  "Assets/Assets/Scenes/Scripts/HUDVisibilityController.cs": {
+    "mtime": 1796282157.7406898,
+    "seen": 1796283500.8752637,
+    "ast_hash": "1a305904240980ac5be1b31bb6bcb645",
+    "semantic_hash": ""
+  },
+  "Assets/Assets/Scenes/Scripts/PersistentUI.cs": {
+    "mtime": 1796270872.1266334,
+    "seen": 1796283500.8752744,
+    "ast_hash": "72405d9cd601d506a1b17120e4221038",
+    "semantic_hash": ""
+  },
+  "Assets/Assets/Scenes/Scripts/SceneUIController.cs": {
+    "mtime": 1796270872.164704,
+    "seen": 1796283500.8752885,
+    "ast_hash": "85b3dfc9ef0ca9a64158e693c1fe1ba0",
+    "semantic_hash": ""
+  },
+  "Assets/Assets/Prefabs/6 1.png": {
+    "mtime": 1796260151.0902884,
+    "seen": 1796283500.8754995,
+    "ast_hash": "b118e18cbdab5cb676bcc74702cde78f",
+    "semantic_hash": ""
+  },
+  "Assets/Assets/Prefabs/7 1.png": {
+    "mtime": 1796260151.139334,
+    "seen": 1796283500.8755088,
+    "ast_hash": "8a037daf077c2f692fc0147f6b41eff7",
+    "semantic_hash": ""
+  },
+  "Assets/Assets/Scenes/PreFabs/Character/Hit and Run (1)-no-bg.png": {
+    "mtime": 1796270872.009907,
+    "seen": 1796283500.8755188,
+    "ast_hash": "4ec7e10e283465d6e04b4c88bbb3937e",
     "semantic_hash": ""
   }
 }

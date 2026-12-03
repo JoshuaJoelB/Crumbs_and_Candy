@@ -3117,6 +3117,63 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 999887704}
   m_CullTransparentMesh: 1
+--- !u!1001 &1081260250
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 2787345972542092117, guid: dcc8f9d5ad17f784aab1921d399002c5, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 331.471
+      objectReference: {fileID: 0}
+    - target: {fileID: 2787345972542092117, guid: dcc8f9d5ad17f784aab1921d399002c5, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -28.83
+      objectReference: {fileID: 0}
+    - target: {fileID: 2787345972542092117, guid: dcc8f9d5ad17f784aab1921d399002c5, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -2.12
+      objectReference: {fileID: 0}
+    - target: {fileID: 2787345972542092117, guid: dcc8f9d5ad17f784aab1921d399002c5, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: -0.000000033942992
+      objectReference: {fileID: 0}
+    - target: {fileID: 2787345972542092117, guid: dcc8f9d5ad17f784aab1921d399002c5, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.44958878
+      objectReference: {fileID: 0}
+    - target: {fileID: 2787345972542092117, guid: dcc8f9d5ad17f784aab1921d399002c5, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0.00000006743747
+      objectReference: {fileID: 0}
+    - target: {fileID: 2787345972542092117, guid: dcc8f9d5ad17f784aab1921d399002c5, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.8932356
+      objectReference: {fileID: 0}
+    - target: {fileID: 2787345972542092117, guid: dcc8f9d5ad17f784aab1921d399002c5, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: -180
+      objectReference: {fileID: 0}
+    - target: {fileID: 2787345972542092117, guid: dcc8f9d5ad17f784aab1921d399002c5, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 233.435
+      objectReference: {fileID: 0}
+    - target: {fileID: 2787345972542092117, guid: dcc8f9d5ad17f784aab1921d399002c5, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3307177904886835695, guid: dcc8f9d5ad17f784aab1921d399002c5, type: 3}
+      propertyPath: m_Name
+      value: SCARECROW
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: dcc8f9d5ad17f784aab1921d399002c5, type: 3}
 --- !u!1 &1129261302
 GameObject:
   m_ObjectHideFlags: 0
@@ -3541,12 +3598,12 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerDataViewer
   playerProfile:
-    level: 1
-    xp: 0
-    xpToNext: 50
-    coins: 0
-    maxHp: 100
-  totalOwnedCards: 3
+    level: 5
+    xp: 129
+    xpToNext: 250
+    coins: 252
+    maxHp: 140
+  totalOwnedCards: 10
   totalUpgradedCards: 0
   maxLevelCards: 0
   ownedCards:
@@ -3586,32 +3643,162 @@ MonoBehaviour:
     cost: 0
     acquiredFrom: 0
     description: Restore {value} mana.
+  - cardDisplayName: '[Level 1] Heavy Attack (NOR-001)'
+    cardId: NOR-001
+    cardName: Heavy Attack
+    level: 1
+    maxLevel: 2
+    isUpgraded: 0
+    isMaxLevel: 0
+    cardClass: 1
+    quantity: 6
+    cost: 2
+    acquiredFrom: 0
+    description: Deal {value} physical damage.
+  - cardDisplayName: '[Level 1] Basic Guard (NOR-002)'
+    cardId: NOR-002
+    cardName: Basic Guard
+    level: 1
+    maxLevel: 2
+    isUpgraded: 0
+    isMaxLevel: 0
+    cardClass: 1
+    quantity: 7
+    cost: 1
+    acquiredFrom: 0
+    description: Gain {value} armor.
+  - cardDisplayName: '[Level 1] Fireball (MAG-001)'
+    cardId: MAG-001
+    cardName: Fireball
+    level: 1
+    maxLevel: 2
+    isUpgraded: 0
+    isMaxLevel: 0
+    cardClass: 3
+    quantity: 2
+    cost: 2
+    acquiredFrom: 0
+    description: Deal {value} magic damage.
+  - cardDisplayName: '[Level 1] Bloodthirst (BER-001)'
+    cardId: BER-001
+    cardName: Bloodthirst
+    level: 1
+    maxLevel: 2
+    isUpgraded: 0
+    isMaxLevel: 0
+    cardClass: 5
+    quantity: 1
+    cost: 2
+    acquiredFrom: 0
+    description: Deal {value} direct HP damage. Restore {secondary} HP.
+  - cardDisplayName: '[Level 1] Prankster (TRI-002)'
+    cardId: TRI-002
+    cardName: Prankster
+    level: 1
+    maxLevel: 2
+    isUpgraded: 0
+    isMaxLevel: 0
+    cardClass: 4
+    quantity: 1
+    cost: 1
+    acquiredFrom: 2
+    description: Add {value} Junk Card(s) to opponent's deck.
+  - cardDisplayName: '[Level 1] Frost Bind (MAG-002)'
+    cardId: MAG-002
+    cardName: Frost Bind
+    level: 1
+    maxLevel: 2
+    isUpgraded: 0
+    isMaxLevel: 0
+    cardClass: 3
+    quantity: 2
+    cost: 2
+    acquiredFrom: 2
+    description: Deal {value} magic damage. Reduce next attack by {secondary}.
+  - cardDisplayName: '[Level 1] Rampage (BER-002)'
+    cardId: BER-002
+    cardName: Rampage
+    level: 1
+    maxLevel: 2
+    isUpgraded: 0
+    isMaxLevel: 0
+    cardClass: 5
+    quantity: 1
+    cost: 3
+    acquiredFrom: 1
+    description: Attack {tertiary} times, {value} damage each.
   activeDeck:
   - '[Level 1] Basic Attack (BASIC-001)'
   - '[Level 1] Basic Guard (BASIC-002)'
   - '[Level 1] Basic Mana (BASIC-003)'
+  - '[Level 1] Heavy Attack (NOR-001)'
+  - '[Level 1] Basic Guard (NOR-002)'
+  - '[Level 1] Fireball (MAG-001)'
+  - '[Level 1] Bloodthirst (BER-001)'
+  - '[Level 1] Prankster (TRI-002)'
+  - '[Level 1] Frost Bind (MAG-002)'
+  - '[Level 1] Rampage (BER-002)'
   acquisitionHistory:
-  - cardId: BASIC-001
-    source: 0
-    timestamp: 2026-11-30 03:26:43
-  - cardId: BASIC-002
-    source: 0
-    timestamp: 2026-11-30 03:26:43
-  - cardId: BASIC-003
-    source: 0
-    timestamp: 2026-11-30 03:26:43
+  - cardId: NOR-001
+    source: 2
+    timestamp: 2026-11-23 21:46:02
+  - cardId: NOR-002
+    source: 2
+    timestamp: 2026-11-23 21:49:45
+  - cardId: NOR-002
+    source: 2
+    timestamp: 2026-11-23 21:54:41
+  - cardId: NOR-002
+    source: 2
+    timestamp: 2026-11-23 21:58:49
+  - cardId: MAG-001
+    source: 2
+    timestamp: 2026-11-23 22:01:46
+  - cardId: NOR-001
+    source: 2
+    timestamp: 2026-11-23 22:32:00
+  - cardId: NOR-002
+    source: 2
+    timestamp: 2026-11-23 22:39:56
+  - cardId: NOR-001
+    source: 2
+    timestamp: 2026-11-23 22:44:20
+  - cardId: NOR-001
+    source: 2
+    timestamp: 2026-11-23 23:23:31
+  - cardId: NOR-001
+    source: 2
+    timestamp: 2026-11-23 23:28:17
+  - cardId: NOR-002
+    source: 2
+    timestamp: 2026-11-23 23:32:30
+  - cardId: NOR-002
+    source: 2
+    timestamp: 2026-11-24 00:23:37
+  - cardId: TRI-002
+    source: 2
+    timestamp: 2026-11-24 00:26:41
+  - cardId: MAG-002
+    source: 2
+    timestamp: 2026-11-30 14:02:18
+  - cardId: MAG-002
+    source: 2
+    timestamp: 2026-11-30 14:09:31
+  - cardId: BER-002
+    source: 1
+    timestamp: 2026-11-30 14:11:36
   shopCurrentOfferings:
   - '[Shop is CLOSED]'
-  - "Heavy Attack (NOR-001) \u2014 20 coins"
-  - "Basic Guard (NOR-002) \u2014 10 coins"
+  - "Heavy Attack (NOR-001) \u2014 20 coins [OWNED]"
+  - "Basic Guard (NOR-002) \u2014 10 coins [OWNED]"
   - "Parry (WAR-001) \u2014 10 coins"
   - "Pierce (WAR-002) \u2014 20 coins"
-  - "Fireball (MAG-001) \u2014 20 coins"
-  - "Frost Bind (MAG-002) \u2014 20 coins"
+  - "Fireball (MAG-001) \u2014 20 coins [OWNED]"
+  - "Frost Bind (MAG-002) \u2014 20 coins [OWNED]"
   - "Counter (TRI-001) \u2014 20 coins"
-  - "Prankster (TRI-002) \u2014 10 coins"
-  - "Bloodthirst (BER-001) \u2014 20 coins"
-  - "Rampage (BER-002) \u2014 30 coins"
+  - "Prankster (TRI-002) \u2014 10 coins [OWNED]"
+  - "Bloodthirst (BER-001) \u2014 20 coins [OWNED]"
+  - "Rampage (BER-002) \u2014 30 coins [OWNED]"
   shopItemsAvailable: 10
   debugCardId: BASIC-001
   debugSource: 1
@@ -5019,120 +5206,6 @@ RectTransform:
   m_AnchoredPosition: {x: -5, y: 0}
   m_SizeDelta: {x: -20, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
---- !u!1 &1682559336
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1682559340}
-  - component: {fileID: 1682559339}
-  - component: {fileID: 1682559338}
-  - component: {fileID: 1682559337}
-  m_Layer: 0
-  m_Name: Enemy
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!136 &1682559337
-CapsuleCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1682559336}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 0
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 2
-  m_Radius: 0.5
-  m_Height: 2
-  m_Direction: 1
-  m_Center: {x: 0, y: 0, z: 0}
---- !u!23 &1682559338
-MeshRenderer:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1682559336}
-  m_Enabled: 1
-  m_CastShadows: 1
-  m_ReceiveShadows: 1
-  m_DynamicOccludee: 1
-  m_StaticShadowCaster: 0
-  m_MotionVectors: 1
-  m_LightProbeUsage: 1
-  m_ReflectionProbeUsage: 1
-  m_RayTracingMode: 2
-  m_RayTraceProcedural: 0
-  m_RayTracingAccelStructBuildFlagsOverride: 0
-  m_RayTracingAccelStructBuildFlags: 1
-  m_SmallMeshCulling: 1
-  m_ForceMeshLod: -1
-  m_MeshLodSelectionBias: 0
-  m_RenderingLayerMask: 1
-  m_RendererPriority: 0
-  m_Materials:
-  - {fileID: 2100000, guid: 7217c231ba6f8564e95f347e4c0c65e1, type: 2}
-  m_StaticBatchInfo:
-    firstSubMesh: 0
-    subMeshCount: 0
-  m_StaticBatchRoot: {fileID: 0}
-  m_ProbeAnchor: {fileID: 0}
-  m_LightProbeVolumeOverride: {fileID: 0}
-  m_ScaleInLightmap: 1
-  m_ReceiveGI: 1
-  m_PreserveUVs: 0
-  m_IgnoreNormalsForChartDetection: 0
-  m_ImportantGI: 0
-  m_StitchLightmapSeams: 1
-  m_SelectedEditorRenderState: 3
-  m_MinimumChartSize: 4
-  m_AutoUVMaxDistance: 0.5
-  m_AutoUVMaxAngle: 89
-  m_LightmapParameters: {fileID: 0}
-  m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
-  m_SortingOrder: 0
-  m_MaskInteraction: 0
-  m_AdditionalVertexStreams: {fileID: 0}
---- !u!33 &1682559339
-MeshFilter:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1682559336}
-  m_Mesh: {fileID: 10208, guid: 0000000000000000e000000000000000, type: 0}
---- !u!4 &1682559340
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1682559336}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 331.97, y: -30.05, z: -1.78}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1769111195
 GameObject:
   m_ObjectHideFlags: 0
@@ -42005,9 +42078,9 @@ SceneRoots:
   - {fileID: 435448382}
   - {fileID: 710677592}
   - {fileID: 433627427}
-  - {fileID: 1682559340}
   - {fileID: 3243306803388679911}
   - {fileID: 1181065809}
   - {fileID: 1444755848}
   - {fileID: 892112922}
   - {fileID: 1496471376}
+  - {fileID: 1081260250}

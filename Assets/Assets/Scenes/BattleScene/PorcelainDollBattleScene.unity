@@ -2048,8 +2048,8 @@ RectTransform:
   m_LocalScale: {x: 0, y: 0, z: 0}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 703397559}
   - {fileID: 1889564197}
+  - {fileID: 703397559}
   - {fileID: 728046872}
   - {fileID: 1500188}
   - {fileID: 847377907}
@@ -3593,11 +3593,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerDataViewer
   playerProfile:
-    level: 1
+    level: 2
     xp: 0
-    xpToNext: 50
-    coins: 0
-    maxHp: 100
+    xpToNext: 100
+    coins: 25
+    maxHp: 110
   totalOwnedCards: 3
   totalUpgradedCards: 0
   maxLevelCards: 0

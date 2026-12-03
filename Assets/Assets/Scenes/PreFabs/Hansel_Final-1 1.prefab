@@ -148,6 +148,7 @@ MonoBehaviour:
   smoothRotation: 1
   rotationSmoothTime: 0.12
   autoLockCursor: 1
+  walkingSfx: {fileID: 8300000, guid: 6027638cdd5f505459fd2f1f7de6a096, type: 3}
 --- !u!1 &5037148401620838103
 GameObject:
   m_ObjectHideFlags: 0

@@ -48,6 +48,14 @@ public class BattleManager : MonoBehaviour
     Animator playerAnimator;
     EnemyAnimator enemyAnimator;
 
+    [Header("Audio / SFX")]
+    public AudioClip cardAttackSfx;
+    public AudioClip hanselAttackSfx;
+    public AudioClip damageTakenSfx;
+    public AudioClip victorySfx;
+    public AudioClip defeatSfx;
+    AudioSource sfxSource;
+
     Combatant player, enemy;
     EnemyData enemyData;
     CardFlow flow = new CardFlow();
@@ -83,6 +91,15 @@ public class BattleManager : MonoBehaviour
         Instance = this;
         battlePanel.SetActive(false);
         endTurnButton.onClick.AddListener(OnEndTurnClicked);
+        sfxSource = GetComponent<AudioSource>();
+        if (sfxSource == null) sfxSource = gameObject.AddComponent<AudioSource>();
+        sfxSource.playOnAwake = false;
+        sfxSource.loop = false;
+    }
+
+    void PlaySfx(AudioClip clip)
+    {
+        if (clip != null && sfxSource != null) sfxSource.PlayOneShot(clip);
     }
 
     void Start()
@@ -305,6 +322,8 @@ public class BattleManager : MonoBehaviour
         {
             SpawnDamagePopup(damageDealt, enemyPopupPos);
             if (enemyAnimator != null) enemyAnimator.Damage();
+            PlaySfx(cardAttackSfx);
+            PlaySfx(hanselAttackSfx);
         }
     }
 
@@ -449,6 +468,7 @@ public class BattleManager : MonoBehaviour
         {
             SpawnDamagePopup(damageDealt, playerPopupPos);
             if (playerAnimator != null) playerAnimator.SetTrigger("Pain");
+            PlaySfx(damageTakenSfx);
         }
     }
 
@@ -457,6 +477,12 @@ public class BattleManager : MonoBehaviour
         if (state == State.Ended || state == State.Inactive) return;
         state = State.Ended; 
         lastVictory = victory;
+
+        foreach (var source in FindObjectsByType<AudioSource>(FindObjectsSortMode.None))
+        {
+            if (source != sfxSource && source.isPlaying) source.Stop();
+        }
+        PlaySfx(victory ? victorySfx : defeatSfx);
 
         if (victory)
         {

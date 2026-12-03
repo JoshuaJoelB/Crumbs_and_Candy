@@ -45,7 +45,11 @@ public class PlayerMovement : MonoBehaviour
     [Tooltip("Ignore WASD while the cursor is unlocked (prevents moving while clicking UI).")]
     [SerializeField] private bool blockInputWhenCursorUnlocked = false;
 
+    [Header("Audio")]
+    [SerializeField] private AudioClip walkingSfx;
+
     private CharacterController controller;
+    private AudioSource walkingAudioSource;
 
     private Vector3 currentHorizontalVelocity;
     private float verticalVelocity;
@@ -61,6 +65,11 @@ public class PlayerMovement : MonoBehaviour
     {
         controller = GetComponent<CharacterController>();
         targetYaw = transform.eulerAngles.y;
+        walkingAudioSource = GetComponent<AudioSource>();
+        if (walkingAudioSource == null) walkingAudioSource = gameObject.AddComponent<AudioSource>();
+        walkingAudioSource.playOnAwake = false;
+        walkingAudioSource.loop = true;
+        walkingAudioSource.clip = walkingSfx;
     }
 
     private void Start()
@@ -86,6 +95,7 @@ public class PlayerMovement : MonoBehaviour
         currentHorizontalVelocity = Vector3.zero;
         verticalVelocity = 0f;
         currentYawVelocity = 0f;
+        if (walkingAudioSource != null && walkingAudioSource.isPlaying) walkingAudioSource.Stop();
     }
 
     public void LockCursor()
@@ -110,6 +120,23 @@ public class PlayerMovement : MonoBehaviour
         UpdateHorizontalVelocity(moveDirection, dt);
         UpdateRotation(moveDirection, dt);
         ApplyMotion(dt);
+        UpdateWalkingAudio();
+    }
+
+    private void UpdateWalkingAudio()
+    {
+        if (walkingAudioSource == null || walkingSfx == null) return;
+        if (walkingAudioSource.clip != walkingSfx) walkingAudioSource.clip = walkingSfx;
+
+        bool shouldPlay = IsMoving && Time.timeScale > 0f && controller != null && controller.enabled && controller.isGrounded;
+        if (shouldPlay)
+        {
+            if (!walkingAudioSource.isPlaying) walkingAudioSource.Play();
+        }
+        else
+        {
+            if (walkingAudioSource.isPlaying) walkingAudioSource.Stop();
+        }
     }
 
     // ---------------------------------------------------------------- input

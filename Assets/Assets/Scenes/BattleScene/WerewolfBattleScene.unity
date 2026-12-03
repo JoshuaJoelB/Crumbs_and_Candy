@@ -1598,6 +1598,11 @@ MonoBehaviour:
   escapeUI: {fileID: 0}
   playerAnimatorController: {fileID: 9100000, guid: d959cfa9cd03f4140b52f5ca630a5600, type: 2}
   playerAvatar: {fileID: 9000000, guid: 22c9e12a9b3ac9b48bf36ca085dd558f, type: 3}
+  cardAttackSfx: {fileID: 8300000, guid: 91a429e567a6f16428b905b7778625af, type: 3}
+  hanselAttackSfx: {fileID: 8300000, guid: 6ffc99599367dc54ca5b889599cb0d5d, type: 3}
+  damageTakenSfx: {fileID: 8300000, guid: 2f459d98f8d64204fac30e242ef6d2bf, type: 3}
+  victorySfx: {fileID: 8300000, guid: 3836b328a820ac444b97341007bc10a8, type: 3}
+  defeatSfx: {fileID: 8300000, guid: c5af62b53e108f9459f1fa4f21e5089d, type: 3}
 --- !u!224 &435448382
 RectTransform:
   m_ObjectHideFlags: 0

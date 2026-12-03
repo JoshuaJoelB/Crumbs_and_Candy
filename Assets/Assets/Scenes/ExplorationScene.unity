@@ -684,6 +684,7 @@ MonoBehaviour:
   cameraTransform: {fileID: 0}
   autoLockCursor: 1
   blockInputWhenCursorUnlocked: 0
+  walkingSfx: {fileID: 8300000, guid: 6027638cdd5f505459fd2f1f7de6a096, type: 3}
 --- !u!143 &1167580644
 CharacterController:
   m_ObjectHideFlags: 0

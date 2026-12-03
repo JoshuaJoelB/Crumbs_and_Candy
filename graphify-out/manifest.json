@@ -36,10 +36,10 @@
     "semantic_hash": "b1de1667d3107d7b7e51eb2a53f5b2eb"
   },
   "Assets/Assets/Scenes/Scripts/PlayerMovement.cs": {
-    "mtime": 1796011651.859704,
-    "seen": 1796117176.214014,
-    "ast_hash": "21571d41eb3338a76670d8a7c6b966bf",
-    "semantic_hash": "21571d41eb3338a76670d8a7c6b966bf"
+    "mtime": 1796289328.2740743,
+    "seen": 1796289524.1482916,
+    "ast_hash": "c3abc7a0563b24ffe28dc21a34e3dd13",
+    "semantic_hash": ""
   },
   "Assets/Assets/Scenes/Scripts/ShopCardItem.cs": {
     "mtime": 1795441319.350896,
@@ -78,9 +78,9 @@
     "semantic_hash": "10fd8b163c98a5c33cf3c8239be92733"
   },
   "Assets/Assets/Script/BattleManager.cs": {
-    "mtime": 1796286878.0065403,
-    "seen": 1796286932.8719263,
-    "ast_hash": "173637b703d674351bb60d36e120bafd",
+    "mtime": 1796289302.8927484,
+    "seen": 1796289524.14832,
+    "ast_hash": "b962fe06765b27c3ebff4731211ee0b8",
     "semantic_hash": ""
   },
   "Assets/Assets/Script/BattleTransfer.cs": {
@@ -573,6 +573,66 @@
     "mtime": 1796270872.009907,
     "seen": 1796283500.8755188,
     "ast_hash": "4ec7e10e283465d6e04b4c88bbb3937e",
+    "semantic_hash": ""
+  },
+  "Assets/Assets/MUSIC/SFX/card/card_attack.wav": {
+    "mtime": 1796286672.1576674,
+    "seen": 1796289524.1485758,
+    "ast_hash": "c0574eae597ab88f34c7b301729953b6",
+    "semantic_hash": ""
+  },
+  "Assets/Assets/MUSIC/SFX/envirorment/mixkit-campfire-night-wind-1736.wav": {
+    "mtime": 1796261838.642,
+    "seen": 1796289524.1485796,
+    "ast_hash": "2ddc82b081cf8cf3e0914f644bec4f2f",
+    "semantic_hash": ""
+  },
+  "Assets/Assets/MUSIC/SFX/envirorment/mixkit-crickets-and-insects-in-the-wild-ambience-39.wav": {
+    "mtime": 1796261838.4600904,
+    "seen": 1796289524.1485827,
+    "ast_hash": "032e1694f811216f81b01ddd56f74071",
+    "semantic_hash": ""
+  },
+  "Assets/Assets/MUSIC/SFX/envirorment/mixkit-quiet-forest-ambience-1220.wav": {
+    "mtime": 1796261839.1551354,
+    "seen": 1796289524.1485856,
+    "ast_hash": "e292a9a71cef6689deaca5cc1e59a36b",
+    "semantic_hash": ""
+  },
+  "Assets/Assets/MUSIC/SFX/envirorment/mixkit-wind-blowing-ambience-2658.wav": {
+    "mtime": 1796261838.77225,
+    "seen": 1796289524.1485882,
+    "ast_hash": "ba765b7010c97496f899e3d6cfd072fb",
+    "semantic_hash": ""
+  },
+  "Assets/Assets/MUSIC/SFX/game result/7Lament_for_a_Frozen_Canopy.mp3": {
+    "mtime": 1796286674.371215,
+    "seen": 1796289524.1485908,
+    "ast_hash": "791441cad12093912ccd74c0df94df8e",
+    "semantic_hash": ""
+  },
+  "Assets/Assets/MUSIC/SFX/game result/8game over.mp3": {
+    "mtime": 1796286674.4520223,
+    "seen": 1796289524.1485937,
+    "ast_hash": "830e212dd276467d2d34c8222ecdb30e",
+    "semantic_hash": ""
+  },
+  "Assets/Assets/MUSIC/SFX/movement/hansel/12Damage Taken Sound.mp3": {
+    "mtime": 1796261838.183421,
+    "seen": 1796289524.1485965,
+    "ast_hash": "4ccd26520b8f7cbf44b6a2b7b726cd51",
+    "semantic_hash": ""
+  },
+  "Assets/Assets/MUSIC/SFX/movement/hansel/hansel_attacked.mp3": {
+    "mtime": 1796286674.2250085,
+    "seen": 1796289524.1485987,
+    "ast_hash": "6ee64c14ff8764bd456535c4fbdce9c2",
+    "semantic_hash": ""
+  },
+  "Assets/Assets/MUSIC/SFX/movement/hansel/hansel_walking.wav": {
+    "mtime": 1796286674.1780286,
+    "seen": 1796289524.148601,
+    "ast_hash": "b93c24aebd819f51afae2df1c9b3af6e",
     "semantic_hash": ""
   }
 }

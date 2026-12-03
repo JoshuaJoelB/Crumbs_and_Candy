@@ -249,6 +249,10 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: -7918335002988649766, guid: 3982346da0ad4084bba1d802c6765613, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: -8583780622465393609, guid: 3982346da0ad4084bba1d802c6765613, type: 3}
     - target: {fileID: -7839927598545586036, guid: 3982346da0ad4084bba1d802c6765613, type: 3}
       propertyPath: m_LocalPosition.x
       value: 91.4
@@ -1074,7 +1078,7 @@ MonoBehaviour:
   priority: 0
   blendDistance: 0
   weight: 1
-  sharedProfile: {fileID: 11400000, guid: 25b0388b84785fe48bbeee4aefc753a9, type: 2}
+  sharedProfile: {fileID: 11400000, guid: 74bb0d369e9fbce42ba2ec5ba6606917, type: 2}
 --- !u!4 &1054972172
 Transform:
   m_ObjectHideFlags: 0

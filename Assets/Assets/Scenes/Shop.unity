@@ -219,6 +219,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Nextt
       objectReference: {fileID: 0}
+    - target: {fileID: 5600277604270180431, guid: b8af80f7ecb168d498cb072120f3948b, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 7174537450344650249, guid: b8af80f7ecb168d498cb072120f3948b, type: 3}
       propertyPath: m_text
       value: Press SPACE to enter Warewolf
@@ -741,12 +745,12 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerDataViewer
   playerProfile:
-    level: 1
-    xp: 0
-    xpToNext: 50
-    coins: 0
-    maxHp: 100
-  totalOwnedCards: 3
+    level: 5
+    xp: 139
+    xpToNext: 250
+    coins: 257
+    maxHp: 140
+  totalOwnedCards: 10
   totalUpgradedCards: 0
   maxLevelCards: 0
   ownedCards:
@@ -786,32 +790,162 @@ MonoBehaviour:
     cost: 0
     acquiredFrom: 0
     description: Restore {value} mana.
+  - cardDisplayName: '[Level 1] Heavy Attack (NOR-001)'
+    cardId: NOR-001
+    cardName: Heavy Attack
+    level: 1
+    maxLevel: 2
+    isUpgraded: 0
+    isMaxLevel: 0
+    cardClass: 1
+    quantity: 6
+    cost: 2
+    acquiredFrom: 0
+    description: Deal {value} physical damage.
+  - cardDisplayName: '[Level 1] Basic Guard (NOR-002)'
+    cardId: NOR-002
+    cardName: Basic Guard
+    level: 1
+    maxLevel: 2
+    isUpgraded: 0
+    isMaxLevel: 0
+    cardClass: 1
+    quantity: 7
+    cost: 1
+    acquiredFrom: 0
+    description: Gain {value} armor.
+  - cardDisplayName: '[Level 1] Fireball (MAG-001)'
+    cardId: MAG-001
+    cardName: Fireball
+    level: 1
+    maxLevel: 2
+    isUpgraded: 0
+    isMaxLevel: 0
+    cardClass: 3
+    quantity: 2
+    cost: 2
+    acquiredFrom: 0
+    description: Deal {value} magic damage.
+  - cardDisplayName: '[Level 1] Bloodthirst (BER-001)'
+    cardId: BER-001
+    cardName: Bloodthirst
+    level: 1
+    maxLevel: 2
+    isUpgraded: 0
+    isMaxLevel: 0
+    cardClass: 5
+    quantity: 1
+    cost: 2
+    acquiredFrom: 0
+    description: Deal {value} direct HP damage. Restore {secondary} HP.
+  - cardDisplayName: '[Level 1] Prankster (TRI-002)'
+    cardId: TRI-002
+    cardName: Prankster
+    level: 1
+    maxLevel: 2
+    isUpgraded: 0
+    isMaxLevel: 0
+    cardClass: 4
+    quantity: 1
+    cost: 1
+    acquiredFrom: 2
+    description: Add {value} Junk Card(s) to opponent's deck.
+  - cardDisplayName: '[Level 1] Frost Bind (MAG-002)'
+    cardId: MAG-002
+    cardName: Frost Bind
+    level: 1
+    maxLevel: 2
+    isUpgraded: 0
+    isMaxLevel: 0
+    cardClass: 3
+    quantity: 2
+    cost: 2
+    acquiredFrom: 2
+    description: Deal {value} magic damage. Reduce next attack by {secondary}.
+  - cardDisplayName: '[Level 1] Rampage (BER-002)'
+    cardId: BER-002
+    cardName: Rampage
+    level: 1
+    maxLevel: 2
+    isUpgraded: 0
+    isMaxLevel: 0
+    cardClass: 5
+    quantity: 1
+    cost: 3
+    acquiredFrom: 1
+    description: Attack {tertiary} times, {value} damage each.
   activeDeck:
   - '[Level 1] Basic Attack (BASIC-001)'
   - '[Level 1] Basic Guard (BASIC-002)'
   - '[Level 1] Basic Mana (BASIC-003)'
+  - '[Level 1] Heavy Attack (NOR-001)'
+  - '[Level 1] Basic Guard (NOR-002)'
+  - '[Level 1] Fireball (MAG-001)'
+  - '[Level 1] Bloodthirst (BER-001)'
+  - '[Level 1] Prankster (TRI-002)'
+  - '[Level 1] Frost Bind (MAG-002)'
+  - '[Level 1] Rampage (BER-002)'
   acquisitionHistory:
-  - cardId: BASIC-001
-    source: 0
-    timestamp: 2026-11-30 03:26:43
-  - cardId: BASIC-002
-    source: 0
-    timestamp: 2026-11-30 03:26:43
-  - cardId: BASIC-003
-    source: 0
-    timestamp: 2026-11-30 03:26:43
+  - cardId: NOR-001
+    source: 2
+    timestamp: 2026-11-23 21:46:02
+  - cardId: NOR-002
+    source: 2
+    timestamp: 2026-11-23 21:49:45
+  - cardId: NOR-002
+    source: 2
+    timestamp: 2026-11-23 21:54:41
+  - cardId: NOR-002
+    source: 2
+    timestamp: 2026-11-23 21:58:49
+  - cardId: MAG-001
+    source: 2
+    timestamp: 2026-11-23 22:01:46
+  - cardId: NOR-001
+    source: 2
+    timestamp: 2026-11-23 22:32:00
+  - cardId: NOR-002
+    source: 2
+    timestamp: 2026-11-23 22:39:56
+  - cardId: NOR-001
+    source: 2
+    timestamp: 2026-11-23 22:44:20
+  - cardId: NOR-001
+    source: 2
+    timestamp: 2026-11-23 23:23:31
+  - cardId: NOR-001
+    source: 2
+    timestamp: 2026-11-23 23:28:17
+  - cardId: NOR-002
+    source: 2
+    timestamp: 2026-11-23 23:32:30
+  - cardId: NOR-002
+    source: 2
+    timestamp: 2026-11-24 00:23:37
+  - cardId: TRI-002
+    source: 2
+    timestamp: 2026-11-24 00:26:41
+  - cardId: MAG-002
+    source: 2
+    timestamp: 2026-11-30 14:02:18
+  - cardId: MAG-002
+    source: 2
+    timestamp: 2026-11-30 14:09:31
+  - cardId: BER-002
+    source: 1
+    timestamp: 2026-11-30 14:11:36
   shopCurrentOfferings:
   - '[Shop is CLOSED]'
-  - "Heavy Attack (NOR-001) \u2014 20 coins"
-  - "Basic Guard (NOR-002) \u2014 10 coins"
+  - "Heavy Attack (NOR-001) \u2014 20 coins [OWNED]"
+  - "Basic Guard (NOR-002) \u2014 10 coins [OWNED]"
   - "Parry (WAR-001) \u2014 10 coins"
   - "Pierce (WAR-002) \u2014 20 coins"
-  - "Fireball (MAG-001) \u2014 20 coins"
-  - "Frost Bind (MAG-002) \u2014 20 coins"
+  - "Fireball (MAG-001) \u2014 20 coins [OWNED]"
+  - "Frost Bind (MAG-002) \u2014 20 coins [OWNED]"
   - "Counter (TRI-001) \u2014 20 coins"
-  - "Prankster (TRI-002) \u2014 10 coins"
-  - "Bloodthirst (BER-001) \u2014 20 coins"
-  - "Rampage (BER-002) \u2014 30 coins"
+  - "Prankster (TRI-002) \u2014 10 coins [OWNED]"
+  - "Bloodthirst (BER-001) \u2014 20 coins [OWNED]"
+  - "Rampage (BER-002) \u2014 30 coins [OWNED]"
   shopItemsAvailable: 10
   debugCardId: BASIC-001
   debugSource: 0
@@ -1292,6 +1426,10 @@ PrefabInstance:
     - target: {fileID: 9153599910611863126, guid: 6d02ac3579f743740820813e1fec4886, type: 3}
       propertyPath: m_Name
       value: PauseMenu
+      objectReference: {fileID: 0}
+    - target: {fileID: 9153599910611863126, guid: 6d02ac3579f743740820813e1fec4886, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -2558,6 +2696,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Canvas
       objectReference: {fileID: 0}
+    - target: {fileID: 5600277604270180431, guid: b8af80f7ecb168d498cb072120f3948b, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 7174537450344650249, guid: b8af80f7ecb168d498cb072120f3948b, type: 3}
       propertyPath: m_text
       value: 'Press SPACE to go back to Scarecrow
@@ -2653,7 +2795,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6534636010396012885, guid: c6ba9c71e13d04c4598459646111e3f8, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8328729105254938433, guid: c6ba9c71e13d04c4598459646111e3f8, type: 3}
       propertyPath: m_Pivot.x

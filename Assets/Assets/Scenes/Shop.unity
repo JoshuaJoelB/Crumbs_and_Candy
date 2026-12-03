@@ -748,9 +748,9 @@ MonoBehaviour:
     level: 5
     xp: 139
     xpToNext: 250
-    coins: 257
+    coins: 217
     maxHp: 140
-  totalOwnedCards: 10
+  totalOwnedCards: 12
   totalUpgradedCards: 0
   maxLevelCards: 0
   ownedCards:
@@ -874,6 +874,30 @@ MonoBehaviour:
     cost: 3
     acquiredFrom: 1
     description: Attack {tertiary} times, {value} damage each.
+  - cardDisplayName: '[Level 1] Counter (TRI-001)'
+    cardId: TRI-001
+    cardName: Counter
+    level: 1
+    maxLevel: 2
+    isUpgraded: 0
+    isMaxLevel: 0
+    cardClass: 4
+    quantity: 1
+    cost: 2
+    acquiredFrom: 1
+    description: Counter next attack. Draw {value} card(s).
+  - cardDisplayName: '[Level 1] Pierce (WAR-002)'
+    cardId: WAR-002
+    cardName: Pierce
+    level: 1
+    maxLevel: 2
+    isUpgraded: 0
+    isMaxLevel: 0
+    cardClass: 2
+    quantity: 1
+    cost: 2
+    acquiredFrom: 1
+    description: Deal {value} direct HP damage.
   activeDeck:
   - '[Level 1] Basic Attack (BASIC-001)'
   - '[Level 1] Basic Guard (BASIC-002)'
@@ -885,6 +909,8 @@ MonoBehaviour:
   - '[Level 1] Prankster (TRI-002)'
   - '[Level 1] Frost Bind (MAG-002)'
   - '[Level 1] Rampage (BER-002)'
+  - '[Level 1] Counter (TRI-001)'
+  - '[Level 1] Pierce (WAR-002)'
   acquisitionHistory:
   - cardId: NOR-001
     source: 2
@@ -934,15 +960,21 @@ MonoBehaviour:
   - cardId: BER-002
     source: 1
     timestamp: 2026-11-30 14:11:36
+  - cardId: TRI-001
+    source: 1
+    timestamp: 2026-12-03 04:04:57
+  - cardId: WAR-002
+    source: 1
+    timestamp: 2026-12-03 04:12:46
   shopCurrentOfferings:
   - '[Shop is CLOSED]'
   - "Heavy Attack (NOR-001) \u2014 20 coins [OWNED]"
   - "Basic Guard (NOR-002) \u2014 10 coins [OWNED]"
   - "Parry (WAR-001) \u2014 10 coins"
-  - "Pierce (WAR-002) \u2014 20 coins"
+  - "Pierce (WAR-002) \u2014 20 coins [OWNED]"
   - "Fireball (MAG-001) \u2014 20 coins [OWNED]"
   - "Frost Bind (MAG-002) \u2014 20 coins [OWNED]"
-  - "Counter (TRI-001) \u2014 20 coins"
+  - "Counter (TRI-001) \u2014 20 coins [OWNED]"
   - "Prankster (TRI-002) \u2014 10 coins [OWNED]"
   - "Bloodthirst (BER-001) \u2014 20 coins [OWNED]"
   - "Rampage (BER-002) \u2014 30 coins [OWNED]"

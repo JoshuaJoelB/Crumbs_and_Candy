@@ -25,7 +25,7 @@ public class PlayerDataViewerEditor : Editor
         // Stats Box
         EditorGUILayout.BeginVertical(EditorStyles.helpBox);
         EditorGUILayout.LabelField("Player Profile Overview", EditorStyles.boldLabel);
-        EditorGUILayout.LabelField($"• Coins: {PlayerProfile.coins}   |   Level: {PlayerProfile.level}   |   HP: {PlayerProfile.MaxHp}   |   XP: {PlayerProfile.xp}/{PlayerProfile.XpToNext}");
+        EditorGUILayout.LabelField($"• Coins: {PlayerProfile.coins}   |   Level: {PlayerProfile.level}   |   HP: {PlayerProfile.MaxHp}   |   Hand: {PlayerProfile.HandSize}   |   XP: {PlayerProfile.xp}/{PlayerProfile.XpToNext}");
         EditorGUILayout.LabelField($"• Total Cards: {viewer.totalOwnedCards}   |   Upgraded Cards: {viewer.totalUpgradedCards}   |   Max Level: {viewer.maxLevelCards}");
         EditorGUILayout.EndVertical();
 

@@ -6,8 +6,9 @@ public static class PlayerProfile
     public static int xp = 0;
     public static int coins = 0;
 
-    public static int XpToNext { get { return 50 * level; } }
-    public static int MaxHp { get { return 100 + (level - 1) * 10; } }
+    public static int XpToNext { get { return 10 * (level + 1); } }
+    public static int MaxHp { get { return 120 + (level - 1) * 15; } }
+    public static int HandSize { get { return 3 + (level - 1) / 2; } }
 
     static PlayerProfile() { Load(); }
 

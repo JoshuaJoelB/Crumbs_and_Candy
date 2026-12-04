@@ -132,6 +132,14 @@ public class GameStatsManager : MonoBehaviour
         {
             playerStats = new StatBlock(PlayerId, "PLAYER");
         }
+
+        // Level, HP cap and XP come from the profile table; the saved block only keeps current HP/coins.
+        playerStats.level = PlayerProfile.level;
+        playerStats.maxHp = PlayerProfile.MaxHp;
+        playerStats.xp = PlayerProfile.xp;
+        playerStats.xpToNext = PlayerProfile.XpToNext;
+        playerStats.coins = PlayerProfile.coins;
+        playerStats.hp = Mathf.Min(playerStats.hp, playerStats.maxHp);
     }
 
     [ContextMenu("Reset Saved Data (Delete Save)")]
@@ -212,9 +220,9 @@ public class GameStatsManager : MonoBehaviour
         {
             playerStats.xp -= playerStats.xpToNext;
             playerStats.level++;
-            playerStats.maxHp += 10;
+            playerStats.maxHp = 120 + (playerStats.level - 1) * 15;
             playerStats.hp = playerStats.maxHp;
-            playerStats.xpToNext = 50 * playerStats.level;
+            playerStats.xpToNext = 10 * (playerStats.level + 1);
             leveledUp = true;
         }
         SavePlayerData();

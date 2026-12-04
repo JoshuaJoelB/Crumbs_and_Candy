@@ -59,6 +59,7 @@ public class PlayerProfileSnapshot
     public int xpToNext;
     public int coins;
     public int maxHp;
+    public int handSize;
 
     public void Refresh()
     {
@@ -67,6 +68,7 @@ public class PlayerProfileSnapshot
         xpToNext = PlayerProfile.XpToNext;
         coins = PlayerProfile.coins;
         maxHp = PlayerProfile.MaxHp;
+        handSize = PlayerProfile.HandSize;
     }
 }
 

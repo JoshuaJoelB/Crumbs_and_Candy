@@ -78,9 +78,9 @@
     "semantic_hash": "10fd8b163c98a5c33cf3c8239be92733"
   },
   "Assets/Assets/Script/BattleManager.cs": {
-    "mtime": 1796289302.8927484,
-    "seen": 1796289524.14832,
-    "ast_hash": "b962fe06765b27c3ebff4731211ee0b8",
+    "mtime": 1796349572.7654564,
+    "seen": 1796349653.2668033,
+    "ast_hash": "67c72968be5c90ee8d74e744a0abf4b1",
     "semantic_hash": ""
   },
   "Assets/Assets/Script/BattleTransfer.cs": {
@@ -174,10 +174,10 @@
     "semantic_hash": "e80d2a40f51f2172d1627dc678032ea9"
   },
   "Assets/Assets/Script/Editor/PlayerDataViewerEditor.cs": {
-    "mtime": 1796008858.741052,
-    "seen": 1796117176.2140443,
-    "ast_hash": "9b8a59ea8d776e1f16f0a8d019016da4",
-    "semantic_hash": "9b8a59ea8d776e1f16f0a8d019016da4"
+    "mtime": 1796349584.7760653,
+    "seen": 1796349653.2668498,
+    "ast_hash": "5f069d3e76a8d78a9eb642f69a954e41",
+    "semantic_hash": ""
   },
   "Assets/Assets/Script/EnemyScript/EnemyData.cs": {
     "mtime": 1796282157.8379579,
@@ -186,10 +186,10 @@
     "semantic_hash": ""
   },
   "Assets/Assets/Script/EnemyScript/EnemyDatabase.cs": {
-    "mtime": 1795699441.6601038,
-    "seen": 1796117176.214047,
-    "ast_hash": "9e833d9137bdc8b82a9d4c4e0380de2d",
-    "semantic_hash": "9e833d9137bdc8b82a9d4c4e0380de2d"
+    "mtime": 1796349625.3881102,
+    "seen": 1796349653.2668602,
+    "ast_hash": "3f88c4c799e9910e3323170aa18c07b9",
+    "semantic_hash": ""
   },
   "Assets/Assets/Script/EnemyScript/NPCBattleTrigger.cs": {
     "mtime": 1795744419.8891413,
@@ -204,22 +204,22 @@
     "semantic_hash": "36de9067fe2fa0c518e8254155c010b0"
   },
   "Assets/Assets/Script/GameStatsManager.cs": {
-    "mtime": 1796008816.720033,
-    "seen": 1796117176.2140522,
-    "ast_hash": "9a285f75fe8f868b256792ae7045893b",
-    "semantic_hash": "9a285f75fe8f868b256792ae7045893b"
+    "mtime": 1796349562.8449502,
+    "seen": 1796349653.266868,
+    "ast_hash": "c10c8ed3384d94927c2ca08755472bc5",
+    "semantic_hash": ""
   },
   "Assets/Assets/Script/PlayerDataViewer.cs": {
-    "mtime": 1796008841.7626555,
-    "seen": 1796117176.2140534,
-    "ast_hash": "db10a6373198c478f678852c14c820da",
-    "semantic_hash": "db10a6373198c478f678852c14c820da"
+    "mtime": 1796349572.7619326,
+    "seen": 1796349653.2668705,
+    "ast_hash": "574c7c8e6e8479701661abb1129c0c2b",
+    "semantic_hash": ""
   },
   "Assets/Assets/Script/PlayerProfile.cs": {
-    "mtime": 1796008816.720033,
-    "seen": 1796117176.2140548,
-    "ast_hash": "28da1b34aa52f7fb88349e416cca31b5",
-    "semantic_hash": "28da1b34aa52f7fb88349e416cca31b5"
+    "mtime": 1796349562.802788,
+    "seen": 1796349653.266873,
+    "ast_hash": "1d0001998f23a241b3188287d761e1ad",
+    "semantic_hash": ""
   },
   "Assets/Assets/Script/RandomChest.cs": {
     "mtime": 1795439615.4651444,
@@ -534,9 +534,9 @@
     "semantic_hash": ""
   },
   "Assets/Assets/Scenes/Scripts/GlobalHUD.cs": {
-    "mtime": 1796319781.8407116,
-    "seen": 1796319833.979257,
-    "ast_hash": "467568816dec6f2136f15ef717011f8f",
+    "mtime": 1796349625.2700675,
+    "seen": 1796349653.2667615,
+    "ast_hash": "32f792fedcaa3aedadcb08e3adbdeb62",
     "semantic_hash": ""
   },
   "Assets/Assets/Scenes/Scripts/HUDVisibilityController.cs": {
@@ -681,6 +681,18 @@
     "mtime": 1796318068.160664,
     "seen": 1796319833.9793892,
     "ast_hash": "07bf322e509536f2e48f9ce5c236c299",
+    "semantic_hash": ""
+  },
+  "Assets/Assets/Script/BuildDataReset.cs": {
+    "mtime": 1796342983.0459487,
+    "seen": 1796343021.6582353,
+    "ast_hash": "ebc083e5b2ecc29099761f75721f0527",
+    "semantic_hash": ""
+  },
+  "Assets/Assets/Script/Editor/ResetDataOnBuild.cs": {
+    "mtime": 1796342991.0793018,
+    "seen": 1796343021.6582644,
+    "ast_hash": "be9692ec224a4e85c343fab439045938",
     "semantic_hash": ""
   }
 }

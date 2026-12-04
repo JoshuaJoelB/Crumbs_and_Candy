@@ -205,7 +205,10 @@ public class BattleManager : MonoBehaviour
         player = new Combatant("Player", PlayerProfile.MaxHp, 5, 3);
         enemy = new Combatant(enemyData.enemyName, enemyData.maxHp, enemyData.maxMana, enemyData.startingMana);
 
-        flow.StartBattleWithInstances(startingDeck, 3);
+        if (GameStatsManager.Instance != null)
+            GameStatsManager.Instance.playerStats.maxHp = PlayerProfile.MaxHp;
+
+        flow.StartBattleWithInstances(startingDeck, PlayerProfile.HandSize);
 
         Cursor.lockState = CursorLockMode.None;
         Cursor.visible = true;
@@ -331,7 +334,7 @@ public class BattleManager : MonoBehaviour
     {
         if (state != State.PlayerTurn) return;
         flow.PurgeJunkFromHand();
-        flow.EnforceHandLimit(3);
+        flow.EnforceHandLimit(PlayerProfile.HandSize);
         state = State.EnemyTurn;
         Refresh();
         StartCoroutine(EnemyTurn());
@@ -618,7 +621,7 @@ public class BattleManager : MonoBehaviour
             }
         }
 
-        if (playerStatsText != null) playerStatsText.text = $"PLAYER Lv {PlayerProfile.level}\nArmor {player.armor}\nXP {PlayerProfile.xp}/{PlayerProfile.XpToNext}\nCoins {PlayerProfile.coins}";
+        if (playerStatsText != null) playerStatsText.text = $"PLAYER Lv {PlayerProfile.level}\nArmor {player.armor}\nHand {PlayerProfile.HandSize}\nXP {PlayerProfile.xp}/{PlayerProfile.XpToNext}\nCoins {PlayerProfile.coins}";
         
         if (enemyStatsText != null)
         {

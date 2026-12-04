@@ -135,14 +135,14 @@ public class GlobalHUD : MonoBehaviour
             maxHp = Mathf.Max(1, PlayerPrefs.GetInt("p_maxHp", PlayerProfile.MaxHp));
             hp = Mathf.Clamp(PlayerPrefs.GetInt("p_hp", maxHp), 0, maxHp);
             maxMana = Mathf.Max(1, PlayerPrefs.GetInt("p_maxStamina", 5));
-            mana = Mathf.Clamp(PlayerPrefs.GetInt("p_stamina", maxMana), 0, maxMana);
+            mana = Mathf.Clamp(PlayerPrefs.GetInt("p_stamina", 0), 0, maxMana);
         }
         else
         {
             maxHp = Mathf.Max(1, PlayerProfile.MaxHp);
             hp = maxHp;
             maxMana = 5;
-            mana = 5;
+            mana = 0;
         }
 
         if (force || coins != lastCoins)

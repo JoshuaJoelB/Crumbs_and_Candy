@@ -23,7 +23,7 @@ public static class EnemyDatabase
 
         // 2. WILL-O'-WISP (CLASS: MAGE, ROLE: REGULAR ENEMY)
         Add(new EnemyData(
-            "WillOWispEnemy002", "Will o' Wisp", "Medium",
+            "WillOWispEnemy002", "Will o' Wisp", "Regular",
             "WillOWispBattleScene", // <-- BATTLE SCENE
             40, 20, 8, 18, 8,
             "WIS-001",
@@ -39,7 +39,7 @@ public static class EnemyDatabase
         Add(new EnemyData(
             "PorcelainDollEnemy004", "Porcelain Doll", "Elite",
             "PorcelainDollBattleScene", // <-- BATTLE SCENE
-            50, 20, 10, 35, 18,
+            95, 20, 10, 35, 18,
             "PD-001",
             new List<EnemyCardEntry> {
                 new EnemyCardEntry("BASIC-001", 1, 2), new EnemyCardEntry("ENEMY-ATTACK-001", 2, 4), new EnemyCardEntry("BASIC-003", 1, 2)
@@ -51,7 +51,7 @@ public static class EnemyDatabase
 
         // 4. WEREWOLF (CLASS: BERSERKER, ROLE: MAJOR ENCOUNTER)
         Add(new EnemyData(
-            "WerewolfEnemy003", "Werewolf", "Hard",
+            "WerewolfEnemy003", "Werewolf", "Major",
             "WerewolfBattleScene", // <-- BATTLE SCENE
             190, 20, 10, 80, 40,
             "WW-001",
@@ -65,7 +65,7 @@ public static class EnemyDatabase
 
         // 5. WITCH (CLASS: MAGE, ROLE: FINAL BOSS)
         Add(new EnemyData(
-            "WitchEnemy005", "Witch", "Boss",
+            "WitchEnemy005", "Witch", "Final boss",
             "WitchBattleScene", // <-- BATTLE SCENE
             120, 25, 14, 50, 25,
             "WIT-001",

@@ -130,15 +130,9 @@ public class GlobalHUD : MonoBehaviour
             maxMana = Mathf.Max(1, stats.maxStamina);
             mana = Mathf.Clamp(stats.stamina, 0, maxMana);
         }
-        else if (PlayerPrefs.HasKey("save_exists"))
-        {
-            maxHp = Mathf.Max(1, PlayerPrefs.GetInt("p_maxHp", PlayerProfile.MaxHp));
-            hp = Mathf.Clamp(PlayerPrefs.GetInt("p_hp", maxHp), 0, maxHp);
-            maxMana = Mathf.Max(1, PlayerPrefs.GetInt("p_maxStamina", 5));
-            mana = Mathf.Clamp(PlayerPrefs.GetInt("p_stamina", 0), 0, maxMana);
-        }
         else
         {
+            // Battles always start at full HP, so outside battle the HUD shows the profile maximum.
             maxHp = Mathf.Max(1, PlayerProfile.MaxHp);
             hp = maxHp;
             maxMana = 5;

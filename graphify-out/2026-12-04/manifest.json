@@ -534,9 +534,9 @@
     "semantic_hash": ""
   },
   "Assets/Assets/Scenes/Scripts/GlobalHUD.cs": {
-    "mtime": 1796270872.087508,
-    "seen": 1796283500.8752568,
-    "ast_hash": "21672905f74f85c4603bf29de7f69d94",
+    "mtime": 1796319781.8407116,
+    "seen": 1796319833.979257,
+    "ast_hash": "467568816dec6f2136f15ef717011f8f",
     "semantic_hash": ""
   },
   "Assets/Assets/Scenes/Scripts/HUDVisibilityController.cs": {
@@ -633,6 +633,54 @@
     "mtime": 1796286674.1780286,
     "seen": 1796289524.148601,
     "ast_hash": "b93c24aebd819f51afae2df1c9b3af6e",
+    "semantic_hash": ""
+  },
+  "Assets/Assets/Prefabs/1.png": {
+    "mtime": 1796315031.9184556,
+    "seen": 1796319833.9793594,
+    "ast_hash": "9c43430993e6d284c475295e95649d79",
+    "semantic_hash": ""
+  },
+  "Assets/Assets/Prefabs/2 1.png": {
+    "mtime": 1796315031.9375937,
+    "seen": 1796319833.9793613,
+    "ast_hash": "76f6459e28296c0efaa113defb603465",
+    "semantic_hash": ""
+  },
+  "Assets/Assets/Prefabs/3 1.png": {
+    "mtime": 1796315031.9735157,
+    "seen": 1796319833.9793646,
+    "ast_hash": "189327869413552ea18c2ed5cdb944da",
+    "semantic_hash": ""
+  },
+  "Assets/Assets/Scenes/PreFabs/Character/Hit and Run (2).png": {
+    "mtime": 1796313559.555249,
+    "seen": 1796319833.97938,
+    "ast_hash": "2b29450d160f6915e9c010d6a2905162",
+    "semantic_hash": ""
+  },
+  "Assets/Assets/Scenes/PreFabs/Character/Hit and Run.png": {
+    "mtime": 1796318068.160664,
+    "seen": 1796319833.9793816,
+    "ast_hash": "07bf322e509536f2e48f9ce5c236c299",
+    "semantic_hash": ""
+  },
+  "Assets/Assets/Scenes/PreFabs/Character/jdvk.png": {
+    "mtime": 1796312809.3035905,
+    "seen": 1796319833.979383,
+    "ast_hash": "2f8a5737f189901719dbf392bb1a8a58",
+    "semantic_hash": ""
+  },
+  "Assets/Assets/Scenes/PreFabs/Character/shopkeeper.jpg": {
+    "mtime": 1796312809.3428822,
+    "seen": 1796319833.9793844,
+    "ast_hash": "27fc79020ef574e2d7929d1d145844ba",
+    "semantic_hash": ""
+  },
+  "Assets/Assets/Scenes/UI/Hit and Run.png": {
+    "mtime": 1796318068.160664,
+    "seen": 1796319833.9793892,
+    "ast_hash": "07bf322e509536f2e48f9ce5c236c299",
     "semantic_hash": ""
   }
 }

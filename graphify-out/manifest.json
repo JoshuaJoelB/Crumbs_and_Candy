@@ -204,10 +204,10 @@
     "semantic_hash": "36de9067fe2fa0c518e8254155c010b0"
   },
   "Assets/Assets/Script/GameStatsManager.cs": {
-    "mtime": 1796008816.720033,
-    "seen": 1796117176.2140522,
-    "ast_hash": "9a285f75fe8f868b256792ae7045893b",
-    "semantic_hash": "9a285f75fe8f868b256792ae7045893b"
+    "mtime": 1796342966.0440361,
+    "seen": 1796343021.6582744,
+    "ast_hash": "c52344dfd74bdb04c0aa9dfc3d181c47",
+    "semantic_hash": ""
   },
   "Assets/Assets/Script/PlayerDataViewer.cs": {
     "mtime": 1796008841.7626555,
@@ -534,9 +534,9 @@
     "semantic_hash": ""
   },
   "Assets/Assets/Scenes/Scripts/GlobalHUD.cs": {
-    "mtime": 1796319781.8407116,
-    "seen": 1796319833.979257,
-    "ast_hash": "467568816dec6f2136f15ef717011f8f",
+    "mtime": 1796342970.6442463,
+    "seen": 1796343021.6582077,
+    "ast_hash": "aa6b40b87ce6165c15616024aca483d6",
     "semantic_hash": ""
   },
   "Assets/Assets/Scenes/Scripts/HUDVisibilityController.cs": {
@@ -681,6 +681,18 @@
     "mtime": 1796318068.160664,
     "seen": 1796319833.9793892,
     "ast_hash": "07bf322e509536f2e48f9ce5c236c299",
+    "semantic_hash": ""
+  },
+  "Assets/Assets/Script/BuildDataReset.cs": {
+    "mtime": 1796342983.0459487,
+    "seen": 1796343021.6582353,
+    "ast_hash": "ebc083e5b2ecc29099761f75721f0527",
+    "semantic_hash": ""
+  },
+  "Assets/Assets/Script/Editor/ResetDataOnBuild.cs": {
+    "mtime": 1796342991.0793018,
+    "seen": 1796343021.6582644,
+    "ast_hash": "be9692ec224a4e85c343fab439045938",
     "semantic_hash": ""
   }
 }

@@ -528,7 +528,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 744, y: 417}
+  m_AnchoredPosition: {x: 741, y: 396}
   m_SizeDelta: {x: 200, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &172238112
@@ -3847,13 +3847,13 @@ MonoBehaviour:
   acquisitionHistory:
   - cardId: BASIC-001
     source: 0
-    timestamp: 2026-12-03 09:24:25
+    timestamp: 2026-12-03 18:00:09
   - cardId: BASIC-002
     source: 0
-    timestamp: 2026-12-03 09:24:25
+    timestamp: 2026-12-03 18:00:09
   - cardId: BASIC-003
     source: 0
-    timestamp: 2026-12-03 09:24:25
+    timestamp: 2026-12-03 18:00:09
   shopCurrentOfferings:
   - '[Shop is CLOSED]'
   - "Heavy Attack (NOR-001) \u2014 20 coins"
@@ -6340,7 +6340,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 0, y: 1}
-  m_AnchoredPosition: {x: 105, y: -119}
+  m_AnchoredPosition: {x: 165, y: -119}
   m_SizeDelta: {x: 200, y: 50}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &2091202953

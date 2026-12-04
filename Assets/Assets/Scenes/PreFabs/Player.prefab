@@ -159,6 +159,7 @@ MonoBehaviour:
   smoothRotation: 0
   rotationSmoothTime: 0.08
   autoLockCursor: 1
+  walkingSfx: {fileID: 8300000, guid: 6027638cdd5f505459fd2f1f7de6a096, type: 3}
 --- !u!1 &7089108015343504852
 GameObject:
   m_ObjectHideFlags: 0
@@ -325,6 +326,7 @@ MonoBehaviour:
   smoothRotation: 0
   rotationSmoothTime: 0.08
   autoLockCursor: 1
+  walkingSfx: {fileID: 8300000, guid: 6027638cdd5f505459fd2f1f7de6a096, type: 3}
 --- !u!136 &1860144573480233983
 CapsuleCollider:
   m_ObjectHideFlags: 0

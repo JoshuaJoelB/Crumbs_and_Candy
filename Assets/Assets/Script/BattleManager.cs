@@ -46,6 +46,15 @@ public class BattleManager : MonoBehaviour
     public RuntimeAnimatorController playerAnimatorController;
     public Avatar playerAvatar;
     Animator playerAnimator;
+    EnemyAnimator enemyAnimator;
+
+    [Header("Audio / SFX")]
+    public AudioClip cardAttackSfx;
+    public AudioClip hanselAttackSfx;
+    public AudioClip damageTakenSfx;
+    public AudioClip victorySfx;
+    public AudioClip defeatSfx;
+    AudioSource sfxSource;
 
     Combatant player, enemy;
     EnemyData enemyData;
@@ -82,6 +91,15 @@ public class BattleManager : MonoBehaviour
         Instance = this;
         battlePanel.SetActive(false);
         endTurnButton.onClick.AddListener(OnEndTurnClicked);
+        sfxSource = GetComponent<AudioSource>();
+        if (sfxSource == null) sfxSource = gameObject.AddComponent<AudioSource>();
+        sfxSource.playOnAwake = false;
+        sfxSource.loop = false;
+    }
+
+    void PlaySfx(AudioClip clip)
+    {
+        if (clip != null && sfxSource != null) sfxSource.PlayOneShot(clip);
     }
 
     void Start()
@@ -194,6 +212,8 @@ public class BattleManager : MonoBehaviour
 
         battlePanel.SetActive(true);
         SetupPlayerAnimation();
+        enemyAnimator = FindFirstObjectByType<EnemyAnimator>();
+        if (enemyAnimator == null) enemyAnimator = AttachEnemyAnimator();
         state = State.PlayerTurn;
         SetEnemyIntentLogic(); 
         Refresh();
@@ -231,6 +251,22 @@ public class BattleManager : MonoBehaviour
             playerAnimator.SetFloat("Speed", 0f);
             playerAnimator.Play("mixamo_com", 0, 0f);
         }
+    }
+
+    // Fallback for scenes saved before the component was attached: find the enemy by its controller.
+    static readonly string[] EnemyControllerNames =
+    {
+        "Porcelain Doll Animation Controler", "WilloWispAnimationControll", "witchanimatorcontroller",
+        "wolfanimationcontroll"
+    };
+
+    EnemyAnimator AttachEnemyAnimator()
+    {
+        foreach (var anim in FindObjectsByType<Animator>(FindObjectsSortMode.None))
+            if (anim.runtimeAnimatorController != null &&
+                System.Array.IndexOf(EnemyControllerNames, anim.runtimeAnimatorController.name) >= 0)
+                return anim.gameObject.AddComponent<EnemyAnimator>();
+        return null;
     }
 
     void OnCardClicked(CardInstance card)
@@ -283,7 +319,12 @@ public class BattleManager : MonoBehaviour
         }
 
         if (damageDealt > 0)
+        {
             SpawnDamagePopup(damageDealt, enemyPopupPos);
+            if (enemyAnimator != null) enemyAnimator.Damage();
+            PlaySfx(cardAttackSfx);
+            PlaySfx(hanselAttackSfx);
+        }
     }
 
     void OnEndTurnClicked()
@@ -371,6 +412,8 @@ public class BattleManager : MonoBehaviour
 
     void ExecuteEnemyCard(CardInstance card)
     {
+        if (enemyAnimator != null) enemyAnimator.Attack();
+
         int v = card.Value;
         int s = card.Secondary;
         int damageDealt = 0;
@@ -425,6 +468,7 @@ public class BattleManager : MonoBehaviour
         {
             SpawnDamagePopup(damageDealt, playerPopupPos);
             if (playerAnimator != null) playerAnimator.SetTrigger("Pain");
+            PlaySfx(damageTakenSfx);
         }
     }
 
@@ -433,6 +477,12 @@ public class BattleManager : MonoBehaviour
         if (state == State.Ended || state == State.Inactive) return;
         state = State.Ended; 
         lastVictory = victory;
+
+        foreach (var source in FindObjectsByType<AudioSource>(FindObjectsSortMode.None))
+        {
+            if (source != sfxSource && source.isPlaying) source.Stop();
+        }
+        PlaySfx(victory ? victorySfx : defeatSfx);
 
         if (victory)
         {
@@ -492,13 +542,40 @@ public class BattleManager : MonoBehaviour
 
     public IEnumerator ReturnToExploration()
     {
-        yield return new WaitForSeconds(1f);
+        if (PauseMenu.Instance != null && PauseMenu.Instance.IsPaused)
+            PauseMenu.Instance.Resume();
+        else
+            Time.timeScale = 1f;
+
+        yield return new WaitForSecondsRealtime(1f);
         if (lastVictory && !string.IsNullOrEmpty(BattleTransfer.enemyKey))
             BattleTransfer.defeated.Add(BattleTransfer.enemyKey);
 
         NPCBattleTrigger.ResetBattleLoading();
         state = State.Inactive;
-        SceneManager.LoadScene(BattleTransfer.explorationScene);
+        SceneManager.LoadScene(ResolveReturnScene());
+    }
+
+    public static string ResolveReturnScene()
+    {
+        if (!string.IsNullOrEmpty(BattleTransfer.explorationScene) &&
+            Application.CanStreamedLevelBeLoaded(BattleTransfer.explorationScene))
+        {
+            return BattleTransfer.explorationScene;
+        }
+
+        string activeScene = SceneManager.GetActiveScene().name;
+        string fallback = activeScene switch
+        {
+            "ScarecrowBattleScene" => "Scarecrow",
+            "PorcelainDollBattleScene" => "Doll",
+            "WerewolfBattleScene" => "Warewolf",
+            "WillOWispBattleScene" => "WillOWisp",
+            "WitchBattleScene" => "WITCH",
+            _ => "MainMenu"
+        };
+
+        return Application.CanStreamedLevelBeLoaded(fallback) ? fallback : "MainMenu";
     }
 
     void SpawnDamagePopup(int damage, RectTransform spawnPos)

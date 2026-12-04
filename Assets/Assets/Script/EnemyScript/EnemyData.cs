@@ -18,7 +18,7 @@ public class EnemyCardEntry
 public class EnemyData
 {
     public string id, enemyName, difficulty;
-    public string battleSceneName; // <-- BAGONG DAGDAG PARA SA SCENE
+    public string battleSceneName; 
     public int maxHp, maxMana, startingMana;
     public int xpReward, coinReward;
 

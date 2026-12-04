@@ -32,7 +32,7 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Assets/Scenes/Campfire.unity
     guid: a23a7cb51dbe92249b7852c5794dbf91
-  - enabled: 1
+  - enabled: 0
     path: Assets/Assets/Scenes/ExplorationScene.unity
     guid: 9562a529c682cee449c6472c6ba45a7f
   - enabled: 1

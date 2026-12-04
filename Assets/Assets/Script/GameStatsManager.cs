@@ -14,7 +14,7 @@ public class StatBlock
     public int maxHp = 100;
     public int hp = 100;
     public int maxStamina = 5;
-    public int stamina = 5;
+    public int stamina = 0;
     public int armor = 0;
     public int attackReduction = 0;
     
@@ -122,11 +122,15 @@ public class GameStatsManager : MonoBehaviour
             playerStats.maxHp = PlayerPrefs.GetInt("p_maxHp", 100);
             playerStats.hp = PlayerPrefs.GetInt("p_hp", 100);
             playerStats.maxStamina = PlayerPrefs.GetInt("p_maxStamina", 5);
-            playerStats.stamina = PlayerPrefs.GetInt("p_stamina", 5);
+            playerStats.stamina = PlayerPrefs.GetInt("p_stamina", 0);
             playerStats.armor = PlayerPrefs.GetInt("p_armor", 0);
             playerStats.xp = PlayerPrefs.GetInt("p_xp", 0);
             playerStats.xpToNext = PlayerPrefs.GetInt("p_xpToNext", 50);
             playerStats.coins = PlayerPrefs.GetInt("p_coins", 0);
+        }
+        else
+        {
+            playerStats = new StatBlock(PlayerId, "PLAYER");
         }
     }
 
